@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>德语语法卡</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#1f3a5f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="德语卡">
+<style>
+:root{--bg:#f5f3ee;--card:#fff;--ink:#1d1d1f;--muted:#6b6b70;--line:#e3e0d8;--accent:#1f3a5f;--again:#b3412f;--hard:#b7811f;--good:#2f7d4f;--soft:#eef2f7}
+@media (prefers-color-scheme:dark){:root{--bg:#141517;--card:#1e2023;--ink:#ececee;--muted:#9a9aa2;--line:#2e3035;--accent:#8fb4e3;--soft:#23272d}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Segoe UI",sans-serif}
+body{padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.wrap{max-width:760px;margin:0 auto;padding:12px 14px 120px}
+header{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+h1{font-size:18px;margin:0 auto 0 0;letter-spacing:.5px}
+button,select,input{font:inherit;color:inherit}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:7px 12px;cursor:pointer}
+.btn:active{transform:scale(.98)}
+.tabs{display:flex;gap:6px;margin:12px 0 6px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 12px;cursor:pointer;font-size:14px}
+.tab.on{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+select,input[type=search],input[type=password],input[type=text]{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:6px 10px}
+input[type=search]{flex:1;min-width:140px}
+.stats{font-size:13px;color:var(--muted);margin:8px 2px}
+.stats b{color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 14px;margin-top:10px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.meta{display:flex;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:10px}
+.pill{background:var(--soft);border-radius:999px;padding:1px 9px}
+.pill.new{background:#2f7d4f22;color:var(--good)}
+.text{white-space:pre-wrap;word-break:break-word;font-size:16.5px}
+.back{border-top:1px dashed var(--line);margin-top:14px;padding-top:14px}
+.foot{font-size:12.5px;color:var(--muted);margin-top:12px;white-space:pre-wrap}
+.bar{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.bar .inner{max-width:760px;margin:0 auto;display:flex;gap:8px}
+.bar button{flex:1;border:0;border-radius:12px;padding:12px 6px;font-weight:600;cursor:pointer;color:#fff}
+.flip{background:var(--accent);color:var(--bg)!important}
+.again{background:var(--again)}.hard{background:var(--hard)}.good{background:var(--good)}
+.nav{background:var(--soft)!important;color:var(--ink)!important;flex:0 0 64px!important}
+.empty{text-align:center;color:var(--muted);padding:50px 10px}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);max-width:560px;width:calc(100% - 28px);padding:18px}
+dialog::backdrop{background:rgba(0,0,0,.35)}
+dialog h2{font-size:17px;margin:0 0 8px}
+dialog p,dialog li{font-size:14px;color:var(--muted)}
+dialog label{display:block;font-size:13px;margin:10px 0 4px}
+dialog input{width:100%}
+.sync{font-size:12px;color:var(--muted)}
+.sync.err{color:var(--again)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>德语语法卡</h1>
+    <span id="sync" class="sync"></span>
+    <button class="btn" id="btnSettings" title="同步设置">⚙︎</button>
+  </header>
+
+  <div class="tabs" id="tabs">
+    <button class="tab" data-mode="today">今天该学</button>
+    <button class="tab" data-mode="lesson">今天新学（睡前）</button>
+    <button class="tab" data-mode="all">全部卡片</button>
+  </div>
+  <div class="row">
+    <select id="topic"><option value="">全部主题</option></select>
+    <input type="search" id="q" placeholder="搜索正面 / 背面 / 标签">
+  </div>
+  <div class="stats" id="stats"></div>
+  <div id="view"></div>
+</div>
+
+<div class="bar"><div class="inner" id="actions"></div></div>
+
+<dialog id="dlg">
+  <h2>多设备同步（GitHub）</h2>
+  <p>进度存在你的 GitHub 仓库 <code>data/progress.json</code> 里。每台设备第一次用时填一次访问令牌，之后手机和电脑自动同步。不填也能用，但进度只留在这台设备上。</p>
+  <ol>
+    <li>打开 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → 新建 Fine-grained token</a></li>
+    <li>Repository access 选 <b>Only select repositories</b> → 选本仓库</li>
+    <li>Permissions → Repository permissions → <b>Contents: Read and write</b>，其余不动；有效期可选最长</li>
+    <li>生成后复制，粘贴到下面</li>
+  </ol>
+  <label for="repo">仓库（owner/name）</label>
+  <input type="text" id="repo" autocomplete="off" spellcheck="false">
+  <label for="token">访问令牌（只保存在这台设备的浏览器里）</label>
+  <input type="password" id="token" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+  <div class="row" style="margin-top:14px">
+    <button class="btn" id="btnSave">保存并同步</button>
+    <button class="btn" id="btnExport">导出进度</button>
+    <label class="btn" style="margin:0">导入进度<input type="file" id="fileImport" accept=".json" hidden></label>
+    <button class="btn" id="btnClose" style="margin-left:auto">关闭</button>
+  </div>
+  <p id="dlgMsg"></p>
+</dialog>
+
+<script>
+"use strict";
+/* ===== 复习算法常量（改这里要同步改 tools/build_feed.py 和 AGENTS.md §5） ===== */
+var INTERVALS = [0, 2, 4, 8, 16, 30, 60];   // 盒号 0–6 对应的间隔天数
+var REVIEW_LIMIT = 20;                      // 每天长期到期复习上限
+var NEW_LIMIT = 5;                          // 每天长期计划里其余新卡的渐进引入上限（不限当天新学）
+var DAY_START_BJT = 4;                      // 北京时间凌晨 4 点换日
+var DAY_SHIFT_MS = (8 - DAY_START_BJT) * 3600000;
+function dayKey(ms){ return new Date(Number(ms) + DAY_SHIFT_MS).toISOString().slice(0, 10); }
+function todayKey(){ return dayKey(Date.now()); }
+function dueMsFor(key, addDays){ var p = key.split('-').map(Number); return Date.UTC(p[0], p[1]-1, p[2] + addDays, 4, 0); } // 那天北京时间 12:00
+
+/* ===== 存储 ===== */
+var LS = { state:'gc_state', set:'gc_settings', pos:'gc_pos' };
+function lsGet(k, d){ try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch(e){ return d; } }
+function lsSet(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+function guessRepo(){
+  var h = location.hostname, m = h.match(/^([^.]+)\.github\.io$/);
+  if (m) { var seg = location.pathname.split('/').filter(Boolean)[0]; return m[1] + '/' + (seg && seg.indexOf('.') < 0 ? seg : m[1] + '.github.io'); }
+  return 'ry964/german-cards';
+}
+var settings = lsGet(LS.set, {});
+if (!settings.repo) settings.repo = guessRepo();
+
+var cards = [], byId = {};
+var state = lsGet(LS.state, null) || { progress:{}, daily:{d:'',n:0,k:0}, updated_at:0 };
+var mode = lsGet(LS.pos, {}).mode || 'today';
+var session = { ids:[], i:0, flipped:false };
+
+/* ===== 判断层 ===== */
+function prog(c){ return state.progress[c.id]; }
+function isNew(c){ var p = prog(c); return !p || !p.due; }
+function isDue(c){ var p = prog(c); return !p || !p.due || dayKey(p.due) <= todayKey(); }
+function isLesson(c){ return !!c.lesson_date && c.lesson_date === todayKey(); }
+function daily(){ if (state.daily.d !== todayKey()) state.daily = { d: todayKey(), n: 0, k: 0 }; return state.daily; }
+function todayQuota(){ var d = daily(); return { review: Math.max(0, REVIEW_LIMIT - d.k), fresh: Math.max(0, NEW_LIMIT - d.n) }; }
+function bySort(a, b){ return a.sort_order - b.sort_order; }
+function todayGroups(){
+  var q = todayQuota();
+  var due = cards.filter(function(c){ return !isNew(c) && isDue(c) && !isLesson(c); })
+                 .sort(function(a,b){ return prog(a).due - prog(b).due || a.sort_order - b.sort_order; }).slice(0, q.review);
+  var lesson = cards.filter(function(c){ return isLesson(c) && isNew(c); });
+  var fresh = cards.filter(function(c){ return isNew(c) && !isLesson(c); }).sort(bySort).slice(0, q.fresh);
+  return { due: due, lesson: lesson, fresh: fresh };
+}
+function todayIds(){ var g = todayGroups(); return g.due.concat(g.lesson, g.fresh).sort(bySort).map(function(c){ return c.id; }); }
+function lessonIds(){ return cards.filter(function(c){ return isLesson(c) && isNew(c); }).sort(bySort).map(function(c){ return c.id; }); }
+
+function grade(c, g){
+  var p = state.progress[c.id] || { box:0, seen:0 };
+  var wasNew = !p.due, box = p.box || 0, days;
+  if (g === 0) { box = 0; days = 1; }
+  else if (g === 1) { box = Math.min(6, box + 1); days = Math.max(1, Math.round(INTERVALS[box] / 2)); }
+  else { box = Math.min(6, box + 1); days = Math.max(1, INTERVALS[box]); }
+  var d = daily();
+  if (!wasNew) d.k++; else if (!isLesson(c)) d.n++;
+  state.progress[c.id] = { box: box, due: dueMsFor(todayKey(), days), seen: (p.seen || 0) + 1, t: Date.now() };
+  state.updated_at = Date.now();
+  lsSet(LS.state, state);
+  schedulePush();
+}
+
+/* ===== 合并（多设备） ===== */
+function merge(a, b){
+  a = a || {}; b = b || {};
+  var out = { progress:{}, daily:{d:'',n:0,k:0}, updated_at: Math.max(a.updated_at||0, b.updated_at||0) };
+  var pa = a.progress || {}, pb = b.progress || {}, keys = {};
+  Object.keys(pa).concat(Object.keys(pb)).forEach(function(k){ keys[k] = 1; });
+  Object.keys(keys).forEach(function(k){
+    var x = pa[k], y = pb[k];
+    if (!x || !y) { out.progress[k] = x || y; return; }
+    var tx = x.t || 0, ty = y.t || 0;
+    out.progress[k] = tx !== ty ? (tx > ty ? x : y) : ((x.seen||0) >= (y.seen||0) ? x : y);
+  });
+  var da = a.daily || {}, db = b.daily || {};
+  if (da.d === db.d) out.daily = { d: da.d || '', n: Math.max(da.n||0, db.n||0), k: Math.max(da.k||0, db.k||0) };
+  else out.daily = (da.d || '') > (db.d || '') ? da : db;
+  if (a.imported_from || b.imported_from) out.imported_from = a.imported_from || b.imported_from;
+  return out;
+}
+
+/* ===== GitHub 同步 ===== */
+function b64enc(s){ return btoa(unescape(encodeURIComponent(s))); }
+function b64dec(s){ return decodeURIComponent(escape(atob(s.replace(/\s/g, '')))); }
+function api(path, opt){
+  opt = opt || {};
+  opt.headers = Object.assign({ 'Accept':'application/vnd.github+json', 'Authorization':'Bearer ' + settings.token, 'X-GitHub-Api-Version':'2022-11-28' }, opt.headers || {});
+  opt.cache = 'no-store';
+  return fetch('https://api.github.com/repos/' + settings.repo + '/' + path, opt);
+}
+function setSync(t, err){ var el = document.getElementById('sync'); el.textContent = t; el.className = 'sync' + (err ? ' err' : ''); }
+function pullRemote(){
+  if (settings.token) {
+    return api('contents/data/progress.json').then(function(r){
+      if (!r.ok) throw new Error('GitHub ' + r.status);
+      return r.json();
+    }).then(function(j){ return { data: JSON.parse(b64dec(j.content)), sha: j.sha }; });
+  }
+  return fetch('data/progress.json', { cache:'no-store' }).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){ return { data: d, sha: null }; });
+}
+var pushTimer = null, pushing = false, dirty = false;
+function schedulePush(){ dirty = true; if (!settings.token) { setSync('仅本机'); return; } setSync('待同步…'); clearTimeout(pushTimer); pushTimer = setTimeout(push, 3000); }
+function push(retry){
+  if (!settings.token || pushing || !dirty) return Promise.resolve();
+  pushing = true; dirty = false; setSync('同步中…');
+  return pullRemote().then(function(rem){
+    state = merge(state, rem.data); lsSet(LS.state, state);
+    var body = JSON.stringify(state, null, 1);
+    return api('contents/data/progress.json', { method:'PUT', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({ message: 'progress ' + todayKey() + ' ' + new Date().toTimeString().slice(0,5), content: b64enc(body), sha: rem.sha }) });
+  }).then(function(r){
+    pushing = false;
+    if (r.status === 409 || r.status === 422) { dirty = true; if (!retry) return push(true); }
+    if (!r.ok) throw new Error('GitHub ' + r.status);
+    setSync('已同步 ' + new Date().toTimeString().slice(0,5));
+  }).catch(function(e){ pushing = false; dirty = true; setSync('同步失败：' + e.message + '（进度已存本机，稍后自动重试）', true); });
+}
+document.addEventListener('visibilitychange', function(){ if (document.visibilityState === 'hidden' && dirty) { clearTimeout(pushTimer); push(); } });
+window.addEventListener('online', function(){ if (dirty) push(); });
+
+/* ===== 界面 ===== */
+var $ = function(id){ return document.getElementById(id); };
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>]/g, function(m){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;' }[m]; }); }
+var LEVEL = ['刚学 / 忘了', '初步', '熟悉中', '较熟', '熟练', '牢固', '牢固'];
+
+function buildSession(keep){
+  var topic = $('topic').value, q = $('q').value.trim().toLowerCase();
+  var ids = mode === 'today' ? todayIds() : mode === 'lesson' ? lessonIds() : cards.slice().sort(bySort).map(function(c){ return c.id; });
+  ids = ids.filter(function(id){
+    var c = byId[id];
+    if (topic && c.topic !== topic) return false;
+    if (q && (c.front + '\n' + c.back + '\n' + (c.tags || []).join(' ') + '\n' + c.topic + '\n#' + c.sort_order).toLowerCase().indexOf(q) < 0) return false;
+    return true;
+  });
+  var curId = keep ? session.ids[session.i] : (lsGet(LS.pos, {})[mode] || null);
+  session.ids = ids;
+  var at = curId ? ids.indexOf(curId) : -1;
+  session.i = at >= 0 ? at : 0;
+  session.flipped = false;
+  render();
+}
+function savePos(){ var p = lsGet(LS.pos, {}); p.mode = mode; p[mode] = session.ids[session.i] || null; lsSet(LS.pos, p); }
+
+function renderStats(){
+  var g = todayGroups(), q = todayQuota();
+  var nLessonTotal = cards.filter(isLesson).length;
+  var html = '';
+  if (mode === 'all') html = '共 <b>' + cards.length + '</b> 张 · 当前列表 <b>' + session.ids.length + '</b> 张';
+  else html = '今天该学 <b>' + (g.due.length + g.lesson.length + g.fresh.length) + '</b> 张（到期复习 ' + g.due.length + ' · 今天新学 ' + g.lesson.length + ' · 新卡 ' + g.fresh.length + '）';
+  html += '<br>早上·长期计划：复习额度还剩 ' + q.review + '/' + REVIEW_LIMIT + '，新卡额度还剩 ' + q.fresh + '/' + NEW_LIMIT;
+  html += '<br>晚上·当天新学：' + (nLessonTotal ? '剩 ' + g.lesson.length + ' / 共 ' + nLessonTotal + ' 张' : '今天没有新学批次');
+  $('stats').innerHTML = html;
+}
+function render(){
+  document.querySelectorAll('.tab').forEach(function(t){ t.classList.toggle('on', t.dataset.mode === mode); });
+  renderStats();
+  var v = $('view'), a = $('actions');
+  var id = session.ids[session.i], c = byId[id];
+  if (!c) {
+    var msg = mode === 'today' ? '今天该学的都过完了 🎉<br>想多学可以切到「全部卡片」。' : mode === 'lesson' ? '今天新学全部过完了 🎉<br>明天起它们会按间隔进入长期计划。' : '没有符合条件的卡片。';
+    v.innerHTML = '<div class="empty">' + msg + '</div>';
+    a.innerHTML = '';
+    if (mode === 'lesson' && !cards.some(isLesson)) { mode = 'today'; buildSession(); }
+    return;
+  }
+  var p = prog(c);
+  var meta = '<span class="pill">#' + c.sort_order + '</span><span class="pill">' + esc(c.topic) + '</span><span class="pill">' + esc(c.card_type) + '</span>'
+    + (isLesson(c) ? '<span class="pill new">今天新学</span>' : '')
+    + '<span class="pill">' + (p && p.due ? LEVEL[p.box || 0] + ' · 下次 ' + dayKey(p.due) : '新卡') + '</span>'
+    + '<span style="margin-left:auto">' + (session.i + 1) + ' / ' + session.ids.length + '</span>';
+  var html = '<div class="card"><div class="meta">' + meta + '</div><div class="text">' + esc(c.front) + '</div>';
+  if (session.flipped) {
+    html += '<div class="back text">' + esc(c.back) + '</div>';
+    html += '<div class="foot">规则：' + esc(c.rule) + (c.source ? '\n出处：' + esc(c.source) : '') + (c.needs_review ? '\n⚠️ 这张卡标了「待核对」' : '') + '</div>';
+  }
+  html += '</div>';
+  v.innerHTML = html;
+  if (!session.flipped) a.innerHTML = '<button class="nav" id="bPrev">‹</button><button class="flip" id="bFlip">翻面看自测</button><button class="nav" id="bNext">›</button>';
+  else a.innerHTML = '<button class="again" data-g="0">忘了</button><button class="hard" data-g="1">模糊</button><button class="good" data-g="2">记得</button>';
+  savePos();
+}
+var lastTap = 0;
+function act(fn){ var n = Date.now(); if (n - lastTap < 250) return; lastTap = n; fn(); }
+function flip(){ session.flipped = true; render(); window.scrollTo({ top: 0 }); }
+function go(d){ if (!session.ids.length) return; session.i = (session.i + d + session.ids.length) % session.ids.length; session.flipped = false; render(); window.scrollTo({ top: 0 }); }
+function doGrade(g){
+  var c = byId[session.ids[session.i]]; if (!c) return;
+  grade(c, g);
+  if (mode === 'all') { go(1); return; }
+  session.ids.splice(session.i, 1);
+  if (session.i >= session.ids.length) session.i = 0;
+  session.flipped = false; render(); window.scrollTo({ top: 0 });
+}
+$('actions').addEventListener('click', function(e){
+  var b = e.target.closest('button'); if (!b) return;
+  act(function(){
+    if (b.id === 'bFlip') flip(); else if (b.id === 'bPrev') go(-1); else if (b.id === 'bNext') go(1);
+    else if (b.dataset.g) doGrade(Number(b.dataset.g));
+  });
+});
+$('view').addEventListener('click', function(e){ if (!session.flipped && !e.target.closest('a')) act(flip); });
+document.addEventListener('keydown', function(e){
+  if (e.target.tagName === 'INPUT' || $('dlg').open) return;
+  if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (!session.flipped) flip(); }
+  else if (session.flipped && '123'.indexOf(e.key) >= 0) doGrade(Number(e.key) - 1);
+  else if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1);
+});
+$('tabs').addEventListener('click', function(e){ var t = e.target.closest('.tab'); if (!t) return; mode = t.dataset.mode; buildSession(); });
+$('topic').addEventListener('change', function(){ buildSession(); });
+var qTimer; $('q').addEventListener('input', function(){ clearTimeout(qTimer); qTimer = setTimeout(function(){ buildSession(); }, 200); });
+
+/* ===== 设置 ===== */
+$('btnSettings').onclick = function(){ $('repo').value = settings.repo; $('token').value = settings.token || ''; $('dlgMsg').textContent = ''; $('dlg').showModal(); };
+$('btnClose').onclick = function(){ $('dlg').close(); };
+$('btnSave').onclick = function(){
+  settings.repo = $('repo').value.trim() || guessRepo();
+  settings.token = $('token').value.trim();
+  lsSet(LS.set, settings);
+  if (!settings.token) { $('dlgMsg').textContent = '已清除令牌，进度只存本机。'; setSync('仅本机'); return; }
+  $('dlgMsg').textContent = '正在连接…';
+  pullRemote().then(function(rem){
+    state = merge(state, rem.data); lsSet(LS.state, state); dirty = true;
+    return push();
+  }).then(function(){ $('dlgMsg').textContent = '✅ 已连接，进度已合并同步。'; buildSession(true); })
+    .catch(function(e){ $('dlgMsg').textContent = '❌ 连接失败：' + e.message + '。检查令牌权限（Contents: Read and write）和仓库名。'; });
+};
+$('btnExport').onclick = function(){
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(state, null, 1)], { type:'application/json' }));
+  a.download = 'progress-' + todayKey() + '.json'; a.click();
+};
+$('fileImport').onchange = function(e){
+  var f = e.target.files[0]; if (!f) return;
+  f.text().then(function(t){ state = merge(state, JSON.parse(t)); lsSet(LS.state, state); schedulePush(); buildSession(true); $('dlgMsg').textContent = '✅ 已导入并合并。'; })
+   .catch(function(){ $('dlgMsg').textContent = '❌ 文件格式不对。'; });
+};
+
+/* ===== 启动 ===== */
+function boot(){
+  setSync('载入中…');
+  Promise.all([
+    fetch('data/cards.json', { cache:'no-cache' }).then(function(r){ return r.json(); }),
+    pullRemote().catch(function(e){ setSync('读取云端进度失败：' + e.message, true); return { data:null }; })
+  ]).then(function(res){
+    cards = res[0]; byId = {}; cards.forEach(function(c){ byId[c.id] = c; });
+    if (res[1].data) state = merge(state, res[1].data);
+    lsSet(LS.state, state);
+    var topics = []; cards.slice().sort(bySort).forEach(function(c){ if (topics.indexOf(c.topic) < 0) topics.push(c.topic); });
+    $('topic').innerHTML = '<option value="">全部主题</option>' + topics.map(function(t){ return '<option>' + esc(t) + '</option>'; }).join('');
+    if (mode === 'lesson' && !cards.some(isLesson)) mode = 'today';
+    if (!lsGet(LS.pos, {}).mode && cards.some(function(c){ return isLesson(c) && isNew(c); }) && new Date().getHours() >= 18) mode = 'lesson';
+    if (!document.getElementById('sync').classList.contains('err')) setSync(settings.token ? '已同步' : '仅本机（⚙︎ 可开多设备同步）');
+    buildSession();
+  }).catch(function(e){ $('view').innerHTML = '<div class="empty">载入卡片失败：' + esc(e.message) + '<br>检查网络后刷新。</div>'; });
+}
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+boot();
+</script>
+</body>
+</html>
