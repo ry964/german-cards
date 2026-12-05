@@ -76,9 +76,9 @@ data/progress.json     复习进度（App 通过 GitHub API 写入，别手动�
 tools/validate.py      写卡校验（§4.6），Actions 也会跑，有错不部署
 tools/build_feed.py    生成 App + 给 AI 看的纯文本到 _site/
 extract/               逐日忠实转录（Week06-2026-12-04.md …）
-images/WeekXX/         归档照片（用户发的原图，可选；没有就不放）
+images/                不放进本仓库（课本页照片有版权，仓库是公开的）；原图在用户电脑 ~/WorkBuddy/2026-11-23-22-32-41/german-grammar-staging/images/
 course-notes.md        课程安排备注（给 AI 的背景，不进卡片）
-docs/                  历史存档
+docs/                  历史存档（docs/workbuddy/：旧建卡 SQL/JSON 留档、口语陪练 prompt）
 .github/workflows/pages.yml   push / 每天 04:05 自动校验 + 部署
 ```
 
@@ -226,7 +226,7 @@ git add data/cards.json extract/ && git commit -m "卡片：YYYY-MM-DD 批次 N 
 
 ## 7. 当前进度（随手更新）
 
-- **2026-12-05 迁移**：从 WorkBuddy 只读接口导入 101 张卡（#1–#101，id 29–130）和每张卡的复习进度（盒号 / 下次复习日 / 自评次数）。WorkBuddy 原图和原始转录文件未能取回，只有 `extract/Week06-2026-12-04.md`。
+- **2026-12-05 迁移**：从 WorkBuddy 只读接口导入 101 张卡（#1–#101，id 29–130）和每张卡的复习进度（盒号 / 下次复习日 / 自评次数）。之后在用户电脑 `~/WorkBuddy/2026-11-23-22-32-41/` 找到了 WorkBuddy 工作区：全部转录（L02–L05、语音、导图、第 6 周）已拷进 `extract/`，建卡留档进 `docs/workbuddy/cards/`。105 张原图（60 MB）留在用户电脑，不放进公开仓库。
 - **2026-12-04 批次已建卡**：10 张，#102–#111（id 131–140），`lesson_date = 2026-12-05`（12-04 的课，次日建卡，当晚睡前复习）。范围到课本第 24 条；25–37 条未学，未做。详见 `extract/Week06-2026-12-04.md` 状态头。
 - 下一步：等用户发第 6 周后续课的照片。
 
