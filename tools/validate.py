@@ -14,6 +14,7 @@ def main():
     cards = json.loads((ROOT / "data/cards.json").read_text(encoding="utf-8"))
     errs, warns = [], []
     ids, sorts, legacy = set(), [], []
+    seen_de, n_items = {}, 0
     for c in cards:
         tag = f"#{c.get('sort_order')} (id {c.get('id')})"
         for k in REQUIRED:
@@ -47,12 +48,40 @@ def main():
             errs.append(f"{tag} lesson_date 格式应为 YYYY-MM-DD 或 null")
         if not c.get("tags"):
             warns.append(f"{tag} tags 为空")
+        # 句子卡（§4.9）：每张原卡至少 1 句；一句一卡，看中文说德语
+        its = c.get("items")
+        if not isinstance(its, list) or not its:
+            errs.append(f"{tag} 缺少句子卡 items（每张卡至少拆出 1 句，见 AGENTS.md §4.9）")
+            its = []
+        for k, it in enumerate(its, 1):
+            itag = f"#{c.get('sort_order')}-{k}"
+            if it.get("n") != k:
+                errs.append(f"{itag} 序号 n 应为 {k}（从 1 连续，只往后加）")
+            for f in ("zh", "de", "focus"):
+                if not str(it.get(f, "")).strip():
+                    errs.append(f"{itag} 缺 {f}")
+            if it.get("kind", "say") not in ("say", "qa"):
+                errs.append(f"{itag} kind 只能是 say 或 qa")
+            if len(it.get("focus", "")) > 45:
+                warns.append(f"{itag} 重点超过 45 字，只写一个点")
+            for f in ("zh", "de", "focus", "gloss"):
+                v = str(it.get(f, ""))
+                if "**" in v or "\\n" in v or "\n" in v:
+                    errs.append(f"{itag} {f} 有 Markdown 残留或换行")
+            g = it.get("gloss", "")
+            if g and any("=" not in t for t in g.split(" · ")):
+                errs.append(f"{itag} gloss 格式应为「德语=英文 · 德语=英文」")
+            key = it.get("de", "").strip()
+            if key in seen_de:
+                warns.append(f"{itag} 德语和 {seen_de[key]} 重复")
+            seen_de.setdefault(key, itag)
+            n_items += 1
     if sorted(sorts) != list(range(1, len(cards) + 1)):
         errs.append("sort_order 不是从 1 开始连续不重复（# 编号被陪练 AI 引用，只能往后追加，不要重排）")
 
     prog = json.loads((ROOT / "data/progress.json").read_text(encoding="utf-8"))
     for k in prog.get("progress", {}):
-        if int(k) not in ids:
+        if int(k.split("-")[0]) not in ids:
             warns.append(f"progress 里有不存在的卡 id {k}")
 
     if legacy:
@@ -61,7 +90,7 @@ def main():
         print("⚠️ ", w)
     for e in errs:
         print("❌", e)
-    print(f"共 {len(cards)} 张卡；错误 {len(errs)}，提醒 {len(warns)}")
+    print(f"共 {len(cards)} 张卡、{n_items} 句；错误 {len(errs)}，提醒 {len(warns)}")
     sys.exit(1 if errs else 0)
 
 
