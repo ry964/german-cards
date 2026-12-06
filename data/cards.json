@@ -2496,6 +2496,15 @@
     "de": "Was machst du gern?",
     "gloss": "Was=what · machst=do · du=you · gern=gladly",
     "focus": "问句里 gern 在主语后面"
+   },
+   {
+    "n": 4,
+    "kind": "dq",
+    "q": "Was machst du gern?",
+    "zh": "问：你喜欢做什么？　答：我喜欢学德语。",
+    "de": "Ich lerne gern Deutsch.",
+    "gloss": "Ich=I · lerne=learn · gern=gladly · Deutsch=German",
+    "focus": "gern 紧跟在动词后面"
    }
   ]
  },
@@ -2551,6 +2560,33 @@
     "de": "Ich arbeite als …",
     "gloss": "Ich=I · arbeite=work · als=as",
     "focus": "职业：arbeiten als，不加冠词"
+   },
+   {
+    "n": 6,
+    "kind": "dq",
+    "q": "Wie heißt du?",
+    "zh": "问：你叫什么名字？　答：我叫……（说你自己的）",
+    "de": "Ich heiße … / Mein Name ist …",
+    "gloss": "Ich=I · heiße=am-called · Mein=my · Name=name · ist=is",
+    "focus": "回答：Ich heiße … 或 Mein Name ist …"
+   },
+   {
+    "n": 7,
+    "kind": "dq",
+    "q": "Woher kommst du?",
+    "zh": "问：你从哪里来？　答：我来自……（说你自己的）",
+    "de": "Ich komme aus …",
+    "gloss": "Ich=I · komme=come · aus=from",
+    "focus": "问 woher，答 kommen aus"
+   },
+   {
+    "n": 8,
+    "kind": "dq",
+    "q": "Wo wohnst du?",
+    "zh": "问：你住在哪儿？　答：我住在……（说你自己的）",
+    "de": "Ich wohne in …",
+    "gloss": "Ich=I · wohne=live · in=in",
+    "focus": "问 wo，答 wohnen in；ich wohne，不是 wohnst"
    }
   ]
  },
@@ -3209,31 +3245,35 @@
   "items": [
    {
     "n": 1,
-    "zh": "早上好！（正式）",
+    "zh": "上午去办事窗口，跟不认识的工作人员打招呼",
     "de": "Guten Morgen!",
     "gloss": "Guten=good · Morgen=morning",
-    "focus": "跟不熟的人：早上 Guten Morgen"
+    "focus": "跟不熟的人：早上 Guten Morgen",
+    "cn": "早上好！（正式）"
    },
    {
     "n": 2,
-    "zh": "您好！（白天，正式）",
+    "zh": "白天见到不熟的人（比如面试官），打招呼",
     "de": "Guten Tag!",
     "gloss": "Guten=good · Tag=day",
-    "focus": "拿不准就用 Guten Tag，几乎不会错"
+    "focus": "拿不准就用 Guten Tag，几乎不会错",
+    "cn": "您好！（白天，正式）"
    },
    {
     "n": 3,
-    "zh": "你好！（熟人，对一个人）",
+    "zh": "路上碰到一个同学，打招呼",
     "de": "Grüß dich!",
     "gloss": "Grüß=greet · dich=you",
-    "focus": "对一个人 dich；对几个人 Grüß euch!"
+    "focus": "对一个人 dich；对几个人 Grüß euch!",
+    "cn": "你好！（熟人，对一个人）"
    },
    {
     "n": 4,
-    "zh": "大家好！（进门看见一屋人）",
+    "zh": "你进门，看见一屋子熟人",
     "de": "Hallo zusammen!",
     "gloss": "Hallo=hello · zusammen=together",
-    "focus": "对一群人：Hallo zusammen!"
+    "focus": "对一群人：Hallo zusammen!",
+    "cn": "大家好！（进门看见一屋人）"
    }
   ]
  },
@@ -3261,38 +3301,52 @@
   "items": [
    {
     "n": 1,
-    "zh": "您好吗？（对老师、长辈）",
+    "zh": "见到老师，问候她最近怎么样",
     "de": "Wie geht es Ihnen?",
     "gloss": "Wie=how · geht=goes · es=it · Ihnen=to-you(formal)",
-    "focus": "对不熟的人把 dir 换成 Ihnen"
+    "focus": "对不熟的人把 dir 换成 Ihnen",
+    "cn": "您好吗？（对老师、长辈）"
    },
    {
     "n": 2,
-    "zh": "咋样？（对熟人，随便）",
+    "zh": "见到好朋友，随口问一句最近咋样",
     "de": "Wie geht’s?",
     "gloss": "Wie=how · geht=goes · ’s=it",
-    "focus": "’s 是 es 缩进去的"
+    "focus": "’s 是 es 缩进去的",
+    "cn": "咋样？（对熟人，随便）"
    },
    {
     "n": 3,
-    "zh": "我过得很好。",
+    "zh": "朋友问你过得怎么样，你过得很好",
     "de": "Mir geht es gut.",
     "gloss": "Mir=to-me · geht=goes · es=it · gut=well",
-    "focus": "人用 mir，不用 ich"
+    "focus": "人用 mir，不用 ich",
+    "cn": "我过得很好。"
    },
    {
     "n": 4,
-    "zh": "还行，一般般。",
+    "zh": "朋友问你怎么样，你觉得一般般",
     "de": "Es geht so.",
     "gloss": "Es=it · geht=goes · so=so",
-    "focus": "不好不坏就说 Es geht so."
+    "focus": "不好不坏就说 Es geht so.",
+    "cn": "还行，一般般。"
    },
    {
     "n": 5,
-    "zh": "你一切都还好吗？",
+    "zh": "关心一下朋友，问他一切都还好吗",
     "de": "Alles gut bei dir?",
     "gloss": "Alles=everything · gut=good · bei=at · dir=you",
-    "focus": "熟人间另一种问法"
+    "focus": "熟人间另一种问法",
+    "cn": "你一切都还好吗？"
+   },
+   {
+    "n": 6,
+    "kind": "dq",
+    "q": "Wie geht es dir?",
+    "zh": "问：你好吗？　答：我很好。／还行。",
+    "de": "Mir geht es gut. / Es geht so.",
+    "gloss": "Mir=to-me · geht=goes · es=it · gut=well · Es=it · geht=goes · so=so",
+    "focus": "回答用 mir，不用 ich"
    }
   ]
  },
@@ -3320,31 +3374,35 @@
   "items": [
    {
     "n": 1,
-    "zh": "非常感谢。",
+    "zh": "别人帮了你大忙，你郑重地道谢",
     "de": "Vielen Dank.",
     "gloss": "Vielen=many · Dank=thanks",
-    "focus": "道谢三档：Danke → Dankeschön → Vielen Dank"
+    "focus": "道谢三档：Danke → Dankeschön → Vielen Dank",
+    "cn": "非常感谢。"
    },
    {
     "n": 2,
-    "zh": "你呢？／您呢？",
+    "zh": "回答完问候，反问对方（熟人／正式各说一句）",
     "de": "Und dir? / Und Ihnen?",
     "gloss": "Und=and · dir=to-you · Ihnen=to-you(formal)",
-    "focus": "反问回去，话不会断；还是「对你」那套"
+    "focus": "反问回去，话不会断；还是「对你」那套",
+    "cn": "你呢？／您呢？"
    },
    {
     "n": 3,
-    "zh": "谢谢，我很好。你呢？",
+    "zh": "朋友问你好吗：先道谢，说你很好，再反问他",
     "de": "Danke, mir geht es gut. Und dir?",
     "gloss": "Danke=thanks · mir=to-me · geht=goes · es=it · gut=well · Und=and · dir=to-you",
-    "focus": "道谢 ＋ 回答 ＋ 反问，一口气说完"
+    "focus": "道谢 ＋ 回答 ＋ 反问，一口气说完",
+    "cn": "谢谢，我很好。你呢？"
    },
    {
     "n": 4,
-    "zh": "我也挺好，谢谢！",
+    "zh": "朋友反问你，你也挺好，顺便道谢",
     "de": "Auch gut, danke!",
     "gloss": "Auch=also · gut=well · danke=thanks",
-    "focus": "回应时 Auch gut 就够"
+    "focus": "回应时 Auch gut 就够",
+    "cn": "我也挺好，谢谢！"
    }
   ]
  },
@@ -3384,6 +3442,24 @@
     "de": "Guten Tag! – Guten Tag! Wie geht es Ihnen? – Danke, mir geht es gut. Und Ihnen? – Auch gut, danke. Auf Wiedersehen!",
     "gloss": "Guten=good · Tag=day · Wie=how · geht=goes · es=it · Ihnen=to-you · Danke=thanks · mir=to-me · gut=well · Und=and · Auch=also · Auf=on · Wiedersehen=seeing-again",
     "focus": "骨架和随便版一样，只换称呼：dir → Ihnen"
+   },
+   {
+    "n": 3,
+    "kind": "dq",
+    "q": "Hallo! Na, alles fit?",
+    "zh": "问：嗨！咋样，还行吗？　答：我超好。你呢？",
+    "de": "Mir geht’s super. Und dir?",
+    "gloss": "Mir=to-me · geht=goes · ’s=it · super=great · Und=and · dir=to-you",
+    "focus": "答完记得反问 Und dir?"
+   },
+   {
+    "n": 4,
+    "kind": "dq",
+    "q": "Guten Tag! Wie geht es Ihnen?",
+    "zh": "问：您好！您最近怎么样？　答：谢谢，我很好。您呢？",
+    "de": "Danke, mir geht es gut. Und Ihnen?",
+    "gloss": "Danke=thanks · mir=to-me · geht=goes · es=it · gut=well · Und=and · Ihnen=to-you(formal)",
+    "focus": "对「您」反问用 Und Ihnen?"
    }
   ]
  },
@@ -3436,6 +3512,15 @@
     "de": "Im Winter ist es sehr kalt.",
     "gloss": "Im=in-the · Winter=winter · ist=is · es=it · sehr=very · kalt=cold",
     "focus": "说季节：Im Winter / Im Sommer …"
+   },
+   {
+    "n": 5,
+    "kind": "dq",
+    "q": "Wie ist das Wetter heute?",
+    "zh": "问：今天天气怎么样？　答：今天很冷。",
+    "de": "Heute ist es sehr kalt.",
+    "gloss": "Heute=today · ist=is · es=it · sehr=very · kalt=cold",
+    "focus": "Heute ist es ＋ 形容词"
    }
   ]
  },
@@ -3547,6 +3632,15 @@
     "de": "Heute ist es sehr warm. Gehen wir zusammen ein Eis essen?",
     "gloss": "Heute=today · ist=is · es=it · sehr=very · warm=warm · Gehen=go · wir=we · zusammen=together · ein=an · Eis=ice-cream · essen=to-eat",
     "focus": "提议：Gehen wir … essen?"
+   },
+   {
+    "n": 5,
+    "kind": "dq",
+    "q": "Was möchtest du machen?",
+    "zh": "问：你想做什么？　答：我想去公园。",
+    "de": "Ich möchte in den Park gehen.",
+    "gloss": "Ich=I · möchte=would-like · in=into · den=the · Park=park · gehen=to-go",
+    "focus": "möchte 第二位，gehen 放句尾"
    }
   ]
  },
@@ -3638,6 +3732,15 @@
     "de": "Manchmal stehe ich gegen 8 Uhr auf.",
     "gloss": "Manchmal=sometimes · stehe=stand · ich=I · gegen=around · 8=8 · Uhr=o’clock · auf=up",
     "focus": "Manchmal 占第一位 → stehe ich"
+   },
+   {
+    "n": 3,
+    "kind": "dq",
+    "q": "Um wie viel Uhr stehst du auf?",
+    "zh": "问：你几点起床？　答：我七点四十五起床。",
+    "de": "Ich stehe Viertel vor 8 auf.",
+    "gloss": "Ich=I · stehe=stand · Viertel=quarter · vor=before · 8=8 · auf=up",
+    "focus": "7:45 说 Viertel vor 8；auf 在句尾"
    }
   ]
  },
@@ -4321,6 +4424,15 @@
     "de": "Er liebt Katzen.",
     "gloss": "Er=he · liebt=loves · Katzen=cats",
     "focus": "说「他」时 liebe 换成 liebt"
+   },
+   {
+    "n": 7,
+    "kind": "dq",
+    "q": "Was isst du gern?",
+    "zh": "问：你喜欢吃什么？　答：我喜欢吃……（说你自己的）",
+    "de": "Ich esse gern …",
+    "gloss": "Ich=I · esse=eat · gern=gladly",
+    "focus": "答：Ich esse gern ＋ 吃的东西"
    }
   ]
  },
@@ -4467,10 +4579,11 @@
   "items": [
    {
     "n": 1,
-    "zh": "这本书多少钱？",
+    "zh": "在书店拿起一本书，问店员多少钱",
     "de": "Wieviel kostet das Buch?",
     "gloss": "Wieviel=how-much · kostet=costs · das=the · Buch=book",
-    "focus": "东西当主语：Wieviel kostet …?"
+    "focus": "东西当主语：Wieviel kostet …?",
+    "cn": "这本书多少钱？"
    },
    {
     "n": 2,
@@ -4499,6 +4612,15 @@
     "de": "2,79 Euro und -,39 Euro macht zusammen 3,18 Euro.",
     "gloss": "und=and · macht=makes · zusammen=together",
     "focus": "加：und / plus；一共：macht zusammen"
+   },
+   {
+    "n": 6,
+    "kind": "dq",
+    "q": "Wieviel kostet das Buch?",
+    "zh": "问：这本书多少钱？　答：7 欧 89。",
+    "de": "Das Buch kostet sieben Euro neunundachtzig.",
+    "gloss": "Das=the · Buch=book · kostet=costs · sieben=seven · Euro=euro · neunundachtzig=nine-and-eighty",
+    "focus": "答：… kostet ＋ 价钱；89 先说个位"
    }
   ]
  },
@@ -4590,17 +4712,19 @@
   "items": [
    {
     "n": 1,
-    "zh": "我想要一份炸肉排配薯条。（客气说法）",
+    "zh": "点菜：客气地说你要一份炸肉排配薯条",
     "de": "Ich hätte gern ein Schnitzel mit Pommes Frites.",
     "gloss": "Ich=I · hätte=would-have · gern=gladly · ein=a · Schnitzel=cutlet · mit=with · Pommes=fries · Frites=fries",
-    "focus": "点餐最常用：Ich hätte gern …（比 Ich möchte 更客气）"
+    "focus": "点餐最常用：Ich hätte gern …（比 Ich möchte 更客气）",
+    "cn": "我想要一份炸肉排配薯条。（客气说法）"
    },
    {
     "n": 2,
-    "zh": "您可以推荐点什么吗？",
+    "zh": "看不懂菜单，请服务员给你推荐",
     "de": "Können Sie mir etwas empfehlen?",
     "gloss": "Können=can · Sie=you · mir=to-me · etwas=something · empfehlen=to-recommend",
-    "focus": "你问就是 mir（给我）；服务员说是 Ihnen"
+    "focus": "你问就是 mir（给我）；服务员说是 Ihnen",
+    "cn": "您可以推荐点什么吗？"
    },
    {
     "n": 3,
@@ -4611,10 +4735,11 @@
    },
    {
     "n": 4,
-    "zh": "今天有什么优惠吗？",
+    "zh": "问服务员今天有没有特价",
     "de": "Gibt es heute etwas im Angebot?",
     "gloss": "Gibt=gives · es=it · heute=today · etwas=something · im=in-the · Angebot=offer",
-    "focus": "「有没有…?」：es gibt 调个位置 → Gibt es …?"
+    "focus": "「有没有…?」：es gibt 调个位置 → Gibt es …?",
+    "cn": "今天有什么优惠吗？"
    }
   ]
  },
@@ -4706,31 +4831,35 @@
   "items": [
    {
     "n": 1,
-    "zh": "请拿账单来。",
+    "zh": "吃完了，叫服务员拿账单",
     "de": "Die Rechnung bitte.",
     "gloss": "Die=the · Rechnung=bill · bitte=please",
-    "focus": "最常用的一句"
+    "focus": "最常用的一句",
+    "cn": "请拿账单来。"
    },
    {
     "n": 2,
-    "zh": "买单，谢谢。",
+    "zh": "想结账，说最短的那句",
     "de": "Zahlen bitte.",
     "gloss": "Zahlen=to-pay · bitte=please",
-    "focus": "更短的说法"
+    "focus": "更短的说法",
+    "cn": "买单，谢谢。"
    },
    {
     "n": 3,
-    "zh": "请把账单拿给我们。",
+    "zh": "一桌人吃完，请服务员把账单拿给你们",
     "de": "Bitte bringen Sie uns die Rechnung.",
     "gloss": "Bitte=please · bringen=bring · Sie=you · uns=to-us · die=the · Rechnung=bill",
-    "focus": "一个人 mir，一桌人 uns"
+    "focus": "一个人 mir，一桌人 uns",
+    "cn": "请把账单拿给我们。"
    },
    {
     "n": 4,
-    "zh": "我们想买单。（客气说法）",
+    "zh": "客气地告诉服务员：我们想买单",
     "de": "Wir würden gern zahlen.",
     "gloss": "Wir=we · würden=would · gern=gladly · zahlen=to-pay",
-    "focus": "整块记，不用拆"
+    "focus": "整块记，不用拆",
+    "cn": "我们想买单。（客气说法）"
    },
    {
     "n": 5,
@@ -4780,10 +4909,12 @@
    },
    {
     "n": 2,
-    "zh": "分开还是一起？——一起付，谢谢。",
-    "de": "Getrennt oder zusammen? – Zusammen, bitte.",
-    "gloss": "Getrennt=separately · oder=or · zusammen=together · bitte=please",
-    "focus": "回答直接说 Zusammen, bitte."
+    "kind": "dq",
+    "q": "Getrennt oder zusammen?",
+    "zh": "问：分开付还是一起付？　答：一起付，谢谢。",
+    "de": "Zusammen, bitte.",
+    "gloss": "Zusammen=together · bitte=please",
+    "focus": "这里的 zusammen＝一起付"
    }
   ]
  },
@@ -5086,10 +5217,12 @@
    },
    {
     "n": 5,
-    "zh": "你喝啤酒吗？——不，我更想要苹果汁。",
-    "de": "Trinkst du Bier? – Nein, lieber einen Apfelsaft.",
-    "gloss": "Trinkst=drink · du=you · Bier=beer · Nein=no · lieber=rather · einen=an · Apfelsaft=apple-juice",
-    "focus": "对话里可以把动词省掉，只说 lieber …"
+    "kind": "dq",
+    "q": "Trinkst du Bier?",
+    "zh": "问：你喝啤酒吗？　答：不，我更想要苹果汁。",
+    "de": "Nein, lieber einen Apfelsaft.",
+    "gloss": "Nein=no · lieber=rather · einen=an · Apfelsaft=apple-juice",
+    "focus": "对话里省掉动词，只说 lieber ＋ 想要的东西"
    }
   ]
  },
@@ -5215,6 +5348,15 @@
     "de": "Das Schnitzel ist sehr lecker.",
     "gloss": "Das=the · Schnitzel=cutlet · ist=is · sehr=very · lecker=tasty",
     "focus": "另一个说法：… ist sehr lecker"
+   },
+   {
+    "n": 8,
+    "kind": "dq",
+    "q": "Wie schmeckt es Ihnen?",
+    "zh": "服务员问：您觉得味道怎么样？　答：我觉得很好吃。",
+    "de": "Es schmeckt mir sehr gut.",
+    "gloss": "Es=it · schmeckt=tastes · mir=to-me · sehr=very · gut=good",
+    "focus": "回答用 mir，不用 ich"
    }
   ]
  },
@@ -5250,31 +5392,36 @@
    },
    {
     "n": 2,
-    "zh": "另外我再加一份沙拉。",
+    "zh": "点完主菜，你想再加一份沙拉",
     "de": "Dazu nehme ich noch einen Salat.",
     "gloss": "Dazu=with-that · nehme=take · ich=I · noch=also · einen=a · Salat=salad",
-    "focus": "Dazu 放句首 → nehme ich；在餐厅 nehmen＝点"
+    "focus": "Dazu 放句首 → nehme ich；在餐厅 nehmen＝点",
+    "cn": "另外我再加一份沙拉。"
    },
    {
     "n": 3,
-    "zh": "我还想要一份洋葱汤当前菜。",
+    "zh": "你还想点一份洋葱汤当前菜",
     "de": "Ich möchte noch eine Zwiebelsuppe als Vorspeise.",
     "gloss": "Ich=I · möchte=would-like · noch=also · eine=an · Zwiebelsuppe=onion-soup · als=as · Vorspeise=starter",
-    "focus": "als ＋ 名词＝当作……"
+    "focus": "als ＋ 名词＝当作……",
+    "cn": "我还想要一份洋葱汤当前菜。"
    },
    {
     "n": 4,
-    "zh": "这个我也要点。",
+    "zh": "朋友点了洋葱汤，你也想要一样的",
     "de": "Die möchte ich auch bestellen.",
     "gloss": "Die=that-one · möchte=would-like · ich=I · auch=also · bestellen=to-order",
-    "focus": "Die 指刚说的那道菜；bestellen＝点菜"
+    "focus": "Die 指刚说的那道菜；bestellen＝点菜",
+    "cn": "这个我也要点。"
    },
    {
     "n": 5,
-    "zh": "我想要一杯芬达。（回答喝什么）",
+    "kind": "dq",
+    "q": "Was möchten Sie trinken?",
+    "zh": "问：您想喝什么？　答：我想要一杯芬达。",
     "de": "Ich hätte gern eine Fanta.",
     "gloss": "Ich=I · hätte=would-have · gern=gladly · eine=a · Fanta=Fanta",
-    "focus": "我 → hätte，不带 n"
+    "focus": "点饮料也用 Ich hätte gern …"
    }
   ]
  },
@@ -5303,10 +5450,11 @@
   "items": [
    {
     "n": 1,
-    "zh": "干杯！（随便／正式）",
+    "zh": "举杯：跟朋友随便说一句，正式场合说一句",
     "de": "Prost! / Zum Wohl!",
     "gloss": "Prost=cheers · Zum=to-the · Wohl=well-being",
-    "focus": "Prost 随便，Zum Wohl 偏正式"
+    "focus": "Prost 随便，Zum Wohl 偏正式",
+    "cn": "干杯！（随便／正式）"
    },
    {
     "n": 2,
@@ -5317,17 +5465,20 @@
    },
    {
     "n": 3,
-    "zh": "你也一样！（对谁都能用）",
+    "kind": "dq",
+    "q": "Guten Appetit!",
+    "zh": "服务员说：祝您用餐愉快！　你回：您也一样！",
     "de": "Gleichfalls!",
     "gloss": "Gleichfalls=likewise",
-    "focus": "别人祝你，回一句 Gleichfalls"
+    "focus": "别人祝你，回一句 Gleichfalls，对谁都能用"
    },
    {
     "n": 4,
-    "zh": "你也是。／您也是。",
+    "zh": "朋友／服务员祝你用餐愉快，你回「你也是」",
     "de": "Dir auch. / Ihnen auch.",
     "gloss": "Dir=to-you · auch=too · Ihnen=to-you(formal)",
-    "focus": "回 dir / Ihnen，不是 du / Sie"
+    "focus": "回 dir / Ihnen，不是 du / Sie",
+    "cn": "你也是。／您也是。"
    }
   ]
  },

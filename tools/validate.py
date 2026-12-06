@@ -60,18 +60,20 @@ def main():
             for f in ("zh", "de", "focus"):
                 if not str(it.get(f, "")).strip():
                     errs.append(f"{itag} 缺 {f}")
-            if it.get("kind", "say") not in ("say", "qa"):
-                errs.append(f"{itag} kind 只能是 say 或 qa")
+            if it.get("kind", "say") not in ("say", "qa", "dq"):
+                errs.append(f"{itag} kind 只能是 say、qa 或 dq")
+            if it.get("kind") == "dq" and not str(it.get("q", "")).strip():
+                errs.append(f"{itag} dq（德语问德语答）缺德语问句 q")
             if len(it.get("focus", "")) > 45:
                 warns.append(f"{itag} 重点超过 45 字，只写一个点")
-            for f in ("zh", "de", "focus", "gloss"):
+            for f in ("zh", "de", "focus", "gloss", "q", "cn"):
                 v = str(it.get(f, ""))
                 if "**" in v or "\\n" in v or "\n" in v:
                     errs.append(f"{itag} {f} 有 Markdown 残留或换行")
             g = it.get("gloss", "")
             if g and any("=" not in t for t in g.split(" · ")):
                 errs.append(f"{itag} gloss 格式应为「德语=英文 · 德语=英文」")
-            key = it.get("de", "").strip()
+            key = (it.get("q", "") + " → " + it.get("de", "")).strip()
             if key in seen_de:
                 warns.append(f"{itag} 德语和 {seen_de[key]} 重复")
             seen_de.setdefault(key, itag)

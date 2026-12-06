@@ -91,7 +91,11 @@ def main():
     def item_line(it):
         pr = p(it) or {}
         nxt = day_key(pr["due"]) if pr.get("due") else "—"
-        return [f'{it["label"]}  中：{it["zh"]}', f'    德：{it["de"]}', f'    重点：{it["focus"]}',
+        if it.get("kind") == "dq":
+            head = [f'{it["label"]}  德语问：{it["q"]}', f'    答：{it["de"]}', f'    中文：{it["zh"]}']
+        else:
+            head = [f'{it["label"]}  中：{it["zh"]}' + (f'（意思：{it["cn"]}）' if it.get("cn") else ""), f'    德：{it["de"]}']
+        return head + [f'    重点：{it["focus"]}',
                 f'    掌握：{level(it)}　下次：{nxt}' + (f'　今日：{queue[it["id"]]}' if it["id"] in queue else "")]
 
     def lesson_label(c):
@@ -113,8 +117,9 @@ def main():
             "下次复习日期": day_key(pr["due"]) if pr.get("due") else "",
             "今日到期": any(it["card"] is c for it in items if it["id"] in queue),
             "正面全文": c["front"], "背面自测": c["back"],
-            "句子卡": [{"编号": it["label"], "中文": it["zh"], "德语": it["de"], "逐词英文": it.get("gloss", ""), "重点": it["focus"],
-                      "类型": "问答" if it.get("kind") == "qa" else "说句子", "掌握程度": level(it),
+            "句子卡": [{"编号": it["label"], "中文提示": it["zh"], "中文意思": it.get("cn", ""), "德语问": it.get("q", ""), "德语": it["de"],
+                      "逐词英文": it.get("gloss", ""), "重点": it["focus"],
+                      "类型": {"qa": "问答", "dq": "德语问德语答"}.get(it.get("kind"), "说句子"), "掌握程度": level(it),
                       "下次复习日期": day_key(p(it)["due"]) if p(it) and p(it).get("due") else "",
                       "今日队列": queue.get(it["id"], "")} for it in items if it["card"] is c],
         }
@@ -135,7 +140,7 @@ def main():
 
     # cards.txt
     out = [f"德语语法卡 · 全量卡片（纯文本）", head,
-           "说明：「#65」＝原卡编号，「#65-1」＝它下面的第 1 张句子卡。复习和出题以句子卡为单位：看中文说德语，「重点」是这句要记住的一点。",
+           "说明：「#65」＝原卡编号，「#65-1」＝它下面的第 1 张句子卡。复习和出题以句子卡为单位：看中文（或场景）说德语；「德语问」类是听德语提问、用德语回答；「重点」是这句要记住的一点。",
            "「讲解（原卡正面全文）」是背景，第一次学时看；「原卡自测」是旧版自测，留作参考。", ""]
     for r in rich:
         out += [f"===== #{r['编号']} (id {r['id']}) =====",
@@ -159,7 +164,7 @@ def main():
     tt = [f"今日待复习（选取按到期日、展示按编号；单位是句子卡）", head, f"共 {len(queue)} 句", ""]
     for name, lst in groups:
         lst = sorted(lst, key=lambda it: it["sort"])
-        tj[name] = [{"编号": it["label"], "中文": it["zh"], "德语": it["de"], "重点": it["focus"], "掌握程度": level(it),
+        tj[name] = [{"编号": it["label"], "中文提示": it["zh"], "德语问": it.get("q", ""), "德语": it["de"], "重点": it["focus"], "掌握程度": level(it),
                      "原卡": it["card"]["sort_order"], "主题": it["card"]["topic"]} for it in lst]
         tt.append(f"########## {name}：{len(lst)} 句 ##########")
         seen = set()
@@ -230,7 +235,7 @@ def main():
           f"【今日待复习】共 {len(queue)} 句（到期复习 {len(due)} / 今天新学 {len(lesson)} / 渐进新句 {len(fresh)}）"]
     for name, lst in groups:
         for it in sorted(lst, key=lambda it: it["sort"]):
-            br.append(f"  {it['label']} [{name[:4]}] {it['zh']} → {it['de']}")
+            br.append(f"  {it['label']} [{name[:4]}] " + (f"{it['q']} → {it['de']}" if it.get("kind") == "dq" else f"{it['zh']} → {it['de']}"))
     br += ["  （逐句和讲解见 today.txt）", "",
            "【知识边界】只练卡片库里有的；不做词汇卡、不做变格表、不教 A2；课程表是计划不是已掌握。",
            f"【复习机制】一句一卡，看中文说德语；间隔 {INTERVALS} 天；长期到期上限 {REVIEW_LIMIT} 句/天、新句 {NEW_LIMIT} 句/天；当天新学整批睡前复习；北京时间 4 点换日。", "",

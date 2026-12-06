@@ -46,11 +46,12 @@ button{cursor:pointer}
 .brand{font:600 17px/1 var(--serif);margin-right:auto}
 .brand small{font:400 13px var(--sans);color:var(--ink-3);margin-left:8px}
 .icon-btn{width:38px;height:38px;border-radius:50%;border:0;background:transparent;color:var(--ink-3);display:grid;place-items:center}
+.icon-btn[aria-pressed=true]{color:var(--de)}
 .sync{font-size:12.5px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:42vw}
 .sync.err{color:var(--again)}
 
 /* 模式切换：下划线式，比按钮组安静 */
-.seg{display:flex;gap:22px;margin:10px 2px 0;border-bottom:1px solid var(--line)}
+.seg{display:flex;gap:20px;margin:10px 2px 0;border-bottom:1px solid var(--line)}
 .seg button{border:0;background:none;padding:8px 0 9px;font-size:15px;color:var(--ink-3);border-bottom:2px solid transparent;margin-bottom:-1px}
 .seg button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--ink)}
 .seg .n{font-size:13px;margin-left:4px;font-variant-numeric:tabular-nums}
@@ -95,6 +96,19 @@ button{cursor:pointer}
 .gloss b{font:500 15px var(--serif);color:var(--de)}
 .gloss em{font:normal 11.5px var(--sans);color:var(--ink-3)}
 .focus{margin-top:18px;padding-left:12px;border-left:3px solid var(--good);color:var(--ink-2);font-size:16px;line-height:1.65}
+.dewrap{display:flex;align-items:flex-start;gap:10px}
+.dewrap .de{flex:1}
+.spk{display:flex;gap:6px;padding-top:4px;flex-shrink:0}
+.say{border:1px solid var(--line);background:var(--paper);color:var(--de);border-radius:999px;height:34px;min-width:34px;padding:0 9px;display:inline-grid;place-items:center;font-size:13px}
+.say svg{display:block}
+.gloss span[data-w]{cursor:pointer}
+.cn{margin-top:10px;color:var(--ink-2);font-size:16px}
+.ask .q{font:500 25px/1.45 var(--serif);color:var(--de)}
+.gradehint{margin-top:22px;font-size:13.5px;color:var(--ink-3);line-height:1.6}
+.listen{margin:auto 0;padding:30px 0 10px;text-align:center}
+.listen .how{font-size:14px;color:var(--ink-3);margin-bottom:18px}
+.play{width:84px;height:84px;border-radius:50%;border:0;background:var(--de);color:var(--paper);display:inline-grid;place-items:center}
+.listen .slowbtn{display:block;margin:14px auto 0;border:0;background:none;color:var(--de);font-size:15px}
 .more{margin-top:18px;border:0;background:none;padding:6px 0;color:var(--de);font-size:15px}
 .explain{margin-top:10px;background:var(--desk);border-radius:10px;padding:16px 18px;font-size:15.5px;line-height:1.85;color:var(--ink-2)}
 .explain .src{font-size:13px;color:var(--ink-3);margin:-2px 0 12px}
@@ -134,6 +148,8 @@ button{cursor:pointer}
 .dock button{border:0;border-radius:14px;min-height:56px;font-weight:600;font-size:16.5px}
 .flip{flex:1;background:var(--de);color:var(--paper)}
 .learn{flex:1;background:var(--learn);color:#fff}
+.lno{flex:1;background:var(--paper);color:var(--ink-2)}
+.lok{flex:1;background:var(--good);color:#fff}
 .nav{width:56px;background:var(--paper);color:var(--ink-3);font-size:22px!important;font-weight:400!important}
 .g{flex:1;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2}
 .g small{font-weight:400;font-size:12px;opacity:.88;margin-top:3px}
@@ -161,6 +177,7 @@ a{color:var(--de)}
   <div class="top">
     <div class="brand">德语卡片盒<small id="today"></small></div>
     <span id="sync" class="sync"></span>
+    <button class="icon-btn" id="btnSpeak" aria-label="看答案后自动朗读德语" title="看答案后自动朗读德语"></button>
     <button class="icon-btn" id="btnSettings" aria-label="同步设置" title="同步设置">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
     </button>
@@ -169,6 +186,7 @@ a{color:var(--de)}
   <div class="seg" id="seg" role="group" aria-label="复习范围">
     <button data-mode="today">今天<span class="n" id="nToday"></span></button>
     <button data-mode="lesson">睡前新学<span class="n" id="nLesson"></span></button>
+    <button data-mode="listen">听</button>
     <button data-mode="all">全部<span class="n" id="nAll"></span></button>
   </div>
 
@@ -234,7 +252,36 @@ var cards = [], cardById = {}, items = [], byId = {};
 var state = lsGet(LS.state, null) || { progress:{}, daily:{d:'',n:0,k:0}, log:{}, updated_at:0 };
 if (!state.log) state.log = {};
 var mode = lsGet(LS.pos, {}).mode || 'today';
-var session = { ids:[], i:0, flipped:false, finished:false, pause:false, last:null, gradedNow:0, groupTally:[0,0,0,0], expl:{} };
+var session = { ids:[], i:0, flipped:false, finished:false, pause:false, last:null, gradedNow:0, groupTally:[0,0,0,0], expl:{}, lt:{ok:0,no:0}, rq:{} };
+if (settings.autoSpeak === undefined) settings.autoSpeak = true;
+
+/* ===== 德语朗读：用手机 / 电脑自带的德语语音，不联网也能用 ===== */
+var deVoice = null, canSpeak = 'speechSynthesis' in window;
+function pickVoice(){
+  if (!canSpeak) return;
+  var vs = speechSynthesis.getVoices().filter(function(v){ return /^de([-_]|$)/i.test(v.lang); });
+  deVoice = vs.filter(function(v){ return /Anna|Helena|Petra|Markus|Yannick|Google/i.test(v.name); })[0] || vs.filter(function(v){ return /de[-_]DE/i.test(v.lang); })[0] || vs[0] || null;
+}
+if (canSpeak) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+function speakText(it){ return it.kind === 'dq' && !(session.flipped || isLearn(it)) ? it.q : it.kind === 'qa' ? '' : it.de; }
+function speak(text, slow){
+  if (!canSpeak || !text) return;
+  text = text.replace(/[↘↗]/g, '').replace(/…/g, ' ').replace(/\s[–-]\s/g, '. ').replace(/\s\/\s/g, ', ');
+  speechSynthesis.cancel();
+  var u = new SpeechSynthesisUtterance(text); u.lang = 'de-DE'; if (deVoice) u.voice = deVoice; u.rate = slow ? 0.7 : 0.95;
+  speechSynthesis.speak(u);
+}
+var SPK = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+var MUTE = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 5 6"/><path d="m21 9-5 6"/></svg>';
+function spkBtns(which){ return canSpeak ? '<span class="spk"><button class="say" data-say="' + which + '" aria-label="朗读">' + SPK + '</button><button class="say" data-say="' + which + '" data-slow="1" aria-label="慢速朗读">慢</button></span>' : ''; }
+function renderSpeakToggle(){ var b = $('btnSpeak'); if (!canSpeak) { b.hidden = true; return; } b.innerHTML = settings.autoSpeak ? SPK : MUTE; b.setAttribute('aria-pressed', !!settings.autoSpeak); b.title = settings.autoSpeak ? '看答案后自动朗读：开' : '看答案后自动朗读：关'; }
+/* 只在用户刚点过按钮时自动读（手机浏览器不允许没有点击就出声） */
+function autoSpeak(){
+  if (!settings.autoSpeak) return;
+  var it = current(); if (!it) return;
+  if (mode === 'listen') { if (!session.flipped) speak(listenText(it)); return; }
+  if (session.flipped || isLearn(it) || it.kind === 'dq') speak(speakText(it));
+}
 
 /* ===== 句子卡 ===== */
 function buildItems(){
@@ -242,7 +289,7 @@ function buildItems(){
   cards.slice().sort(function(a,b){ return a.sort_order - b.sort_order; }).forEach(function(c){
     cardById[c.id] = c;
     (c.items || []).forEach(function(x){
-      var it = { id: c.id + '-' + x.n, card: c, n: x.n, kind: x.kind || 'say', zh: x.zh, de: x.de, gloss: x.gloss || '', focus: x.focus || '',
+      var it = { id: c.id + '-' + x.n, card: c, n: x.n, kind: x.kind || 'say', zh: x.zh, de: x.de, q: x.q || '', cn: x.cn || '', gloss: x.gloss || '', focus: x.focus || '',
                  sort: c.sort_order * 1000 + x.n, label: '#' + c.sort_order + '-' + x.n };
       items.push(it); byId[it.id] = it;
     });
@@ -396,7 +443,7 @@ function glossHtml(line){
   var toks = line.replace(GLOSS, '').split(/\s+·\s+/).filter(Boolean);
   return '<div class="gloss" lang="de">' + toks.map(function(t){
     var i = t.indexOf('='); var de = i < 0 ? t : t.slice(0, i), en = i < 0 ? '' : t.slice(i + 1);
-    return '<span><b>' + esc(de) + '</b><em lang="en">' + esc(en || ' ') + '</em></span>';
+    return '<span data-w="' + esc(de) + '"><b>' + esc(de) + '</b><em lang="en">' + esc(en || ' ') + '</em></span>';
   }).join('') + '</div>';
 }
 function renderFront(text){
@@ -438,6 +485,7 @@ function renderCounts(){
 function doneCount(){ return session.ids.filter(function(id){ return gradedToday(byId[id]); }).length; }
 function undoBtn(){ var it = byId[session.last]; return it && rec(it) ? '<button class="undo" id="bUndo">撤回上一句</button>' : ''; }
 function renderProg(){
+  if (mode === 'listen') { var n = session.ids.length; $('prog').innerHTML = '<span>第 <b>' + Math.min(session.i + 1, n) + '</b> / ' + n + ' 句</span><div class="bar"><i style="width:' + (n ? 100 * Math.min(session.i, n) / n : 0) + '%"></i></div><span>听懂 ' + session.lt.ok + '</span>'; return; }
   if (mode === 'all') { $('prog').innerHTML = '<span>第 <b>' + (session.ids.length ? session.i + 1 : 0) + '</b> / ' + session.ids.length + ' 句</span><div class="bar"></div>' + undoBtn(); return; }
   var total = session.ids.length, done = doneCount();
   $('prog').innerHTML = '<span>已复习 <b>' + done + '</b> / ' + total + '</span><div class="bar"><i style="width:' + (total ? 100 * done / total : 0) + '%"></i></div><span>还剩 ' + (total - done) + '</span>' + undoBtn();
@@ -449,8 +497,10 @@ function explainOpen(it){ return session.expl[it.id] !== undefined ? session.exp
 function toggleExplain(){ var it = current(); if (!it) return; session.expl[it.id] = !explainOpen(it); render(false); if (session.expl[it.id]) { var x = document.querySelector('.explain'); if (x) x.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } }
 function answerHtml(it){
   var de = it.de, cls = it.kind === 'qa' ? 'de qa' : 'de' + (de.length > 70 ? ' long' : '');
-  var h = '<section class="answer"><div class="' + cls + '"' + (it.kind === 'qa' ? '' : ' lang="de"') + '>' + esc(de) + '</div>';
+  var h = '<section class="answer"><div class="dewrap"><div class="' + cls + '"' + (it.kind === 'qa' ? '' : ' lang="de"') + '>' + esc(de) + '</div>' + (it.kind === 'qa' ? '' : spkBtns('a')) + '</div>';
   if (it.gloss) h += glossHtml(it.gloss);
+  if (it.kind === 'dq') h += '<div class="cn">' + esc(it.zh) + '</div>';
+  else if (it.cn) h += '<div class="cn">中文意思：' + esc(it.cn) + '</div>';
   if (it.focus) h += '<div class="focus">' + esc(it.focus) + '</div>';
   var open = explainOpen(it);
   h += '<button class="more" data-explain aria-expanded="' + open + '">' + (open ? '收起讲解' : '看讲解') + '</button>';
@@ -459,6 +509,7 @@ function answerHtml(it){
     h += '<div class="explain"><div class="src">原卡 #' + c.sort_order + '　' + esc(c.topic) + '</div>' + renderFront(c.front)
       + '<div class="rule">一句话规则：' + esc(c.rule) + '</div></div>';
   }
+  if (!isLearn(it)) h += '<div class="gradehint">整句张口就来，才算「记得」；要在脑子里一个词一个词拼出来，算「模糊」。</div>';
   return h + '</section>';
 }
 function render(anim){
@@ -466,14 +517,16 @@ function render(anim){
   var v = $('view'), a = $('actions');
   if (session.pause) { renderPause(); a.innerHTML = ''; return; }
   var it = current();
+  if (mode === 'listen') { if (it) renderListen(it); else { renderListenDone(); a.innerHTML = ''; } return; }
   if (!it) { renderDone(); a.innerHTML = ''; return; }
   var r = rec(it), learnView = isLearn(it);
   var showAns = learnView || session.flipped;
   var tag = r ? '<span class="tag graded">已评：' + GRADE[r.g] + '</span>' : gradedToday(it) ? '<span class="tag graded">今天已评</span>' : isLesson(it) ? '<span class="tag">今天新学</span>' : '';
   var h = '<article class="card' + (anim ? ' in' : '') + '" id="card">'
     + '<div class="meta"><span class="num">' + it.label + '</span><span>' + esc(it.card.topic) + '</span>' + tag + '<span class="lvl">' + lvlText(it) + '</span></div>'
-    + '<div class="ask"><div class="how">' + (learnView ? '新句子：先看、跟着念两遍，再盖住说一遍' : it.kind === 'qa' ? '回答' : '用德语说出来') + '</div>'
-    + '<div class="zh' + (it.zh.length > 40 ? ' small' : '') + '">' + esc(it.zh) + '</div></div>';
+    + '<div class="ask"><div class="how">' + (learnView ? '新句子：先听、跟着念两遍，再盖住说一遍' : it.kind === 'qa' ? '回答' : it.kind === 'dq' ? '听德语提问，用德语回答' : it.cn ? '这个场景，用德语怎么说' : '用德语说出来') + '</div>'
+    + (it.kind === 'dq' ? '<div class="dewrap"><div class="q" lang="de">' + esc(it.q) + '</div>' + spkBtns('q') + '</div>'
+       : '<div class="zh' + (it.zh.length > 40 ? ' small' : '') + '">' + esc(it.zh) + '</div>') + '</div>';
   if (showAns) h += answerHtml(it);
   v.innerHTML = h + '</article>';
   var nav = '<button class="nav" id="bPrev" aria-label="上一句">‹</button>', navR = '<button class="nav" id="bNext" aria-label="下一句">›</button>';
@@ -485,6 +538,47 @@ function render(anim){
       return '<button class="g g' + g + (r && r.g === g ? ' cur' : '') + '" data-g="' + g + '">' + GRADE[g] + '<small>' + when + '再见</small></button>';
     }).join('');
   savePos();
+}
+/* ===== 听：只放声音，听懂了再看文字。不影响复习进度 ===== */
+function listenText(it){ return it.kind === 'dq' ? it.q : it.de; }
+function listenIds(){
+  var pool = items.filter(function(it){ return it.kind !== 'qa' && !isNew(it); });
+  var today = pool.filter(function(it){ var r = rec(it); return r && r.g !== 3; });
+  var rest = pool.filter(function(it){ return today.indexOf(it) < 0; }).sort(function(a, b){ return (prog(a).box || 0) - (prog(b).box || 0) || prog(a).due - prog(b).due; });
+  var list = today.concat(rest).slice(0, 20);
+  var seed = Number(todayKey().replace(/-/g, '')) % 2147483647;   // 每天固定的乱序，不按卡片顺序，避免靠顺序猜
+  for (var i = list.length - 1; i > 0; i--) { seed = seed * 16807 % 2147483647; var j = seed % (i + 1); var t = list[i]; list[i] = list[j]; list[j] = t; }
+  return list.map(function(it){ return it.id; });
+}
+function renderListen(it){
+  var h = '<article class="card in" id="card"><div class="meta"><span class="num">' + it.label + '</span><span>' + esc(it.card.topic) + '</span><span class="lvl">只听，不看字</span></div>';
+  if (!session.flipped) {
+    h += '<div class="listen"><div class="how">听一遍，说出它是什么意思。没听清就再放一遍。</div>'
+      + (canSpeak ? '<button class="play" data-say="l" aria-label="播放">' + SPK.replace(/18/g, '34') + '</button><button class="slowbtn" data-say="l" data-slow="1">慢速再放</button>'
+                  : '<p>这台设备的浏览器不能朗读德语。</p>') + '</div>';
+  } else {
+    var mean = it.kind === 'dq' ? it.zh.split('答：')[0].replace('问：', '').replace(/　$/, '') : (it.cn || it.zh);
+    h += '<section class="answer"><div class="dewrap"><div class="de' + (listenText(it).length > 70 ? ' long' : '') + '" lang="de">' + esc(listenText(it)) + '</div>' + spkBtns('l') + '</div>'
+      + (it.kind === 'dq' ? '' : (it.gloss ? glossHtml(it.gloss) : '')) + '<div class="cn">' + esc(mean) + '</div></section>';
+  }
+  $('view').innerHTML = h + '</article>';
+  var nav = '<button class="nav" id="bPrev" aria-label="上一句">‹</button>', navR = '<button class="nav" id="bNext" aria-label="下一句">›</button>';
+  $('actions').innerHTML = !session.flipped ? nav + '<button class="flip" id="bFlip">看文字</button>' + navR
+    : '<button class="lno" data-l="0">没听懂</button><button class="lok" data-l="1">听懂了</button>';
+}
+function renderListenDone(){
+  var t = session.lt, n = t.ok + t.no;
+  $('view').innerHTML = '<div class="done"><h2>这一轮听完了</h2>'
+    + (n ? '<div class="tally"><div><b>' + t.ok + '</b>听懂了</div><div><b>' + t.no + '</b>没听懂</div></div>' : '')
+    + '<p>听力练习不影响复习进度。没听懂的句子，明天复习时多跟读几遍。</p>'
+    + '<button class="go main" data-relisten>再听一轮</button></div>';
+}
+function doListen(ok){
+  var it = current(); if (!it) return;
+  if (ok) session.lt.ok++; else { session.lt.no++; if (!session.rq[it.id]) { session.rq[it.id] = 1; session.ids.push(it.id); } }
+  session.i++; session.flipped = false;
+  if (session.i >= session.ids.length) session.finished = true;
+  scrollTop(); render(true); autoSpeak();
 }
 function tallyHtml(t){
   var cols = [[2,'记得'],[1,'模糊'],[0,'忘了'],[3,'新学']].filter(function(x){ return t[x[0]]; });
@@ -535,6 +629,7 @@ function nextOpen(from){
 }
 function buildSession(keep){
   var topic = $('topic').value, q = $('q').value.trim().toLowerCase();
+  if (mode === 'listen') { session.ids = listenIds(); session.i = 0; session.flipped = false; session.finished = !session.ids.length; session.pause = false; session.lt = {ok:0,no:0}; session.rq = {}; render(true); return; }
   var list = mode === 'today' ? sessionIds('today') : mode === 'lesson' ? sessionIds('lesson') : ids(items.slice());
   if (mode === 'all') list = list.filter(function(id){
     var it = byId[id];
@@ -556,13 +651,13 @@ function scrollTop(){ window.scrollTo({ top: 0, behavior: 'auto' }); }
 var busy = false;
 function flip(){
   var it = current(); if (!it || session.flipped) return;
-  session.flipped = true; render(false);
+  session.flipped = true; render(false); if (mode !== 'listen') autoSpeak();
 }
 function go(d){
   if (!session.ids.length) return;
   if (session.finished || session.pause) { session.finished = false; session.pause = false; session.i = d < 0 ? session.ids.length - 1 : 0; }
   else session.i = (session.i + d + session.ids.length) % session.ids.length;
-  session.flipped = false; scrollTop(); render(true);
+  session.flipped = false; scrollTop(); render(true); autoSpeak();
 }
 function doGrade(g){
   var it = current(); if (!it || busy) return;
@@ -570,14 +665,11 @@ function doGrade(g){
   var wasGraded = !!rec(it);
   grade(it, g); session.last = it.id;
   if (!wasGraded) { session.gradedNow++; session.groupTally[g]++; }
-  var card = $('card'); if (card) card.classList.add('out');
-  setTimeout(function(){
-    if (mode === 'all') session.i = (session.i + 1) % session.ids.length;
-    else { var j = nextOpen(session.i); if (j < 0) session.finished = true; else session.i = j; }
-    if (!session.finished && !wasGraded && session.gradedNow % GROUP === 0) session.pause = true;
-    session.flipped = false; busy = false;
-    scrollTop(); render(true);
-  }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 180);
+  if (mode === 'all') session.i = (session.i + 1) % session.ids.length;
+  else { var j = nextOpen(session.i); if (j < 0) session.finished = true; else session.i = j; }
+  if (!session.finished && !wasGraded && session.gradedNow % GROUP === 0) session.pause = true;
+  session.flipped = false; busy = false;
+  scrollTop(); render(true); autoSpeak();   // 不用延时：手机浏览器只允许点击当下出声
 }
 function doUndo(){
   var it = byId[session.last]; if (!it || !undo(it)) return;
@@ -590,20 +682,32 @@ $('actions').addEventListener('click', function(e){
   var b = e.target.closest('button'); if (!b) return;
   if (b.id === 'bFlip') flip(); else if (b.id === 'bPrev') go(-1); else if (b.id === 'bNext') go(1);
   else if (b.dataset.g) doGrade(Number(b.dataset.g));
+  else if (b.dataset.l) doListen(b.dataset.l === '1');
 });
 $('view').addEventListener('click', function(e){
+  var w = e.target.closest('[data-w]'); if (w) { speak(w.dataset.w, false); return; }
   var b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.say) { var cur = current(); if (cur) speak(b.dataset.say === 'q' ? cur.q : b.dataset.say === 'l' ? listenText(cur) : cur.de, !!b.dataset.slow); return; }
+  if (b.hasAttribute('data-relisten')) { buildSession(); autoSpeak(); return; }
   if (b.hasAttribute('data-explain')) toggleExplain();
-  else if (b.hasAttribute('data-continue')) { session.pause = false; session.groupTally = [0,0,0,0]; scrollTop(); render(true); }
+  else if (b.hasAttribute('data-continue')) { session.pause = false; session.groupTally = [0,0,0,0]; scrollTop(); render(true); autoSpeak(); }
   else if (b.hasAttribute('data-goall')) { mode = 'all'; buildSession(); }
-  else if (b.hasAttribute('data-review')) { session.finished = false; session.i = 0; session.flipped = false; scrollTop(); render(true); }
+  else if (b.hasAttribute('data-review')) { session.finished = false; session.i = 0; session.flipped = false; scrollTop(); render(true); autoSpeak(); }
 });
 $('prog').addEventListener('click', function(e){ if (e.target.closest('#bUndo')) doUndo(); });
 document.addEventListener('keydown', function(e){
   if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT' || $('dlg').open) return;
   var it = current();
   if ((e.key === 'z' || e.key === 'Z') && (e.metaKey || e.ctrlKey)) { e.preventDefault(); doUndo(); return; }
-  if (session.pause && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); session.pause = false; session.groupTally = [0,0,0,0]; render(true); return; }
+  if (session.pause && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); session.pause = false; session.groupTally = [0,0,0,0]; render(true); autoSpeak(); return; }
+  if (it && e.key === 's') { speak(mode === 'listen' ? listenText(it) : speakText(it)); return; }
+  if (mode === 'listen') {
+    if (!it) return;
+    if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (!session.flipped) flip(); else doListen(true); }
+    else if (session.flipped && (e.key === '1' || e.key === '2')) doListen(e.key === '2');
+    else if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1);
+    return;
+  }
   if (!it) { if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1); return; }
   var r = rec(it), learnView = isLearn(it);
   if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (learnView) doGrade(3); else if (!session.flipped) flip(); }
@@ -611,7 +715,8 @@ document.addEventListener('keydown', function(e){
   else if (e.key === 'e' && (session.flipped || learnView)) toggleExplain();
   else if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1);
 });
-$('seg').addEventListener('click', function(e){ var b = e.target.closest('button'); if (!b) return; mode = b.dataset.mode; scrollTop(); buildSession(); });
+$('seg').addEventListener('click', function(e){ var b = e.target.closest('button'); if (!b) return; mode = b.dataset.mode; scrollTop(); buildSession(); autoSpeak(); });
+$('btnSpeak').onclick = function(){ settings.autoSpeak = !settings.autoSpeak; lsSet(LS.set, settings); renderSpeakToggle(); if (!settings.autoSpeak && canSpeak) speechSynthesis.cancel(); };
 $('topic').addEventListener('change', function(){ buildSession(); });
 var qTimer; $('q').addEventListener('input', function(){ clearTimeout(qTimer); qTimer = setTimeout(function(){ buildSession(); }, 200); });
 
@@ -639,7 +744,7 @@ $('fileImport').onchange = function(e){
 
 /* 启动 */
 function boot(){
-  setSync('载入中…');
+  setSync('载入中…'); renderSpeakToggle();
   var k = todayKey().split('-'); $('today').textContent = Number(k[1]) + ' 月 ' + Number(k[2]) + ' 日';
   Promise.all([
     fetch('data/cards.json', { cache:'no-cache' }).then(function(r){ return r.json(); }),
