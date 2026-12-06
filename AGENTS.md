@@ -177,7 +177,7 @@ P28 `von Mittag bis Freitag`→Montag；P46 `nicht verheirate`→verheiratet；P
 - `INTERVALS = [0, 2, 4, 8, 16, 30, 60]`（盒号 0–6），`REVIEW_LIMIT = 20`，`NEW_LIMIT = 5`（只管长期计划里其余新卡的渐进引入）。
 - 忘了 → 盒号 0、明天再见；模糊 → 升一级、半间隔（至少 1 天）；记得 → 升一级、完整间隔。
 - **北京时间凌晨 4 点换日**（用户睡得晚）：`dayKey(ms) = 北京时间 ms 减 4 小时后的日期`；到期按逻辑日判断 `dayKey(due) <= todayKey()`。
-- 进度格式：`progress[id] = {box, due(毫秒，存目标日北京时间 12:00), seen, t(最后自评毫秒)}`，`daily = {d, n, k}`。多设备合并按每张卡 `t` 取新。
+- 进度格式：`progress[id] = {box, due(毫秒，存目标日北京时间 12:00), seen, t(最后自评毫秒)}`，`daily = {d, n, k, bk, bn, done}`：`done[id] = {g 评分0/1/2, prev 评之前的进度, kind k复习/n新卡/l当天新学, m 评分时的模式, t}`，撤回后变成 `{undone:true, t}`；`k`/`n` 由 `bk`/`bn`（升级前已用配额）加 `done` 计数算出。多设备合并按每张卡 `t` 取新，`done` 也按每条 `t` 取新。今天的复习队列 = 今天评过的 + 还没评的，评过的不移出列表，可回看、改评分、撤回（2026-12-06）。
 
 ### 5.3 当天新学怎么标
 建卡时 `lesson_date` 写**用户今晚复习的那个逻辑日**。白天 / 晚上建卡＝当天日期；凌晨 0–3:59 建卡算前一天。
