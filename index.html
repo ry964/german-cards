@@ -90,6 +90,10 @@ button{cursor:pointer}
 .num{font:600 15px var(--serif);color:var(--red);font-variant-numeric:tabular-nums}
 .topic{font-size:14px;font-weight:600}
 .kind{font-size:12px;color:var(--ink-3)}
+.tag-done{font-size:11.5px;color:var(--ink-3);border:1px solid currentColor;border-radius:999px;padding:0 7px;line-height:18px}
+.undo{margin-left:8px;border:1px solid var(--desk-2);background:none;color:inherit;font:inherit;font-size:12.5px;border-radius:999px;padding:2px 10px;cursor:pointer;white-space:nowrap}
+.g.cur{outline:2px solid currentColor;outline-offset:-4px}
+.hint{flex:1;text-align:center;font-size:13px;color:var(--ink-3);align-self:center}
 .tag-new{font-size:11.5px;color:var(--good);border:1px solid currentColor;border-radius:999px;padding:0 7px;line-height:18px}
 .head .lvl{margin-left:auto;font-size:12px;color:var(--ink-3);text-align:right;line-height:1.3}
 
@@ -238,14 +242,32 @@ var cards = [], byId = {};
 var state = lsGet(LS.state, null) || { progress:{}, daily:{d:'',n:0,k:0}, log:{}, updated_at:0 };
 if (!state.log) state.log = {};
 var mode = lsGet(LS.pos, {}).mode || 'today';
-var session = { ids:[], i:0, flipped:false, total:0, tally:[0,0,0], lastBox:null };
+var session = { ids:[], i:0, flipped:false, finished:false, last:null, lastBox:null };
 
 /* ===== 判断层 ===== */
 function prog(c){ return state.progress[c.id]; }
 function isNew(c){ var p = prog(c); return !p || !p.due; }
 function isDue(c){ var p = prog(c); return !p || !p.due || dayKey(p.due) <= todayKey(); }
 function isLesson(c){ return !!c.lesson_date && c.lesson_date === todayKey(); }
-function daily(){ if (state.daily.d !== todayKey()) state.daily = { d: todayKey(), n: 0, k: 0 }; return state.daily; }
+function daily(){
+  var d = state.daily;
+  if (!d || d.d !== todayKey()) d = state.daily = { d: todayKey(), n: 0, k: 0, bk: 0, bn: 0, done: {} };
+  if (!d.done) { d.done = {}; d.bk = d.k || 0; d.bn = d.n || 0; }   // 旧数据升级：已用配额记成底数
+  return d;
+}
+/* 今天评过的卡：done[id] = { g 评分, prev 评之前的进度, kind k复习/n新卡/l当天新学, m 在哪个模式评的, t }；撤回后变成 { undone, t } */
+function rec(c){ var r = daily().done[c.id]; return r && !r.undone ? r : null; }
+function gradedToday(c){
+  if (rec(c)) return true;
+  if (daily().done[c.id]) return false;                     // 撤回过
+  var p = prog(c); return !!(p && p.t && p.due && dayKey(p.t) === todayKey());   // 这次更新之前评的（不能撤回）
+}
+function recount(d){
+  var k = d.bk || 0, n = d.bn || 0;
+  Object.keys(d.done).forEach(function(id){ var r = d.done[id]; if (!r || r.undone) return; if (r.kind === 'k') k++; else if (r.kind === 'n') n++; });
+  d.k = k; d.n = n;
+}
+function baseProg(c){ var r = rec(c); return r ? r.prev : prog(c); }
 function todayQuota(){ var d = daily(); return { review: Math.max(0, REVIEW_LIMIT - d.k), fresh: Math.max(0, NEW_LIMIT - d.n) }; }
 function bySort(a, b){ return a.sort_order - b.sort_order; }
 function todayGroups(){
@@ -260,20 +282,30 @@ function ids(list){ return list.sort(bySort).map(function(c){ return c.id; }); }
 function todayIds(){ var g = todayGroups(); return ids(g.due.concat(g.lesson, g.fresh)); }
 function lessonIds(){ return ids(cards.filter(function(c){ return isLesson(c) && isNew(c); })); }
 function nextDays(c, g){
-  var box = (prog(c) || {}).box || 0;
+  var box = (baseProg(c) || {}).box || 0;
   if (g === 0) return { box: 0, days: 1 };
   var nb = Math.min(6, box + 1);
   return { box: nb, days: g === 1 ? Math.max(1, Math.round(INTERVALS[nb] / 2)) : Math.max(1, INTERVALS[nb]) };
 }
+function restore(c, r){ state.progress[c.id] = Object.assign({}, r.prev || { box:0, seen:0 }, { t: Date.now() }); }
+function saveState(){ state.updated_at = Date.now(); lsSet(LS.state, state); schedulePush(); }
 function grade(c, g){
-  var p = state.progress[c.id] || { box:0, seen:0 };
-  var wasNew = !p.due, n = nextDays(c, g), d = daily();
-  if (!wasNew) d.k++; else if (!isLesson(c)) d.n++;
-  state.progress[c.id] = { box: n.box, due: dueMsFor(todayKey(), n.days), seen: (p.seen || 0) + 1, t: Date.now() };
-  state.log[todayKey()] = (state.log[todayKey()] || 0) + 1;
-  state.updated_at = Date.now();
-  lsSet(LS.state, state); schedulePush();
+  var d = daily(), old = rec(c), n = nextDays(c, g);
+  if (old) restore(c, old);                                   // 改评分：先退回评之前的状态，再按新评分算
+  var p = state.progress[c.id], wasNew = !p || !p.due;
+  d.done[c.id] = { g: g, prev: p ? Object.assign({}, p) : null, kind: wasNew ? (isLesson(c) ? 'l' : 'n') : 'k', m: mode, t: Date.now() };
+  state.progress[c.id] = { box: n.box, due: dueMsFor(todayKey(), n.days), seen: ((p && p.seen) || 0) + 1, t: Date.now() };
+  if (!old) state.log[todayKey()] = (state.log[todayKey()] || 0) + 1;
+  recount(d); saveState();
   return n.box;
+}
+function undo(c){
+  var d = daily(), r = rec(c); if (!r) return false;
+  restore(c, r);
+  d.done[c.id] = { undone: true, t: Date.now() };
+  var k = todayKey(); if (state.log[k]) state.log[k]--;
+  recount(d); saveState();
+  return true;
 }
 function streak(){
   var k = todayKey(), n = 0;
@@ -294,7 +326,16 @@ function merge(a, b){
     out.progress[k] = tx !== ty ? (tx > ty ? x : y) : ((x.seen||0) >= (y.seen||0) ? x : y);
   });
   var da = a.daily || {}, db = b.daily || {};
-  out.daily = da.d === db.d ? { d: da.d || '', n: Math.max(da.n||0, db.n||0), k: Math.max(da.k||0, db.k||0) } : ((da.d||'') > (db.d||'') ? da : db);
+  if (da.d === db.d) {
+    var base = function(x, f){ return x.done ? (x['b' + f] || 0) : (x[f] || 0); };
+    var dd = { d: da.d || '', bk: Math.max(base(da,'k'), base(db,'k')), bn: Math.max(base(da,'n'), base(db,'n')), done: {} };
+    var oa = da.done || {}, ob = db.done || {};
+    Object.keys(Object.assign({}, oa, ob)).forEach(function(k){ var x = oa[k], y = ob[k]; dd.done[k] = !x ? y : !y ? x : ((x.t||0) >= (y.t||0) ? x : y); });
+    recount(dd);
+    if (!da.done) { dd.k = Math.max(dd.k, da.k||0); dd.n = Math.max(dd.n, da.n||0); }   // 另一台设备还是旧版本
+    if (!db.done) { dd.k = Math.max(dd.k, db.k||0); dd.n = Math.max(dd.n, db.n||0); }
+    out.daily = dd;
+  } else out.daily = (da.d||'') > (db.d||'') ? da : db;
   var la = a.log || {}, lb = b.log || {};
   Object.keys(Object.assign({}, la, lb)).forEach(function(k){ out.log[k] = Math.max(la[k]||0, lb[k]||0); });
   if (a.imported_from || b.imported_from) out.imported_from = a.imported_from || b.imported_from;
@@ -411,15 +452,17 @@ function renderCounts(){
   document.querySelectorAll('#seg button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.mode === mode); });
   $('filters').classList.toggle('on', mode === 'all');
 }
+function doneCount(){ return session.ids.filter(function(id){ return gradedToday(byId[id]); }).length; }
+function undoBtn(){ var c = byId[session.last]; return c && rec(c) ? '<button class="undo" id="bUndo">↶ 撤回上一张</button>' : ''; }
 function renderProg(){
-  if (mode === 'all') { $('prog').innerHTML = '<span>第 <b>' + (session.ids.length ? session.i + 1 : 0) + '</b> / ' + session.ids.length + ' 张</span>'; return; }
-  var left = session.ids.length, total = Math.max(session.total, left), done = total - left;
+  if (mode === 'all') { $('prog').innerHTML = '<span>第 <b>' + (session.ids.length ? session.i + 1 : 0) + '</b> / ' + session.ids.length + ' 张</span>' + undoBtn(); return; }
+  var total = session.ids.length, done = doneCount(), left = total - done;
   var label = mode === 'lesson' ? '睡前新学' : '今天';
-  $('prog').innerHTML = '<span>' + label + '还剩 <b>' + left + '</b> 张</span><div class="bar"><i style="width:' + (total ? 100 * done / total : 0) + '%"></i></div><span>' + done + '/' + total + '</span>';
+  $('prog').innerHTML = '<span>' + label + '已复习 <b>' + done + '</b> / ' + total + '</span><div class="bar"><i style="width:' + (total ? 100 * done / total : 0) + '%"></i></div><span>还剩 ' + left + ' 张</span>' + undoBtn();
 }
 function render(anim){
   renderCounts();
-  var c = byId[session.ids[session.i]];
+  var c = session.finished ? null : byId[session.ids[session.i]];
   renderBox(c ? boxOf(c) : undefined, session.lastBox === null ? undefined : session.lastBox);
   session.lastBox = null;
   renderProg();
@@ -429,22 +472,27 @@ function render(anim){
   var lvl = p && p.due ? LEVEL[p.box || 0] + '<br>下次 ' + dayKey(p.due).slice(5).replace('-', '/') : '新卡';
   var h = '<article class="card' + (anim ? ' in' : '') + '" id="card">'
     + '<div class="head"><span class="num">#' + c.sort_order + '</span><span class="topic">' + esc(c.topic) + '</span><span class="kind">' + esc(c.card_type) + '</span>'
-    + (isLesson(c) ? '<span class="tag-new">今天新学</span>' : '') + '<span class="lvl">' + lvl + '</span></div>'
+    + (isLesson(c) ? '<span class="tag-new">今天新学</span>' : '')
+    + (gradedToday(c) ? '<span class="tag-done">' + (rec(c) ? '已评：' + ['忘了','模糊','记得'][rec(c).g] : '今天已评') + '</span>' : '')
+    + '<span class="lvl">' + lvl + '</span></div>'
     + '<div class="body">' + renderFront(c.front) + '</div>';
   if (session.flipped) {
     h += '<section class="test body" id="test">' + renderBack(c.back) + '</section>'
       + '<div class="rule"><b>一句话规则</b>　' + esc(c.rule) + (c.source ? '<br><b>出处</b>　' + esc(c.source) : '') + (c.needs_review ? '<br>⚠︎ 这张卡标了「待核对」' : '') + '</div>';
   }
   v.innerHTML = h + '</article>';
-  if (!session.flipped) a.innerHTML = '<button class="nav" id="bPrev" aria-label="上一张">‹</button><button class="flip" id="bFlip">翻面自测</button><button class="nav" id="bNext" aria-label="下一张">›</button>';
+  var nav = '<button class="nav" id="bPrev" aria-label="上一张">‹</button>', navR = '<button class="nav" id="bNext" aria-label="下一张">›</button>';
+  if (!session.flipped) a.innerHTML = nav + '<button class="flip" id="bFlip">' + (rec(c) ? '翻面（可改评分）' : '翻面自测') + '</button>' + navR;
+  else if (gradedToday(c) && !rec(c)) a.innerHTML = nav + '<span class="hint">这张是更新前评的，不能改</span>' + navR;
   else a.innerHTML = [0,1,2].map(function(g){
-      var n = nextDays(c, g), when = n.days === 1 ? '明天' : n.days + ' 天后';
-      return '<button class="g g' + g + '" data-g="' + g + '">' + ['忘了','模糊','记得'][g] + '<small>' + when + '再见</small></button>';
+      var n = nextDays(c, g), when = n.days === 1 ? '明天' : n.days + ' 天后', r = rec(c);
+      return '<button class="g g' + g + (r && r.g === g ? ' cur' : '') + '" data-g="' + g + '">' + (r ? (r.g === g ? '✓ ' : '改成 ') : '') + ['忘了','模糊','记得'][g] + '<small>' + when + '再见</small></button>';
     }).join('');
   savePos();
 }
 function renderDone(){
-  var t = session.tally, n = t[0] + t[1] + t[2];
+  var t = [0,0,0]; session.ids.forEach(function(id){ var r = rec(byId[id]); if (r) t[r.g]++; });
+  var n = t[0] + t[1] + t[2];
   var tom = addDays(todayKey(), 1);
   var dueTom = cards.filter(function(c){ var p = prog(c); return p && p.due && dayKey(p.due) <= tom; }).length;
   var s = streak();
@@ -453,21 +501,41 @@ function renderDone(){
   if (n) h += '<div class="tally"><div><b style="color:var(--good)">' + t[2] + '</b>记得</div><div><b style="color:var(--hard)">' + t[1] + '</b>模糊</div><div><b style="color:var(--again)">' + t[0] + '</b>忘了</div></div>';
   if (mode !== 'all') h += '<p>明天到期约 ' + Math.min(dueTom, REVIEW_LIMIT) + ' 张。' + (mode === 'lesson' ? '今天新学的卡明天起进入长期复习。' : '') + '</p>';
   if (s) h += '<span class="streak">已连续复习 ' + s + ' 天</span>';
+  if (mode !== 'all' && session.ids.length) h += '<br><button class="go" data-review>回看今天的卡</button>';
   h += '<br><button class="go" data-goall>想多学，去「全部」</button></div>';
   $('view').innerHTML = h;
 }
 function buildSession(keep){
   var topic = $('topic').value, q = $('q').value.trim().toLowerCase();
-  var list = mode === 'today' ? todayIds() : mode === 'lesson' ? lessonIds() : ids(cards.slice());
+  var list = mode === 'today' ? sessionIds('today') : mode === 'lesson' ? sessionIds('lesson') : ids(cards.slice());
   if (mode === 'all') list = list.filter(function(id){
     var c = byId[id];
     if (topic && c.topic !== topic) return false;
     return !q || (c.front + '\n' + c.back + '\n' + (c.tags || []).join(' ') + '\n' + c.topic + '\n#' + c.sort_order + ' ').toLowerCase().indexOf(q) >= 0;
   });
   var curId = keep ? session.ids[session.i] : (lsGet(LS.pos, {})[mode] || null);
-  session.ids = list; session.total = list.length; session.tally = [0,0,0]; session.flipped = false;
-  var at = curId ? list.indexOf(curId) : -1; session.i = at >= 0 ? at : 0;
+  session.ids = list; session.flipped = false; session.finished = false;
+  var at = curId ? list.indexOf(curId) : -1;
+  if (mode !== 'all' && (at < 0 || gradedToday(byId[curId]))) at = nextOpen(-1);
+  if (mode !== 'all' && at < 0 && list.length) { session.finished = true; at = 0; }
+  session.i = at >= 0 ? at : 0;
   render(true);
+}
+/* 今天的队列 = 今天评过的 + 还没评的，一直按卡片顺序排，评过的不会从列表里消失 */
+function sessionIds(m){
+  var rest = m === 'today' ? todayIds() : lessonIds();
+  var seen = {}; rest.forEach(function(id){ seen[id] = 1; });
+  var done = cards.filter(function(c){
+    if (seen[c.id] || !gradedToday(c)) return false;
+    var r = rec(c);
+    if (m === 'lesson') return isLesson(c) && (!r || r.m === 'lesson' || r.kind === 'l');
+    return r ? r.m === 'today' : !isLesson(c);
+  });
+  return ids(done.concat(rest.map(function(id){ return byId[id]; })));
+}
+function nextOpen(from){
+  for (var k = 1; k <= session.ids.length; k++) { var j = (from + k + session.ids.length) % session.ids.length; if (!gradedToday(byId[session.ids[j]])) return j; }
+  return -1;
 }
 function savePos(){ var p = lsGet(LS.pos, {}); p.mode = mode; p[mode] = session.ids[session.i] || null; lsSet(LS.pos, p); }
 function scrollTop(){ window.scrollTo({ top: 0, behavior: 'auto' }); }
@@ -475,19 +543,26 @@ function scrollTop(){ window.scrollTo({ top: 0, behavior: 'auto' }); }
 /* 动作 */
 var busy = false;
 function flip(){
-  if (session.flipped) return;
+  if (session.flipped || session.finished) return;
   session.flipped = true; render(false);
   var t = $('test'); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });   // 停在自测处，不回顶部
 }
-function go(d){ if (!session.ids.length) return; session.i = (session.i + d + session.ids.length) % session.ids.length; session.flipped = false; scrollTop(); render(true); }
+function go(d){ if (!session.ids.length) return; if (session.finished) { session.finished = false; session.i = d < 0 ? session.ids.length - 1 : 0; } else session.i = (session.i + d + session.ids.length) % session.ids.length; session.flipped = false; scrollTop(); render(true); }
+function doUndo(){
+  var c = byId[session.last]; if (!c || !undo(c)) return;
+  var at = session.ids.indexOf(c.id);
+  if (at < 0) { session.ids.push(c.id); at = session.ids.length - 1; }
+  session.i = at; session.finished = false; session.flipped = false; session.last = null;
+  scrollTop(); render(true);
+}
 function doGrade(g){
-  var c = byId[session.ids[session.i]]; if (!c || busy) return;
+  var c = session.finished ? null : byId[session.ids[session.i]]; if (!c || busy) return;
   busy = true;
-  var nb = grade(c, g); session.tally[g]++;
+  var nb = grade(c, g); session.last = c.id;
   var card = $('card'); if (card) card.classList.add('out');
   setTimeout(function(){
     if (mode === 'all') session.i = (session.i + 1) % session.ids.length;
-    else { session.ids.splice(session.i, 1); if (session.i >= session.ids.length) session.i = 0; }
+    else { var j = nextOpen(session.i); if (j < 0) session.finished = true; else session.i = j; }
     session.flipped = false; session.lastBox = nb; busy = false;
     scrollTop(); render(true);
   }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 200);
@@ -502,13 +577,17 @@ $('view').addEventListener('click', function(e){
   if (b.hasAttribute('data-ans')) b.classList.remove('hid');
   else if (b.hasAttribute('data-reveal')) { b.nextElementSibling.hidden = false; b.remove(); }
   else if (b.hasAttribute('data-goall')) { mode = 'all'; buildSession(); }
+  else if (b.hasAttribute('data-review')) { session.finished = false; session.i = 0; session.flipped = false; scrollTop(); render(true); }
 });
 document.addEventListener('keydown', function(e){
   if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT' || $('dlg').open) return;
-  if (e.key === ' ' || e.key === 'Enter') { if (!session.flipped && byId[session.ids[session.i]]) { e.preventDefault(); flip(); } }
-  else if (session.flipped && '123'.indexOf(e.key) >= 0 && e.key) doGrade(Number(e.key) - 1);
+  var cur = session.finished ? null : byId[session.ids[session.i]];
+  if (e.key === ' ' || e.key === 'Enter') { if (!session.flipped && cur) { e.preventDefault(); flip(); } }
+  else if (session.flipped && cur && (rec(cur) || !gradedToday(cur)) && '123'.indexOf(e.key) >= 0 && e.key) doGrade(Number(e.key) - 1);
+  else if ((e.key === 'z' || e.key === 'Z') && (e.metaKey || e.ctrlKey)) { e.preventDefault(); doUndo(); }
   else if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1);
 });
+$('prog').addEventListener('click', function(e){ if (e.target.closest('#bUndo')) doUndo(); });
 $('seg').addEventListener('click', function(e){ var b = e.target.closest('button'); if (!b) return; mode = b.dataset.mode; scrollTop(); buildSession(); });
 $('topic').addEventListener('change', function(){ buildSession(); });
 var qTimer; $('q').addEventListener('input', function(){ clearTimeout(qTimer); qTimer = setTimeout(function(){ buildSession(); }, 200); });
