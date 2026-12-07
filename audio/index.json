@@ -2440,6 +2440,606 @@
 "w:Am": {
 "f": "91d8bf0e1eec849e.mp3",
 "t": "a47109ee"
+},
+"w:Abend": {
+"f": "f184a36b5c9e7191.mp3",
+"t": "def24e2f"
+},
+"w:schlafe": {
+"f": "d4ad2a13f49b6cf7.mp3",
+"t": "b35a65a9"
+},
+"w:Jetzt": {
+"f": "f1ea001924ae56ad.mp3",
+"t": "6b627c53"
+},
+"w:lese": {
+"f": "d9f67d6022dd06a1.mp3",
+"t": "2e273cd9"
+},
+"w:Mit": {
+"f": "c3ce9e683a30bfaa.mp3",
+"t": "2262373d"
+},
+"w:Philip": {
+"f": "e4f3750528b38866.mp3",
+"t": "d9acbb0d"
+},
+"w:lernen": {
+"f": "2f539506f814c5bb.mp3",
+"t": "195aec5b"
+},
+"w:Deutsch": {
+"f": "63c0b5abeb624a8a.mp3",
+"t": "a6a77092"
+},
+"w:Bist": {
+"f": "1515105f2fa1e94e.mp3",
+"t": "7bc3c2c7"
+},
+"w:müde": {
+"f": "8827c321e85e22c9.mp3",
+"t": "9e70b3dc"
+},
+"w:Kommt": {
+"f": "513bc8da0a23bf1b.mp3",
+"t": "935798fe"
+},
+"w:Sprichst": {
+"f": "a2f36af32a6e8516.mp3",
+"t": "3f7217b0"
+},
+"w:Wer": {
+"f": "366106b4a199ea1d.mp3",
+"t": "bdb8ee7b"
+},
+"w:Frühstück": {
+"f": "45c29a089d656bce.mp3",
+"t": "9ec8ee46"
+},
+"w:Was": {
+"f": "801656e765d3cfc6.mp3",
+"t": "9f39c028"
+},
+"w:in": {
+"f": "35059939473342f1.mp3",
+"t": "af10ef20"
+},
+"w:Deutschland": {
+"f": "b4c1374a7ce6de61.mp3",
+"t": "19174e8c"
+},
+"w:Wo": {
+"f": "62dc5c31b8f734c1.mp3",
+"t": "c1cfb73d"
+},
+"w:lernst": {
+"f": "ce0b2e7a175c2537.mp3",
+"t": "72f73946"
+},
+"w:wohnst": {
+"f": "0d4c83e647e2e70f.mp3",
+"t": "ffd9a5d2"
+},
+"w:Wohin": {
+"f": "0d39b45b334fcc1f.mp3",
+"t": "57642a9c"
+},
+"w:gehst": {
+"f": "32b2605a56800709.mp3",
+"t": "07be52ef"
+},
+"w:keinen": {
+"f": "443e3bcd42c0936a.mp3",
+"t": "0368ec7d"
+},
+"w:kein": {
+"f": "4e60a79996c5e424.mp3",
+"t": "a4dfa689"
+},
+"w:arbeite": {
+"f": "905b47a9427db297.mp3",
+"t": "62da382c"
+},
+"w:als": {
+"f": "c189a852bc0037df.mp3",
+"t": "d79673da"
+},
+"w:komme": {
+"f": "8ee8e874f916df37.mp3",
+"t": "aecf183c"
+},
+"w:heute": {
+"f": "0211932d31a9498f.mp3",
+"t": "cedb067c"
+},
+"w:sondern": {
+"f": "5bb4c4cc0e8eb253.mp3",
+"t": "38dec572"
+},
+"w:Nicht": {
+"f": "864a0adbd06052d0.mp3",
+"t": "97576b0b"
+},
+"w:Hausaufgaben": {
+"f": "d091c5a1506408d1.mp3",
+"t": "01d80ec7"
+},
+"w:Schwester": {
+"f": "5a0dd7b6db251148.mp3",
+"t": "86d2297d"
+},
+"w:Viertel": {
+"f": "b6e5dd0a6d07b828.mp3",
+"t": "dc77ed92"
+},
+"w:5": {
+"f": "2a956fa6a79e5452.mp3",
+"t": "ac3478d6"
+},
+"w:halb": {
+"f": "e41de147f4cbc757.mp3",
+"t": "1fb98475"
+},
+"w:6": {
+"f": "05f8539e2d24b4c3.mp3",
+"t": "c1dfd96e"
+},
+"w:vor": {
+"f": "d7898fdb57706dd7.mp3",
+"t": "8e4fcaa3"
+},
+"w:am": {
+"f": "5bff4cfd92059402.mp3",
+"t": "96e81557"
+},
+"w:Morgen": {
+"f": "fc2329a7fd67cccb.mp3",
+"t": "67c0dcf8"
+},
+"w:Nacht": {
+"f": "f106543adef3b05f.mp3",
+"t": "b9d76150"
+},
+"w:Wochenende": {
+"f": "64a25d606e00d2c7.mp3",
+"t": "5602ded7"
+},
+"w:keine": {
+"f": "b06f56979091f27f.mp3",
+"t": "4fd219cc"
+},
+"w:Vorlesung": {
+"f": "5003d4107e428a20.mp3",
+"t": "9ddf21fe"
+},
+"w:Freitag": {
+"f": "8735d977b4089122.mp3",
+"t": "0ca58539"
+},
+"w:Von": {
+"f": "f8822e68cfed2751.mp3",
+"t": "a4b078f9"
+},
+"w:Mittwoch": {
+"f": "7bca25b039316eae.mp3",
+"t": "ea355252"
+},
+"w:bis": {
+"f": "59b77594b2c9b35e.mp3",
+"t": "1094cd06"
+},
+"w:viel": {
+"f": "ed862ecaa5417795.mp3",
+"t": "ea0c662d"
+},
+"w:Uhr": {
+"f": "ca8ca7ef99642fe7.mp3",
+"t": "1c78be3b"
+},
+"w:Um": {
+"f": "f05e0607786a6760.mp3",
+"t": "91bdaa2d"
+},
+"w:wie": {
+"f": "dbcacf436eb23a6b.mp3",
+"t": "74ee6b3a"
+},
+"w:wann": {
+"f": "1954113020713635.mp3",
+"t": "4189e7ce"
+},
+"w:dem": {
+"f": "f23ef969db975a87.mp3",
+"t": "12262810"
+},
+"w:bei": {
+"f": "287091fca388ed08.mp3",
+"t": "fbbb118f"
+},
+"w:mir": {
+"f": "1854e185432aa919.mp3",
+"t": "1491456d"
+},
+"w:Meeting": {
+"f": "af9065dd157c31e6.mp3",
+"t": "17dc9a83"
+},
+"w:von": {
+"f": "9e16cd9ce9d1eab8.mp3",
+"t": "445584ed"
+},
+"w:meiner": {
+"f": "479370c6e3467a80.mp3",
+"t": "1c2a01c5"
+},
+"w:Wohnung": {
+"f": "01d2d92217ea35e1.mp3",
+"t": "c1f522da"
+},
+"w:Wir": {
+"f": "c1d3445f45129932.mp3",
+"t": "19eda7c1"
+},
+"w:fahren": {
+"f": "bf2072f20308241a.mp3",
+"t": "3672aace"
+},
+"w:Familie": {
+"f": "1310f82bd19e31c5.mp3",
+"t": "674e9d39"
+},
+"w:Geschenk": {
+"f": "a609dcf19e3ac62c.mp3",
+"t": "a5dc6eeb"
+},
+"w:ohne": {
+"f": "ae760398947a3752.mp3",
+"t": "1e1342ee"
+},
+"w:mich": {
+"f": "f6b29c83465cc8c2.mp3",
+"t": "20f7faca"
+},
+"w:gegen": {
+"f": "6b39902c124e580a.mp3",
+"t": "08c7fe84"
+},
+"w:Wind": {
+"f": "c419480c37b15f01.mp3",
+"t": "142b5758"
+},
+"w:Tisch": {
+"f": "1ebef77647f0e54d.mp3",
+"t": "a7844106"
+},
+"w:zur": {
+"f": "23c0b987721a3ded.mp3",
+"t": "1138f935"
+},
+"w:Schule": {
+"f": "1cb5c1cd07a74fff.mp3",
+"t": "9ac4bb04"
+},
+"w:zum": {
+"f": "f611eded95a085b7.mp3",
+"t": "e333a304"
+},
+"w:Supermarkt": {
+"f": "a89ade443adb7954.mp3",
+"t": "8f807d69"
+},
+"w:feiern": {
+"f": "45b4e95d72704d5a.mp3",
+"t": "152cfbee"
+},
+"w:einkaufen": {
+"f": "cd009f63852ee457.mp3",
+"t": "0b240a46"
+},
+"w:gehen": {
+"f": "c4fd7ae7c4c17503.mp3",
+"t": "fb8a7fa5"
+},
+"w:zusammen": {
+"f": "b4f99942f484da70.mp3",
+"t": "c341d8c3"
+},
+"w:Bibliothek": {
+"f": "e848b16555686bf0.mp3",
+"t": "d75732b8"
+},
+"w:In": {
+"f": "d24fc29b23cfe0df.mp3",
+"t": "aef36502"
+},
+"w:fünf": {
+"f": "052345f225020b90.mp3",
+"t": "5b3d49a2"
+},
+"w:Personen": {
+"f": "19ad548c0d20e99a.mp3",
+"t": "78f8fa61"
+},
+"w:Peking": {
+"f": "7119bbfd17af5c14.mp3",
+"t": "838ea671"
+},
+"w:viele": {
+"f": "af90482e57161a5b.mp3",
+"t": "d58b8efe"
+},
+"w:Katze": {
+"f": "2622b97d92447b0a.mp3",
+"t": "8c3d19e4"
+},
+"w:studiere": {
+"f": "c62bf55b50bbcf1d.mp3",
+"t": "c231a2be"
+},
+"w:lerne": {
+"f": "803434863d550796.mp3",
+"t": "809904c6"
+},
+"w:einer": {
+"f": "dea8d21087a109b3.mp3",
+"t": "0f9497a9"
+},
+"w:Sprachschule": {
+"f": "5e4c4a81edda3e6b.mp3",
+"t": "a76b9d92"
+},
+"w:gern": {
+"f": "c9c23ef04ffeec0e.mp3",
+"t": "55a4067c"
+},
+"w:spielt": {
+"f": "d7001006785e892c.mp3",
+"t": "f123ddf9"
+},
+"w:Fußball": {
+"f": "0c13c2b696a823d9.mp3",
+"t": "a7d25692"
+},
+"w:heiße": {
+"f": "704d34082d5f05be.mp3",
+"t": "030fc577"
+},
+"w:Mein": {
+"f": "68236f1b975f93c2.mp3",
+"t": "6f1b902f"
+},
+"w:Name": {
+"f": "02d9b3afea56b56b.mp3",
+"t": "709a2322"
+},
+"w:wohne": {
+"f": "15ae8c94e4e6ffc1.mp3",
+"t": "c8676b41"
+},
+"w:20": {
+"f": "8f83a326cd0407c9.mp3",
+"t": "91032ad7"
+},
+"w:Jahre": {
+"f": "9661ea318cdc0728.mp3",
+"t": "b0bf2144"
+},
+"w:alt": {
+"f": "60aea3182e3125f1.mp3",
+"t": "325562c7"
+},
+"w:gefällt": {
+"f": "28db52f20324bdcd.mp3",
+"t": "e42d8bbc"
+},
+"w:Kaffee": {
+"f": "18b99a03d5eb6d31.mp3",
+"t": "7d86f6bf"
+},
+"w:schmeckt": {
+"f": "675347192d709f39.mp3",
+"t": "ab58179b"
+},
+"w:danke": {
+"f": "dae19a078f01530c.mp3",
+"t": "032b7fcc"
+},
+"w:Ihnen": {
+"f": "6157c3c9491d8c6b.mp3",
+"t": "0f0b0d77"
+},
+"w:gehört": {
+"f": "526483ac55026a2d.mp3",
+"t": "b56943ac"
+},
+"w:Park": {
+"f": "69e416a874dec400.mp3",
+"t": "f92c24e8"
+},
+"w:möchtest": {
+"f": "acce73eaa6456eb1.mp3",
+"t": "e8d47e1d"
+},
+"w:Freunde": {
+"f": "b53cc6cee89f44d4.mp3",
+"t": "e5ac876b"
+},
+"w:treffen": {
+"f": "43682c0f0daefc42.mp3",
+"t": "61b584a1"
+},
+"w:zu": {
+"f": "73805818c7ab0805.mp3",
+"t": "e3abab12"
+},
+"w:Hause": {
+"f": "7d462a2b91ff6231.mp3",
+"t": "2aabf01b"
+},
+"w:bleiben": {
+"f": "68eaeaf46208a3c7.mp3",
+"t": "a9d5f20b"
+},
+"w:Es": {
+"f": "3c40dfe07a789bad.mp3",
+"t": "c4bbdea3"
+},
+"w:regnet": {
+"f": "b70fdc5239809dd7.mp3",
+"t": "e071c6a4"
+},
+"w:warm": {
+"f": "2fa2c44386b3a1ba.mp3",
+"t": "d83fc386"
+},
+"w:Heute": {
+"f": "78b586af21f7d148.mp3",
+"t": "1ab33097"
+},
+"w:scheint": {
+"f": "d1c5be72f10faf5b.mp3",
+"t": "60ce5778"
+},
+"w:Sonne": {
+"f": "63e36658c74c53ba.mp3",
+"t": "272d370a"
+},
+"w:und": {
+"f": "14d8b3358427406d.mp3",
+"t": "b03a4348"
+},
+"w:blitzt": {
+"f": "6314874b76f3e350.mp3",
+"t": "31dbb135"
+},
+"w:donnert": {
+"f": "7db03972d324a372.mp3",
+"t": "2dda3259"
+},
+"w:esse": {
+"f": "a7c5c463225eaf67.mp3",
+"t": "d77661cd"
+},
+"w:zuerst": {
+"f": "6e5b1ce8dd60ed9a.mp3",
+"t": "dea8551b"
+},
+"w:danach": {
+"f": "7bb3920d6df0cb07.mp3",
+"t": "b9de39d8"
+},
+"w:Zuerst": {
+"f": "13e32ff7e2c8a6e3.mp3",
+"t": "09b29e17"
+},
+"w:putze": {
+"f": "6f8e2ec6eb9fb5b3.mp3",
+"t": "43116de3"
+},
+"w:Zähne": {
+"f": "c8835ee1ad7a633c.mp3",
+"t": "a7f79e28"
+},
+"w:Ende": {
+"f": "6888cdd254e36a76.mp3",
+"t": "920e9c46"
+},
+"w:fahre": {
+"f": "ff0287089471f4f0.mp3",
+"t": "6591f15e"
+},
+"w:Bus": {
+"f": "3676ef564289f9cb.mp3",
+"t": "56070a56"
+},
+"w:kleiner": {
+"f": "8dbb4d95d8fdcb19.mp3",
+"t": "ae3570b4"
+},
+"w:erst": {
+"f": "83482f93c0e47c30.mp3",
+"t": "17d2021e"
+},
+"w:Meine": {
+"f": "0dc7e83402550787.mp3",
+"t": "1b411003"
+},
+"w:große": {
+"f": "0f50de0548a4cec8.mp3",
+"t": "4a0f7d36"
+},
+"w:35": {
+"f": "8c283fd45961c43b.mp3",
+"t": "972a67c4"
+},
+"w:noch": {
+"f": "c02012b84efcbc49.mp3",
+"t": "4d05f588"
+},
+"w:Großeltern": {
+"f": "568b7d2a54762a62.mp3",
+"t": "28d85151"
+},
+"w:arbeiten": {
+"f": "0e36b9756cbeb8f0.mp3",
+"t": "a4d48f1f"
+},
+"w:mehr": {
+"f": "54eca268e7964223.mp3",
+"t": "1960ac5a"
+},
+"w:kurz": {
+"f": "6ecf931021995150.mp3",
+"t": "65caa18f"
+},
+"w:12": {
+"f": "72a2414217774ff7.mp3",
+"t": "7b52009b"
+},
+"w:ins": {
+"f": "07da4426079fcf2f.mp3",
+"t": "8e324d08"
+},
+"w:Bett": {
+"f": "5dcbe2730cb61453.mp3",
+"t": "04e35035"
+},
+"w:Morgens": {
+"f": "2f1596744eb96365.mp3",
+"t": "33f1d2c2"
+},
+"w:trinkt": {
+"f": "b126688caea80947.mp3",
+"t": "8f0e4e88"
+},
+"w:immer": {
+"f": "7630399929a6186c.mp3",
+"t": "42969961"
+},
+"w:nehme": {
+"f": "553e46acb3af79de.mp3",
+"t": "cb560987"
+},
+"w:U Bahn": {
+"f": "3159cf6232b97681.mp3",
+"t": "b1197685"
+},
+"w:Deutschkurs": {
+"f": "ee6571cb6e6d89a2.mp3",
+"t": "0d54bc13"
+},
+"w:teil": {
+"f": "68391efc2f555530.mp3",
+"t": "508f54d1"
+},
+"w:Party": {
+"f": "3f7abf4b6a831790.mp3",
+"t": "60b18fc8"
+},
+"w:Nimmst": {
+"f": "7e651dc00c04fb5d.mp3",
+"t": "4fd899cb"
 }
 }
 }
