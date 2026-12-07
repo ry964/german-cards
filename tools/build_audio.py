@@ -21,10 +21,9 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 AUDIO = ROOT / "audio"
 MANIFEST = AUDIO / "index.json"
 
-# 卡面写法 → 朗读写法（只在 TTS 会读错的地方覆盖；键是句子 id「卡id-n」以外的写法：按「#编号-n」查）
-SAY_OVERRIDE = {
-    "#96-5": "Zwei Euro neunundsiebzig und neununddreißig Cent macht zusammen drei Euro achtzehn.",
-}
+# 卡面写法 → 朗读写法。尽量别用：录音必须和卡上的字一模一样，否则用户会觉得「语音和文字对不上」（2026-12-07）。
+# 遇到 TTS 会读错的写法（比如价格写成 2,79 Euro），直接把卡上的德语改成说出口的样子。键按「#编号-n」。
+SAY_OVERRIDE = {}
 
 
 def sha(s, n=16):

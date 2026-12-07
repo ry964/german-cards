@@ -207,7 +207,7 @@ P28 `von Mittag bis Freitag`→Montag；P46 `nicht verheirate`→verheiratet；P
   - 声音来源：默认用 **Edge 神经语音**（`AUDIO_ENGINE=edge`，微软同款，不用账号）：句子女声，德语问句和对话另一方男声。它是 Edge 朗读功能的非官方接口，可能失效：失效的句子自动用开源 **Piper**（男声 Thorsten）补上，下次运行再试 Edge。用户说发音「快捷稳定、维护方便就行」（2026-12-07）。
   - 微软官方接口（Azure）代码也在：仓库密钥 `AZURE_SPEECH_KEY` + `AZURE_SPEECH_REGION` 存在时优先用。用户 2026-12-07 注册 Azure 时卡验证失败、还被预授权扣款，**别再让他去注册 Azure**。
   - Edge 免费通道实际只有一女一男两个声音，换别的女声 / 男声名字返回的还是同一个。
-  - 卡面写法 TTS 会读错的（比如价格「2,79 Euro」），在 `build_audio.py` 的 `SAY_OVERRIDE` 里按「#编号-n」写朗读用的文字。
+  - **录音必须和卡上的德语一字不差。** TTS 会读错的写法（比如价格「2,79 Euro」），直接把 `de` 写成说出口的样子（Zwei Euro neunundsiebzig），不要用 `SAY_OVERRIDE` 让录音念别的——用户看到「字和声音对不上」（2026-12-07）。
 - 「听」：只放声音、听懂再看文字，练听力用，**不改复习进度**。每轮 20 句：今天评过的句子优先，再补盒号低的，每天固定乱序；没听懂的放到这轮末尾再听一次。
 - 迁移规则：没自评过的句子继承原卡的进度（`{box, due, seen:0, t:0, inh:1}`，t=0 让任何真实自评都更新）。旧的整卡进度 `progress[卡id]` 保留不删。`state.v = 2` 标记已升级。
 - **北京时间凌晨 4 点换日**（用户睡得晚）：`dayKey(ms) = 北京时间 ms 减 4 小时后的日期`；到期按逻辑日判断 `dayKey(due) <= todayKey()`。
