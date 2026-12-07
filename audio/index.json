@@ -3040,6 +3040,606 @@
 "w:Nimmst": {
 "f": "7e651dc00c04fb5d.mp3",
 "t": "4fd899cb"
+},
+"w:Kurs": {
+"f": "11f89e687029c8e0.mp3",
+"t": "9b707b0a"
+},
+"w:bleibe": {
+"f": "b6749f1c7572ac2e.mp3",
+"t": "844363a7"
+},
+"w:denn": {
+"f": "df5a1af8c2e9d878.mp3",
+"t": "f2c3f7ec"
+},
+"w:ganzen": {
+"f": "9484b2113e634b06.mp3",
+"t": "e276fff0"
+},
+"w:Tag": {
+"f": "24c95852ed3b3e9a.mp3",
+"t": "982963c1"
+},
+"w:hier": {
+"f": "013cc6bf8db4512c.mp3",
+"t": "00cc01ac"
+},
+"w:Warum": {
+"f": "1a4f16cb46246544.mp3",
+"t": "32fe3b14"
+},
+"w:dein": {
+"f": "876c3c0ab54ea2e7.mp3",
+"t": "2fa99374"
+},
+"w:wem": {
+"f": "d1de4e6a70906fd4.mp3",
+"t": "aa6a822b"
+},
+"w:lernt": {
+"f": "40fde48288a7c2dc.mp3",
+"t": "9f2774c4"
+},
+"w:isst": {
+"f": "ed3886aceb0cce29.mp3",
+"t": "2e77c200"
+},
+"w:Mittag": {
+"f": "e66a86c68a8eb401.mp3",
+"t": "67d6e59c"
+},
+"w:esst": {
+"f": "26adde7f6cc81be1.mp3",
+"t": "73acfee6"
+},
+"w:Instrument": {
+"f": "830d6b45134c8678.mp3",
+"t": "f05f3633"
+},
+"w:Ergebnis": {
+"f": "b74345c91a7defd2.mp3",
+"t": "5fe090cd"
+},
+"w:Museum": {
+"f": "a5b9bec428a63fc5.mp3",
+"t": "69d9f3e5"
+},
+"w:Erlaubnis": {
+"f": "4f5f97862af70624.mp3",
+"t": "8c8ead75"
+},
+"w:Guten": {
+"f": "dbb2e8db5a77c041.mp3",
+"t": "bf6092fd"
+},
+"w:Grüß": {
+"f": "8ebbedfda9c48f2a.mp3",
+"t": "29f35807"
+},
+"w:dich": {
+"f": "bcbd8463654205b3.mp3",
+"t": "72d430ef"
+},
+"w:Hallo": {
+"f": "d1934ae9ce012f51.mp3",
+"t": "59d9a6df"
+},
+"w:gut": {
+"f": "c3e522f177452624.mp3",
+"t": "823c1e79"
+},
+"w:so": {
+"f": "d398018b6ef71c52.mp3",
+"t": "cd1b646e"
+},
+"w:Alles": {
+"f": "5d41fefd5a915685.mp3",
+"t": "6343afb8"
+},
+"w:Vielen": {
+"f": "feac3c790f5e3983.mp3",
+"t": "69c97634"
+},
+"w:Dank": {
+"f": "63b5f583f8640d84.mp3",
+"t": "3e0e6003"
+},
+"w:Und": {
+"f": "ced842daf5d04d44.mp3",
+"t": "83abf20b"
+},
+"w:Danke": {
+"f": "4ad2a85c0ab4994b.mp3",
+"t": "888d8226"
+},
+"w:Auch": {
+"f": "489f8ea8f7c7ec6d.mp3",
+"t": "72a55277"
+},
+"w:Na": {
+"f": "67647076bb39f609.mp3",
+"t": "0bc7749a"
+},
+"w:alles": {
+"f": "2506c2fe359408d5.mp3",
+"t": "dccf7d97"
+},
+"w:fit": {
+"f": "9cd8688250831ad4.mp3",
+"t": "9c20b9ba"
+},
+"w:super": {
+"f": "358be619c4cc3d0f.mp3",
+"t": "8451ba8a"
+},
+"w:Bis": {
+"f": "24f3800fd378bb80.mp3",
+"t": "0afaa0e5"
+},
+"w:später": {
+"f": "a8b2d98d7c19e99a.mp3",
+"t": "9a11cec0"
+},
+"w:Auf": {
+"f": "45f24bf242531d2a.mp3",
+"t": "2a64eb81"
+},
+"w:Wiedersehen": {
+"f": "54e98fba0cd8d389.mp3",
+"t": "8abb8b52"
+},
+"w:Wetter": {
+"f": "375fbec0e595eab5.mp3",
+"t": "72a9fa32"
+},
+"w:sehr": {
+"f": "f35c373f3a46db50.mp3",
+"t": "de989202"
+},
+"w:kalt": {
+"f": "07945ccb104ae801.mp3",
+"t": "212b9e56"
+},
+"w:heiß": {
+"f": "96cf03d1b93481f8.mp3",
+"t": "7e928b62"
+},
+"w:Im": {
+"f": "4a2efa810e054cda.mp3",
+"t": "04ee4116"
+},
+"w:Winter": {
+"f": "80650f160c8a9a9f.mp3",
+"t": "24615d93"
+},
+"w:schneit": {
+"f": "973916f88dd76089.mp3",
+"t": "90b8b1fa"
+},
+"w:Die": {
+"f": "312e6c60ae2a9252.mp3",
+"t": "d502a588"
+},
+"w:bewölkt": {
+"f": "4efbacd97d88094b.mp3",
+"t": "32dd3450"
+},
+"w:Wolken": {
+"f": "aa2042f4a93a6d90.mp3",
+"t": "c62e30f0"
+},
+"w:Taifun": {
+"f": "a7f32da8c775ad1f.mp3",
+"t": "c1a36ac1"
+},
+"w:Sport": {
+"f": "48f5424b5dda13d2.mp3",
+"t": "1855c2e3"
+},
+"w:stark": {
+"f": "0bf3419d5c56f649.mp3",
+"t": "ec595fb7"
+},
+"w:schön": {
+"f": "648ca3759b3c7d1e.mp3",
+"t": "0cc79580"
+},
+"w:treffe": {
+"f": "0c154d98849c2331.mp3",
+"t": "811274ca"
+},
+"w:Eis": {
+"f": "7974caee75fca588.mp3",
+"t": "03d0d5c3"
+},
+"w:essen": {
+"f": "a9755129190625b0.mp3",
+"t": "1c3c8bc4"
+},
+"w:Beijing": {
+"f": "3ea0b417ddf69b51.mp3",
+"t": "7141d151"
+},
+"w:Harbin": {
+"f": "994783c6b1b3a884.mp3",
+"t": "d0819dd1"
+},
+"w:Hier": {
+"f": "9ba0fdb9bc6d3b6c.mp3",
+"t": "e6faf8c2"
+},
+"w:oft": {
+"f": "e0d947dce00dfcd1.mp3",
+"t": "8528b539"
+},
+"w:Sommer": {
+"f": "c2bbc83e75bcb7b1.mp3",
+"t": "35cd6eb5"
+},
+"w:Shenzhen": {
+"f": "63319181755fd8fd.mp3",
+"t": "664972ae"
+},
+"w:Manchmal": {
+"f": "e617131ac5666d75.mp3",
+"t": "f6360220"
+},
+"w:Nach": {
+"f": "18cae37bb5c097c3.mp3",
+"t": "a6e207ac"
+},
+"w:Danach": {
+"f": "e22face32784b871.mp3",
+"t": "33712233"
+},
+"w:Arbeit": {
+"f": "e8a29a38a0671683.mp3",
+"t": "5b8dd05c"
+},
+"w:9": {
+"f": "2f10d175df78701e.mp3",
+"t": "0ade7c2c"
+},
+"w:jeden": {
+"f": "54fad245b41aedb3.mp3",
+"t": "6ec1af09"
+},
+"w:abends": {
+"f": "338d53368df2fe62.mp3",
+"t": "b26b699b"
+},
+"w:10": {
+"f": "af85dc386677e161.mp3",
+"t": "b1d57811"
+},
+"w:Mittags": {
+"f": "5f425c57112a608d.mp3",
+"t": "8663cdb0"
+},
+"w:2": {
+"f": "036412e6b589c308.mp3",
+"t": "da4b9237"
+},
+"w:Stunden": {
+"f": "f54a8e6bf031e856.mp3",
+"t": "f3bf6eff"
+},
+"w:Pause": {
+"f": "42ad41adfc310d1b.mp3",
+"t": "781961bc"
+},
+"w:unternehme": {
+"f": "2c0e6ca1f8fabd5f.mp3",
+"t": "ce814337"
+},
+"w:etwas": {
+"f": "c5af8d279729b65e.mp3",
+"t": "99e3da1a"
+},
+"w:wandern": {
+"f": "7c2c0747ddc738d6.mp3",
+"t": "fa1ea1b6"
+},
+"w:Fahrrad": {
+"f": "07d77809ed5cb304.mp3",
+"t": "380e219d"
+},
+"w:meinem": {
+"f": "fec0a942900deaf1.mp3",
+"t": "003788d3"
+},
+"w:Freund": {
+"f": "3b1879cae844601b.mp3",
+"t": "72b71a80"
+},
+"w:Eislaufen": {
+"f": "7e0d7f803422e02c.mp3",
+"t": "6d990d36"
+},
+"w:leben": {
+"f": "6973525f8f5abf16.mp3",
+"t": "572201ef"
+},
+"w:vier": {
+"f": "0b21516584fd137d.mp3",
+"t": "76549157"
+},
+"w:Oma": {
+"f": "2ca75f712d8147ed.mp3",
+"t": "2513cc94"
+},
+"w:zwei": {
+"f": "ee919fb2428e40e2.mp3",
+"t": "89f7b2e9"
+},
+"w:Opas": {
+"f": "8cafc377e8b570db.mp3",
+"t": "e902d179"
+},
+"w:drei": {
+"f": "7785c36686667647.mp3",
+"t": "7782517f"
+},
+"w:Geschwister": {
+"f": "8bb5fc4300f38b6b.mp3",
+"t": "6fa84003"
+},
+"w:stelle": {
+"f": "ea27dd4091ac718f.mp3",
+"t": "c34a6daa"
+},
+"w:Onkel": {
+"f": "9e79cec3b5fc1de4.mp3",
+"t": "7e8acce7"
+},
+"w:Tante": {
+"f": "44944a6b61005a18.mp3",
+"t": "6cf1a0e3"
+},
+"w:wohnt": {
+"f": "79bc1c5f0ce258bd.mp3",
+"t": "21971c1f"
+},
+"w:sind": {
+"f": "9f634b0f0b3f72b5.mp3",
+"t": "7377a06f"
+},
+"w:Rentner": {
+"f": "ceed43c0e094a15e.mp3",
+"t": "b8139396"
+},
+"w:nett": {
+"f": "6a1556d73752d44b.mp3",
+"t": "d1260342"
+},
+"w:steht": {
+"f": "4c8be0872b7cba11.mp3",
+"t": "fdafe164"
+},
+"w:normalerweise": {
+"f": "3c8a626e6802a929.mp3",
+"t": "216e6c07"
+},
+"w:früh": {
+"f": "3e15d42416a48333.mp3",
+"t": "6ce8334a"
+},
+"w:Hobby": {
+"f": "537958f51878179a.mp3",
+"t": "48859a31"
+},
+"w:Tanzen": {
+"f": "0ef84277aa0f3ce8.mp3",
+"t": "f101ca7f"
+},
+"w:mag": {
+"f": "3325a7e19960cd17.mp3",
+"t": "3368585c"
+},
+"w:Fisch": {
+"f": "664362173f76a293.mp3",
+"t": "5e2f26b1"
+},
+"w:Tasse": {
+"f": "c3cfef647d47a813.mp3",
+"t": "4f504dfa"
+},
+"w:Rotwein": {
+"f": "9e338611c11cd93b.mp3",
+"t": "d4ef79cb"
+},
+"w:möchten": {
+"f": "74dd835a440a9822.mp3",
+"t": "62cf1e11"
+},
+"w:mögen": {
+"f": "d53ed0ab307dcd23.mp3",
+"t": "28618232"
+},
+"w:unsere": {
+"f": "ff5e7a23a8297f87.mp3",
+"t": "79bc474f"
+},
+"w:kann": {
+"f": "707d635990a0cfc3.mp3",
+"t": "1ae4e2fc"
+},
+"w:wollen": {
+"f": "f56cfd374488de85.mp3",
+"t": "1bb77711"
+},
+"w:Kino": {
+"f": "ef9d9f8330887f3c.mp3",
+"t": "cfeaeb6f"
+},
+"w:musst": {
+"f": "2254f67f7525147a.mp3",
+"t": "d056cf18"
+},
+"w:dürft": {
+"f": "946e6931cde7dad9.mp3",
+"t": "1f1d3411"
+},
+"w:rauchen": {
+"f": "7048d99d2134b5ed.mp3",
+"t": "54c3ba48"
+},
+"w:soll": {
+"f": "812856bd78103645.mp3",
+"t": "648abca6"
+},
+"w:kommen": {
+"f": "594e972f1c558396.mp3",
+"t": "a71908c3"
+},
+"w:Möchtest": {
+"f": "7833ff2da88aa02b.mp3",
+"t": "13d9a09b"
+},
+"w:können": {
+"f": "2b95a859b01b75e6.mp3",
+"t": "76176d49"
+},
+"w:uns": {
+"f": "a099ab7f68a378b9.mp3",
+"t": "27e3b8de"
+},
+"w:lesen": {
+"f": "21bede4b4e4f4c32.mp3",
+"t": "0e267029"
+},
+"w:Mama": {
+"f": "d7f21c81fe22beb7.mp3",
+"t": "381e7f30"
+},
+"w:Orangen": {
+"f": "e5cc2cff3bb2fcba.mp3",
+"t": "b8206025"
+},
+"w:liebsten": {
+"f": "aadb05a1e494ddb3.mp3",
+"t": "a87b0293"
+},
+"w:hasse": {
+"f": "23710094e319180d.mp3",
+"t": "a2232d23"
+},
+"w:Durian": {
+"f": "c97db59e8c48bcfc.mp3",
+"t": "465852ba"
+},
+"w:Schmeckt": {
+"f": "3684f821b765c075.mp3",
+"t": "32b4eaac"
+},
+"w:Schokolade": {
+"f": "08fbcebb359ec017.mp3",
+"t": "21144d84"
+},
+"w:Katzen": {
+"f": "0e5f9094f671c92a.mp3",
+"t": "83d20d4d"
+},
+"w:Fahrradfahren": {
+"f": "479bae14f8ce8545.mp3",
+"t": "180bd219"
+},
+"w:bezahlt": {
+"f": "bc3c532bf88ba8a3.mp3",
+"t": "93b735d8"
+},
+"w:man": {
+"f": "edf5475a44103551.mp3",
+"t": "8175e3c8"
+},
+"w:Euro": {
+"f": "5d42b051dfd00dde.mp3",
+"t": "ae900f1e"
+},
+"w:fünfundachtzig": {
+"f": "265167b96c9c8f33.mp3",
+"t": "203c11ad"
+},
+"w:zwölf": {
+"f": "14cc3c22f2d6d4df.mp3",
+"t": "873ef02f"
+},
+"w:zweiundfünfzig": {
+"f": "1e3213c43d378043.mp3",
+"t": "4fff2ad3"
+},
+"w:neununddreißig": {
+"f": "28a5b73093f10bf4.mp3",
+"t": "214f5235"
+},
+"w:Cent": {
+"f": "530b93926eeb0222.mp3",
+"t": "20d80257"
+},
+"w:einhundertachtundneunzig": {
+"f": "60e2dac00518f9e0.mp3",
+"t": "770213d9"
+},
+"w:neunundneunzig": {
+"f": "52d42195c6fe203a.mp3",
+"t": "f11c6d5a"
+},
+"w:Wieviel": {
+"f": "692af5f3ba7a7800.mp3",
+"t": "e3d91f78"
+},
+"w:kostet": {
+"f": "fd71340d9c104dc6.mp3",
+"t": "6c2ef408"
+},
+"w:sieben": {
+"f": "ef7b6f108a1567d4.mp3",
+"t": "7f3e71cc"
+},
+"w:neunundachtzig": {
+"f": "868d47bd61ec2491.mp3",
+"t": "87a21b27"
+},
+"w:Milchtee": {
+"f": "c0b8c95b8e5e400e.mp3",
+"t": "dcc639e3"
+},
+"w:Speisekarte": {
+"f": "7dc9e22329b8a5ba.mp3",
+"t": "873195bf"
+},
+"w:was": {
+"f": "5c770590228721fd.mp3",
+"t": "3de521d3"
+},
+"w:Wünschen": {
+"f": "c92bcddd025b7617.mp3",
+"t": "578278d3"
+},
+"w:empfehlen": {
+"f": "dc87addcec148bc2.mp3",
+"t": "b4e3d655"
+},
+"w:lecker": {
+"f": "d4952e03e56faa1e.mp3",
+"t": "b5a9cf05"
+},
+"w:hätte": {
+"f": "d9637826083af92a.mp3",
+"t": "5f268e2b"
+},
+"w:Schnitzel": {
+"f": "957b5f3fe2e004bd.mp3",
+"t": "7747a199"
+},
+"w:Pommes": {
+"f": "d3b81d969a5345e1.mp3",
+"t": "6c0bc0d8"
+},
+"w:Frites": {
+"f": "08858b228902fd2f.mp3",
+"t": "df61bda7"
 }
 }
 }
