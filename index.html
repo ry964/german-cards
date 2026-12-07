@@ -255,32 +255,37 @@ var mode = lsGet(LS.pos, {}).mode || 'today';
 var session = { ids:[], i:0, flipped:false, finished:false, pause:false, last:null, gradedNow:0, groupTally:[0,0,0,0], expl:{}, lt:{ok:0,no:0}, rq:{} };
 if (settings.autoSpeak === undefined) settings.autoSpeak = true;
 
-/* ===== 德语朗读：用手机 / 电脑自带的德语语音，不联网也能用 ===== */
-var deVoice = null, canSpeak = 'speechSynthesis' in window;
-function pickVoice(){
-  if (!canSpeak) return;
-  var vs = speechSynthesis.getVoices().filter(function(v){ return /^de([-_]|$)/i.test(v.lang); });
-  deVoice = vs.filter(function(v){ return /Anna|Helena|Petra|Markus|Yannick|Google/i.test(v.name); })[0] || vs.filter(function(v){ return /de[-_]DE/i.test(v.lang); })[0] || vs[0] || null;
+/* ===== 德语发音：播放 audio/ 里提前生成的神经语音录音（tools/build_audio.py），不用设备自带的机器声 ===== */
+var audioMap = {}, audioEl = null, hasAudio = false;
+function loadAudio(){
+  return fetch('audio/index.json', { cache:'no-cache' }).then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(j){ audioMap = (j && j.files) || {}; hasAudio = Object.keys(audioMap).length > 0; }).catch(function(){});
 }
-if (canSpeak) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
-function speakText(it){ return it.kind === 'dq' && !(session.flipped || isLearn(it)) ? it.q : it.kind === 'qa' ? '' : it.de; }
-function speak(text, slow){
-  if (!canSpeak || !text) return;
-  text = text.replace(/[↘↗]/g, '').replace(/…/g, ' ').replace(/\s[–-]\s/g, '. ').replace(/\s\/\s/g, ', ');
-  speechSynthesis.cancel();
-  var u = new SpeechSynthesisUtterance(text); u.lang = 'de-DE'; if (deVoice) u.voice = deVoice; u.rate = slow ? 0.7 : 0.95;
-  speechSynthesis.speak(u);
+function wordKey(w){ return 'w:' + w.replace(/-/g, ' '); }
+function play(key, slow){
+  var e = audioMap[key]; if (!e) return false;
+  if (!audioEl) audioEl = new Audio();
+  audioEl.pause();
+  audioEl.src = 'audio/' + e.f;
+  audioEl.preservesPitch = true; audioEl.webkitPreservesPitch = true;   // 慢速时不变调
+  audioEl.defaultPlaybackRate = audioEl.playbackRate = slow ? 0.72 : 1;
+  var pr = audioEl.play(); if (pr && pr.catch) pr.catch(function(){});
+  return true;
 }
+function has(key){ return !!audioMap[key]; }
+/* 当前该读哪一条：复习正面的「德语问」读问句，其余读德语答案；问答（读音判断）类没有录音 */
+function speakKey(it){ if (it.kind === 'qa') return null; return it.id + (it.kind === 'dq' && !(session.flipped || isLearn(it)) ? ':q' : ':de'); }
 var SPK = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
 var MUTE = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 5 6"/><path d="m21 9-5 6"/></svg>';
-function spkBtns(which){ return canSpeak ? '<span class="spk"><button class="say" data-say="' + which + '" aria-label="朗读">' + SPK + '</button><button class="say" data-say="' + which + '" data-slow="1" aria-label="慢速朗读">慢</button></span>' : ''; }
-function renderSpeakToggle(){ var b = $('btnSpeak'); if (!canSpeak) { b.hidden = true; return; } b.innerHTML = settings.autoSpeak ? SPK : MUTE; b.setAttribute('aria-pressed', !!settings.autoSpeak); b.title = settings.autoSpeak ? '看答案后自动朗读：开' : '看答案后自动朗读：关'; }
+function spkBtns(which){ var it = current(); var k = !it ? null : which === 'q' ? it.id + ':q' : which === 'l' ? listenKey(it) : it.id + ':de';
+  return k && has(k) ? '<span class="spk"><button class="say" data-say="' + which + '" aria-label="朗读">' + SPK + '</button><button class="say" data-say="' + which + '" data-slow="1" aria-label="慢速朗读">慢</button></span>' : ''; }
+function renderSpeakToggle(){ var b = $('btnSpeak'); b.hidden = !hasAudio; if (!hasAudio) return; b.innerHTML = settings.autoSpeak ? SPK : MUTE; b.setAttribute('aria-pressed', !!settings.autoSpeak); b.title = settings.autoSpeak ? '看答案后自动朗读：开' : '看答案后自动朗读：关'; }
 /* 只在用户刚点过按钮时自动读（手机浏览器不允许没有点击就出声） */
 function autoSpeak(){
   if (!settings.autoSpeak) return;
   var it = current(); if (!it) return;
-  if (mode === 'listen') { if (!session.flipped) speak(listenText(it)); return; }
-  if (session.flipped || isLearn(it) || it.kind === 'dq') speak(speakText(it));
+  if (mode === 'listen') { if (!session.flipped) play(listenKey(it)); return; }
+  if (session.flipped || isLearn(it) || it.kind === 'dq') { var k = speakKey(it); if (k) play(k); }
 }
 
 /* ===== 句子卡 ===== */
@@ -541,8 +546,9 @@ function render(anim){
 }
 /* ===== 听：只放声音，听懂了再看文字。不影响复习进度 ===== */
 function listenText(it){ return it.kind === 'dq' ? it.q : it.de; }
+function listenKey(it){ return it.id + (it.kind === 'dq' ? ':q' : ':de'); }
 function listenIds(){
-  var pool = items.filter(function(it){ return it.kind !== 'qa' && !isNew(it); });
+  var pool = items.filter(function(it){ return it.kind !== 'qa' && !isNew(it) && has(listenKey(it)); });
   var today = pool.filter(function(it){ var r = rec(it); return r && r.g !== 3; });
   var rest = pool.filter(function(it){ return today.indexOf(it) < 0; }).sort(function(a, b){ return (prog(a).box || 0) - (prog(b).box || 0) || prog(a).due - prog(b).due; });
   var list = today.concat(rest).slice(0, 20);
@@ -554,8 +560,8 @@ function renderListen(it){
   var h = '<article class="card in" id="card"><div class="meta"><span class="num">' + it.label + '</span><span>' + esc(it.card.topic) + '</span><span class="lvl">只听，不看字</span></div>';
   if (!session.flipped) {
     h += '<div class="listen"><div class="how">听一遍，说出它是什么意思。没听清就再放一遍。</div>'
-      + (canSpeak ? '<button class="play" data-say="l" aria-label="播放">' + SPK.replace(/18/g, '34') + '</button><button class="slowbtn" data-say="l" data-slow="1">慢速再放</button>'
-                  : '<p>这台设备的浏览器不能朗读德语。</p>') + '</div>';
+      + (has(listenKey(it)) ? '<button class="play" data-say="l" aria-label="播放">' + SPK.replace(/18/g, '34') + '</button><button class="slowbtn" data-say="l" data-slow="1">慢速再放</button>'
+                  : '<p>这句还没有录音。</p>') + '</div>';
   } else {
     var mean = it.kind === 'dq' ? it.zh.split('答：')[0].replace('问：', '').replace(/　$/, '') : (it.cn || it.zh);
     h += '<section class="answer"><div class="dewrap"><div class="de' + (listenText(it).length > 70 ? ' long' : '') + '" lang="de">' + esc(listenText(it)) + '</div>' + spkBtns('l') + '</div>'
@@ -568,6 +574,7 @@ function renderListen(it){
 }
 function renderListenDone(){
   var t = session.lt, n = t.ok + t.no;
+  if (!session.ids.length && !n) { $('view').innerHTML = '<div class="done"><h2>还没有可以听的句子</h2><p>录音正在生成，或者今天还没有学过的句子。先去「今天」复习几句再来。</p></div>'; return; }
   $('view').innerHTML = '<div class="done"><h2>这一轮听完了</h2>'
     + (n ? '<div class="tally"><div><b>' + t.ok + '</b>听懂了</div><div><b>' + t.no + '</b>没听懂</div></div>' : '')
     + '<p>听力练习不影响复习进度。没听懂的句子，明天复习时多跟读几遍。</p>'
@@ -685,9 +692,9 @@ $('actions').addEventListener('click', function(e){
   else if (b.dataset.l) doListen(b.dataset.l === '1');
 });
 $('view').addEventListener('click', function(e){
-  var w = e.target.closest('[data-w]'); if (w) { speak(w.dataset.w, false); return; }
+  var w = e.target.closest('[data-w]'); if (w) { play(wordKey(w.dataset.w)); return; }
   var b = e.target.closest('button'); if (!b) return;
-  if (b.dataset.say) { var cur = current(); if (cur) speak(b.dataset.say === 'q' ? cur.q : b.dataset.say === 'l' ? listenText(cur) : cur.de, !!b.dataset.slow); return; }
+  if (b.dataset.say) { var cur = current(); if (cur) play(b.dataset.say === 'q' ? cur.id + ':q' : b.dataset.say === 'l' ? listenKey(cur) : cur.id + ':de', !!b.dataset.slow); return; }
   if (b.hasAttribute('data-relisten')) { buildSession(); autoSpeak(); return; }
   if (b.hasAttribute('data-explain')) toggleExplain();
   else if (b.hasAttribute('data-continue')) { session.pause = false; session.groupTally = [0,0,0,0]; scrollTop(); render(true); autoSpeak(); }
@@ -700,7 +707,7 @@ document.addEventListener('keydown', function(e){
   var it = current();
   if ((e.key === 'z' || e.key === 'Z') && (e.metaKey || e.ctrlKey)) { e.preventDefault(); doUndo(); return; }
   if (session.pause && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); session.pause = false; session.groupTally = [0,0,0,0]; render(true); autoSpeak(); return; }
-  if (it && e.key === 's') { speak(mode === 'listen' ? listenText(it) : speakText(it)); return; }
+  if (it && e.key === 's') { var sk = mode === 'listen' ? listenKey(it) : speakKey(it); if (sk) play(sk); return; }
   if (mode === 'listen') {
     if (!it) return;
     if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (!session.flipped) flip(); else doListen(true); }
@@ -716,7 +723,7 @@ document.addEventListener('keydown', function(e){
   else if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1);
 });
 $('seg').addEventListener('click', function(e){ var b = e.target.closest('button'); if (!b) return; mode = b.dataset.mode; scrollTop(); buildSession(); autoSpeak(); });
-$('btnSpeak').onclick = function(){ settings.autoSpeak = !settings.autoSpeak; lsSet(LS.set, settings); renderSpeakToggle(); if (!settings.autoSpeak && canSpeak) speechSynthesis.cancel(); };
+$('btnSpeak').onclick = function(){ settings.autoSpeak = !settings.autoSpeak; lsSet(LS.set, settings); renderSpeakToggle(); if (!settings.autoSpeak && audioEl) audioEl.pause(); };
 $('topic').addEventListener('change', function(){ buildSession(); });
 var qTimer; $('q').addEventListener('input', function(){ clearTimeout(qTimer); qTimer = setTimeout(function(){ buildSession(); }, 200); });
 
@@ -744,12 +751,14 @@ $('fileImport').onchange = function(e){
 
 /* 启动 */
 function boot(){
-  setSync('载入中…'); renderSpeakToggle();
+  setSync('载入中…');
   var k = todayKey().split('-'); $('today').textContent = Number(k[1]) + ' 月 ' + Number(k[2]) + ' 日';
   Promise.all([
     fetch('data/cards.json', { cache:'no-cache' }).then(function(r){ return r.json(); }),
-    pullRemote().catch(function(e){ setSync('读取云端进度失败（' + e.message + '）', true); return { data:null }; })
+    pullRemote().catch(function(e){ setSync('读取云端进度失败（' + e.message + '）', true); return { data:null }; }),
+    loadAudio()
   ]).then(function(res){
+    renderSpeakToggle();
     cards = res[0]; buildItems();
     if (res[1].data) state = merge(state, res[1].data);
     upgradeState();

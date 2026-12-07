@@ -1,0 +1,65 @@
+name: 生成德语发音
+
+# 卡片有变动时，给新句子 / 改过的句子生成录音（tools/build_audio.py），分批提交回仓库，再触发部署。
+# 默认用 Edge 神经语音（句子女声、问句和对话另一方男声）；某句 Edge 失败就用开源 Piper 补上，下次再试 Edge。
+# 以后如果配了 AZURE_SPEECH_KEY / AZURE_SPEECH_REGION 两个仓库密钥，会改用微软官方接口。
+on:
+  push:
+    branches: [main]
+    paths: ["data/cards.json", "tools/build_audio.py", ".github/workflows/audio.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: audio
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      AUDIO_ENGINE: edge
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+      PIPER_MODEL: /home/runner/piper/de_DE-thorsten-high.onnx
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 缓存 Piper 德语声音（后备用）
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/piper
+          key: piper-de_DE-thorsten-high-v1
+      - name: 安装
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q edge-tts piper-tts
+          mkdir -p /home/runner/piper && cd /home/runner/piper
+          for f in de_DE-thorsten-high.onnx de_DE-thorsten-high.onnx.json; do
+            [ -s "$f" ] || curl -sfL -o "$f" "https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/thorsten/high/$f"
+          done
+      - name: 分批生成并提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          changed=""
+          while true; do
+            rc=0; python3 tools/build_audio.py --max 150 || rc=$?
+            git add -A audio
+            if ! git diff --cached --quiet; then
+              git commit -q -m "发音：自动生成录音"
+              git pull -q --rebase origin main
+              git push -q origin HEAD:main
+              changed=1
+            fi
+            [ "$rc" = "3" ] || break
+          done
+          if [ "$rc" != "0" ]; then exit "$rc"; fi
+          if [ -n "$changed" ]; then gh workflow run pages.yml --ref main; fi

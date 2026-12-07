@@ -133,6 +133,8 @@ def main():
     for f in SHELL:
         shutil.copy(ROOT / f, OUT / f)
     shutil.copytree(ROOT / "data", OUT / "data")
+    if (ROOT / "audio").exists():
+        shutil.copytree(ROOT / "audio", OUT / "audio")   # 发音录音（tools/build_audio.py 生成）
     (OUT / ".nojekyll").write_text("")
 
     def w(name, text):
