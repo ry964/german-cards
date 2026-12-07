@@ -1379,7 +1379,7 @@
 },
 "125-5:de": {
 "f": "1fab978f44f7c51b.mp3",
-"t": "bf1f8c09"
+"t": "e97a5c8e"
 },
 "125-6:q": {
 "f": "7c8edaaa83b21f35.mp3",
@@ -3604,6 +3604,18 @@
 "w:Milchtee": {
 "f": "c0b8c95b8e5e400e.mp3",
 "t": "dcc639e3"
+},
+"w:Zwei": {
+"f": "a6a05cee3f6ae212.mp3",
+"t": "8fde177a"
+},
+"w:neunundsiebzig": {
+"f": "5e202fd0d6906ecb.mp3",
+"t": "ac86a022"
+},
+"w:achtzehn": {
+"f": "d9adf8a78fdfdc8c.mp3",
+"t": "f5c64c5b"
 },
 "w:Speisekarte": {
 "f": "7dc9e22329b8a5ba.mp3",
