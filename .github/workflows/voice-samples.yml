@@ -1,0 +1,26 @@
+name: 德语声音样音（试听用，不影响 App）
+on:
+  push:
+    branches: [voice-samples]
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q edge-tts
+      - name: 生成样音
+        run: |
+          mkdir -p samples
+          T="Ich stehe gegen acht Uhr auf. Woher kommst du? Ich komme aus China. Ich hätte gern ein Schnitzel mit Pommes Frites. Am Wochenende unternehme ich etwas. Ich gehe wandern und besuche ein Museum."
+          for v in de-DE-KatjaNeural de-DE-ConradNeural de-DE-AmalaNeural de-DE-KillianNeural de-DE-SeraphinaMultilingualNeural de-DE-FlorianMultilingualNeural; do
+            edge-tts --voice "$v" --text "$T" --write-media "samples/$v.mp3" || echo "失败：$v"
+          done
+          ls -la samples
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add samples && git commit -q -m "试听样音" && git push -q
