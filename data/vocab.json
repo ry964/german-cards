@@ -2176,6 +2176,118 @@
    },
    "lem": "natürlich",
    "n": 136
+  },
+  {
+   "id": "selten",
+   "de": "selten",
+   "pl": "",
+   "pos": "副词",
+   "zh": "很少，不常",
+   "note": "immer ＞ oft ＞ manchmal ＞ selten ＞ nie",
+   "ex": {
+    "de": "immer / oft / manchmal / selten / nie",
+    "zh": "总是 / 经常 / 有时 / 很少 / 从不",
+    "src": "#113-1",
+    "key": "142-1:de"
+   },
+   "lem": "selten",
+   "n": 137
+  },
+  {
+   "id": "der-Spaß",
+   "de": "der Spaß",
+   "pl": "",
+   "pos": "名词",
+   "zh": "乐趣；玩笑",
+   "note": "Das macht mir Spaß. 我觉得好玩；Ich mache Spaß. 我开玩笑",
+   "ex": {
+    "de": "Das macht mir Spaß.",
+    "zh": "我觉得这很有意思。",
+    "src": "#117-2",
+    "key": "146-2:de"
+   },
+   "lem": "Spaß",
+   "n": 138
+  },
+  {
+   "id": "shoppen",
+   "de": "shoppen",
+   "pl": "",
+   "pos": "动词",
+   "zh": "逛街，购物（口语）",
+   "note": "shoppen gehen 去逛街",
+   "ex": {
+    "de": "Aber am Wochenende gehen wir shoppen, das macht Spaß.",
+    "zh": "不过周末我们去逛街，那很好玩。",
+    "src": "#117-3",
+    "key": "146-3:de"
+   },
+   "lem": "shoppen",
+   "n": 139
+  },
+  {
+   "id": "die-Bar",
+   "de": "die Bar",
+   "pl": "-s",
+   "pos": "名词",
+   "zh": "酒吧",
+   "note": "小写 bar 是「现金」，另一个词",
+   "ex": {
+    "de": "Wir möchten in einer Bar feiern. Wir treffen uns dort.",
+    "zh": "我们想在酒吧庆祝，我们在那儿碰头。",
+    "src": "#119-6",
+    "key": "148-6:de"
+   },
+   "lem": "Bar",
+   "n": 140
+  },
+  {
+   "id": "ein-paar",
+   "de": "ein paar",
+   "pl": "",
+   "pos": "说法",
+   "zh": "几个，一些",
+   "note": "小写 paar＝几个；大写 ein Paar＝一对",
+   "ex": {
+    "de": "Dann machen wir ein paar Spiele im Garten.",
+    "zh": "然后我们在花园里玩几个游戏。",
+    "src": "#120-2",
+    "key": "149-2:de"
+   },
+   "lem": "paar",
+   "n": 141
+  },
+  {
+   "id": "quatschen",
+   "de": "quatschen",
+   "pl": "",
+   "pos": "动词",
+   "zh": "闲聊（口语）",
+   "note": "",
+   "ex": {
+    "de": "Natürlich quatschen wir auch.",
+    "zh": "当然我们也会聊天。",
+    "src": "#120-3",
+    "key": "149-3:de"
+   },
+   "lem": "quatschen",
+   "n": 142
+  },
+  {
+   "id": "der-Alkohol",
+   "de": "der Alkohol",
+   "pl": "",
+   "pos": "名词",
+   "zh": "酒，含酒精的饮料",
+   "note": "",
+   "ex": {
+    "de": "Später trinken wir ein bisschen Alkohol und tanzen zusammen.",
+    "zh": "后来我们喝点酒，一起跳舞。",
+    "src": "#120-4",
+    "key": "149-4:de"
+   },
+   "lem": "Alkohol",
+   "n": 143
   }
  ]
 }
