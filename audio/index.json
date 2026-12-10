@@ -3964,6 +3964,714 @@
 "w:Also": {
 "f": "5308b51e32a30c4a.mp3",
 "t": "630df194"
+},
+"v:China": {
+"f": "850f01dbbc7750a9.mp3",
+"t": "d2eaf2aa"
+},
+"v:der-Praktikant": {
+"f": "74677862c4ecbc9f.mp3",
+"t": "d7537543"
+},
+"v:die-Freundschaft": {
+"f": "ad59fe5949e4b587.mp3",
+"t": "3945ff0f"
+},
+"v:die-Möglichkeit": {
+"f": "ee80787c06b2b8e4.mp3",
+"t": "59eb7e7d"
+},
+"v:die-Universität": {
+"f": "f87c8176aef42a86.mp3",
+"t": "f264cd17"
+},
+"vx:die-Universität": {
+"f": "dbc370976adf3a64.mp3",
+"t": "eb870b97"
+},
+"v:das-Fenster": {
+"f": "8230901a2acc9615.mp3",
+"t": "b8e6065a"
+},
+"v:das-Knie": {
+"f": "6c2b86d94f9936a9.mp3",
+"t": "6a6d70be"
+},
+"v:die-Kenntnis": {
+"f": "fed05204bc11dd96.mp3",
+"t": "f9064b55"
+},
+"v:die-Chinesin": {
+"f": "e1aad243e08dcc2a.mp3",
+"t": "b87d0058"
+},
+"v:der-Tunnel": {
+"f": "7b654bc5db4ba420.mp3",
+"t": "990dcfb8"
+},
+"v:schenken": {
+"f": "0c5479907ae18b57.mp3",
+"t": "27221e7c"
+},
+"v:der-Chinese": {
+"f": "c4755369c927e29b.mp3",
+"t": "02677ef6"
+},
+"v:der-Käse": {
+"f": "20459056eb7ad9f2.mp3",
+"t": "83398676"
+},
+"v:Chinesisch": {
+"f": "4c74f663a58674b4.mp3",
+"t": "e66834c6"
+},
+"vx:Chinesisch": {
+"f": "59213ab05c03acf6.mp3",
+"t": "c6067f5e"
+},
+"v:das-Wohnheim": {
+"f": "0fbdc5ba7a12abb8.mp3",
+"t": "1f994b78"
+},
+"vx:das-Wohnheim": {
+"f": "124498011e449397.mp3",
+"t": "4fe20656"
+},
+"v:der-Basketball": {
+"f": "020c2bdd64088e05.mp3",
+"t": "c7807a23"
+},
+"vx:der-Basketball": {
+"f": "7fde2cd086d346dc.mp3",
+"t": "446ce5a3"
+},
+"v:die-Chemie": {
+"f": "664c45673a60d7ca.mp3",
+"t": "60044ddd"
+},
+"vx:die-Chemie": {
+"f": "0f0b60daa98b2135.mp3",
+"t": "2f809f5f"
+},
+"v:die-Elektrotechnik": {
+"f": "ad4b9d11cbae52fb.mp3",
+"t": "6d6f64de"
+},
+"vx:die-Elektrotechnik": {
+"f": "f505a7fd7f70ecff.mp3",
+"t": "e291c68c"
+},
+"v:die-Medizin": {
+"f": "cb3a8b0fd4102842.mp3",
+"t": "d93cfdb1"
+},
+"vx:die-Medizin": {
+"f": "81693d2605e863fd.mp3",
+"t": "92277bc9"
+},
+"v:die-Mensa": {
+"f": "e6fddf80f8578abe.mp3",
+"t": "dff84fe1"
+},
+"vx:die-Mensa": {
+"f": "7fde2cd086d346dc.mp3",
+"t": "446ce5a3"
+},
+"v:Englisch": {
+"f": "e223f4bcc1fd853d.mp3",
+"t": "edd873d6"
+},
+"vx:Englisch": {
+"f": "62541b68461e1fd3.mp3",
+"t": "fdc360ae"
+},
+"v:interessant": {
+"f": "1b614f521483384a.mp3",
+"t": "61c2ba75"
+},
+"vx:interessant": {
+"f": "80bbc5c0c5059bcc.mp3",
+"t": "ccf11c6f"
+},
+"v:mal": {
+"f": "d5d7f06a575de16e.mp3",
+"t": "1185b728"
+},
+"v:manchmal": {
+"f": "f89890fd4a57551d.mp3",
+"t": "f6c77126"
+},
+"v:nochmal": {
+"f": "e052fc28c3c05e30.mp3",
+"t": "b141042c"
+},
+"vx:nochmal": {
+"f": "44ec0b7ffc5c573f.mp3",
+"t": "4572c546"
+},
+"v:zuerst": {
+"f": "6e5b1ce8dd60ed9a.mp3",
+"t": "dea8551b"
+},
+"v:ausgehen": {
+"f": "a44109e38eb7a534.mp3",
+"t": "97aeb9e1"
+},
+"v:zerstören": {
+"f": "8333bc2e6aa6894e.mp3",
+"t": "ba7cadd7"
+},
+"v:austrinken": {
+"f": "0fec8b96a1e4316f.mp3",
+"t": "cec2792e"
+},
+"v:aufmachen": {
+"f": "dea3f0fd1d781349.mp3",
+"t": "1e621efa"
+},
+"v:sondern": {
+"f": "5bb4c4cc0e8eb253.mp3",
+"t": "38dec572"
+},
+"v:die-Vorlesung": {
+"f": "c7d52e41b44d921b.mp3",
+"t": "8d3654dd"
+},
+"v:das-Meeting": {
+"f": "e53ca995ef7ef1e0.mp3",
+"t": "fd0b0ab7"
+},
+"v:der-Supermarkt": {
+"f": "4fa11997ca6293b7.mp3",
+"t": "bf281315"
+},
+"v:anschauen": {
+"f": "da8903fea5e3b945.mp3",
+"t": "5c3a99d6"
+},
+"vx:anschauen": {
+"f": "767dd962c288710c.mp3",
+"t": "b0b93e27"
+},
+"v:das-Picknick": {
+"f": "6929b8dd72be28f2.mp3",
+"t": "c150da86"
+},
+"vx:das-Picknick": {
+"f": "35f3d3de4de1dcee.mp3",
+"t": "4708e644"
+},
+"v:das-Sandwich": {
+"f": "9961810fa5bbadc3.mp3",
+"t": "49cb8a35"
+},
+"vx:das-Sandwich": {
+"f": "67a0cde471f0925d.mp3",
+"t": "c2df4659"
+},
+"v:das-Spiel": {
+"f": "cb2ee7b0069dbfcf.mp3",
+"t": "be2b292c"
+},
+"vx:das-Spiel": {
+"f": "2a0000867496404b.mp3",
+"t": "3aa0eee5"
+},
+"v:das-Video": {
+"f": "765e35ef38d352ee.mp3",
+"t": "257b3d8b"
+},
+"vx:das-Video": {
+"f": "7aaddefb2c7c136e.mp3",
+"t": "a7099168"
+},
+"v:der-Mitschüler": {
+"f": "f5c797eaa39c0c6b.mp3",
+"t": "567f16d3"
+},
+"vx:der-Mitschüler": {
+"f": "288036cfe6db9836.mp3",
+"t": "29ea407c"
+},
+"v:der-Park": {
+"f": "c70e5bd4c16bc846.mp3",
+"t": "934ea172"
+},
+"v:der-Schultag": {
+"f": "6dfeed6065fdd537.mp3",
+"t": "ed47963d"
+},
+"vx:der-Schultag": {
+"f": "7dbfb7f8a6166991.mp3",
+"t": "0ed3c21b"
+},
+"v:die-Bibliothek": {
+"f": "f5928a8afcc74c07.mp3",
+"t": "74800036"
+},
+"v:die-Uni": {
+"f": "b3c404bd1fd033ff.mp3",
+"t": "b0026e3d"
+},
+"vx:die-Uni": {
+"f": "a067629947febb00.mp3",
+"t": "df19f00c"
+},
+"v:eigentlich": {
+"f": "1939a7a49b311db3.mp3",
+"t": "a69b3230"
+},
+"vx:eigentlich": {
+"f": "ae07836f0d1961f3.mp3",
+"t": "ee02482f"
+},
+"v:nett": {
+"f": "6a1556d73752d44b.mp3",
+"t": "d1260342"
+},
+"v:schauen": {
+"f": "ea79938790e528b5.mp3",
+"t": "61a18883"
+},
+"vx:schauen": {
+"f": "767dd962c288710c.mp3",
+"t": "b0b93e27"
+},
+"v:die-Katze": {
+"f": "14e53619d4ed97f4.mp3",
+"t": "f2ddb178"
+},
+"v:die-Sprachschule": {
+"f": "7a7a4acbbce9e773.mp3",
+"t": "dd803d74"
+},
+"v:blitzen": {
+"f": "b92df10391e206d6.mp3",
+"t": "e9e69db8"
+},
+"v:donnern": {
+"f": "19a7fd0c8f06fa25.mp3",
+"t": "a22629e3"
+},
+"v:warm": {
+"f": "2fa2c44386b3a1ba.mp3",
+"t": "d83fc386"
+},
+"v:danach": {
+"f": "7bb3920d6df0cb07.mp3",
+"t": "b9de39d8"
+},
+"v:der-Zahn": {
+"f": "9590b34ce22cc1ce.mp3",
+"t": "150fe743"
+},
+"v:putzen": {
+"f": "29e5d4f6790f1c10.mp3",
+"t": "dbb52052"
+},
+"v:erst": {
+"f": "83482f93c0e47c30.mp3",
+"t": "17d2021e"
+},
+"v:die-U-Bahn": {
+"f": "239ed677c4ed5cf3.mp3",
+"t": "b33cc038"
+},
+"v:der-Deutschkurs": {
+"f": "7a7595b6759a7ac1.mp3",
+"t": "f15cd38d"
+},
+"v:teilnehmen": {
+"f": "a05b4a7ceb9537b4.mp3",
+"t": "d269f1c4"
+},
+"v:ganz": {
+"f": "d9c02aa6c459e3d3.mp3",
+"t": "f7f49581"
+},
+"v:das-Instrument": {
+"f": "82a52e6e45085f9b.mp3",
+"t": "343fbc85"
+},
+"v:das-Museum": {
+"f": "fb0667e7568f4f2a.mp3",
+"t": "12c9cd81"
+},
+"vx:das-Museum": {
+"f": "599ccbc8f66a9402.mp3",
+"t": "45dcd151"
+},
+"v:die-Erlaubnis": {
+"f": "23aef076de11c1a2.mp3",
+"t": "542ee1de"
+},
+"v:Grüß-dich": {
+"f": "822d3f0ca15f36f6.mp3",
+"t": "6132d55f"
+},
+"v:fit": {
+"f": "9cd8688250831ad4.mp3",
+"t": "9c20b9ba"
+},
+"vx:fit": {
+"f": "62e3674f949116b3.mp3",
+"t": "bf488cad"
+},
+"v:na": {
+"f": "098cbfe5015d40c8.mp3",
+"t": "5efb4ac2"
+},
+"vx:na": {
+"f": "62e3674f949116b3.mp3",
+"t": "bf488cad"
+},
+"v:super": {
+"f": "358be619c4cc3d0f.mp3",
+"t": "8451ba8a"
+},
+"vx:super": {
+"f": "59fdf1843940d1ff.mp3",
+"t": "6685ea0e"
+},
+"v:heiß": {
+"f": "96cf03d1b93481f8.mp3",
+"t": "7e928b62"
+},
+"v:kalt": {
+"f": "07945ccb104ae801.mp3",
+"t": "212b9e56"
+},
+"v:bewölkt": {
+"f": "4efbacd97d88094b.mp3",
+"t": "32dd3450"
+},
+"v:der-Taifun": {
+"f": "6ff554a2f17ff195.mp3",
+"t": "8e6b8223"
+},
+"v:die-Wolke": {
+"f": "78f7ab3965d6417e.mp3",
+"t": "355bb821"
+},
+"v:schneien": {
+"f": "e8399f0f4a3671a7.mp3",
+"t": "b3bbaa45"
+},
+"v:das-Eis": {
+"f": "690e1e7fe9c282ab.mp3",
+"t": "6a9fb336"
+},
+"v:stark": {
+"f": "0bf3419d5c56f649.mp3",
+"t": "ec595fb7"
+},
+"v:abends": {
+"f": "338d53368df2fe62.mp3",
+"t": "b26b699b"
+},
+"v:das-Eislaufen": {
+"f": "1d3055389a7b1f23.mp3",
+"t": "1476f1d4"
+},
+"v:etwas": {
+"f": "c5af8d279729b65e.mp3",
+"t": "99e3da1a"
+},
+"v:unternehmen": {
+"f": "e7a678d74e8013b9.mp3",
+"t": "3efb99a5"
+},
+"v:besonders": {
+"f": "0ae1670779666392.mp3",
+"t": "4e69dab5"
+},
+"vx:besonders": {
+"f": "8cd790536509f4b2.mp3",
+"t": "ba9e8398"
+},
+"v:das-Mal": {
+"f": "722f90ffd5d70aa9.mp3",
+"t": "cd239a08"
+},
+"vx:das-Mal": {
+"f": "c7b3d7b173ab6ba9.mp3",
+"t": "c49c2c9b"
+},
+"v:der-Onkel": {
+"f": "b409600122531f40.mp3",
+"t": "0a74f43e"
+},
+"v:der-Papa": {
+"f": "5e2b9c1069c48576.mp3",
+"t": "fa57efe5"
+},
+"vx:der-Papa": {
+"f": "14333e497a905f3a.mp3",
+"t": "9ba0eb04"
+},
+"v:die-Informatik": {
+"f": "5aacc1aa2b3759ba.mp3",
+"t": "910835c6"
+},
+"vx:die-Informatik": {
+"f": "4eafaca2a085f6e3.mp3",
+"t": "82b4973a"
+},
+"v:die-Mama": {
+"f": "d7b00b8771e9ca54.mp3",
+"t": "4156ed3e"
+},
+"vx:die-Mama": {
+"f": "14333e497a905f3a.mp3",
+"t": "9ba0eb04"
+},
+"v:die-Tante": {
+"f": "1c4d57e55d1d9788.mp3",
+"t": "5b0520d6"
+},
+"v:Frankreich": {
+"f": "3c28f539a1b91be9.mp3",
+"t": "f03a5487"
+},
+"vx:Frankreich": {
+"f": "8baaa76447701c49.mp3",
+"t": "3eae4734"
+},
+"v:Französisch": {
+"f": "f7931f29934214db.mp3",
+"t": "a2091993"
+},
+"v:Italien": {
+"f": "4dbbb726eae01b0f.mp3",
+"t": "1a2387f8"
+},
+"vx:Italien": {
+"f": "14333e497a905f3a.mp3",
+"t": "9ba0eb04"
+},
+"v:spazieren-gehen": {
+"f": "7cdf6689a35465c5.mp3",
+"t": "89ac926e"
+},
+"vx:spazieren-gehen": {
+"f": "f973cb070362a1fc.mp3",
+"t": "8fd720f5"
+},
+"v:toll": {
+"f": "87ac955a97b4d713.mp3",
+"t": "3cc82b67"
+},
+"vx:toll": {
+"f": "8cd790536509f4b2.mp3",
+"t": "ba9e8398"
+},
+"v:übrigens": {
+"f": "4b7be013f66b34ef.mp3",
+"t": "63e2deaf"
+},
+"vx:übrigens": {
+"f": "3661cea70de7966c.mp3",
+"t": "302f8aa1"
+},
+"v:der-Rentner": {
+"f": "4e2a995a32ba58b1.mp3",
+"t": "5785130d"
+},
+"v:früh": {
+"f": "3e15d42416a48333.mp3",
+"t": "6ce8334a"
+},
+"v:normalerweise": {
+"f": "3c8a626e6802a929.mp3",
+"t": "216e6c07"
+},
+"v:der-Rotwein": {
+"f": "cfa0cc72bd15e2ac.mp3",
+"t": "5202907d"
+},
+"v:die-Tasse": {
+"f": "888f395541e1fc32.mp3",
+"t": "4cfe9f3f"
+},
+"v:am-liebsten": {
+"f": "0d25822e70205521.mp3",
+"t": "5e3f53bd"
+},
+"v:die-Durian": {
+"f": "e4738cc69c258ea5.mp3",
+"t": "e4c138c4"
+},
+"v:die-Orange": {
+"f": "b7f88728cbd52321.mp3",
+"t": "63761add"
+},
+"v:die-Schokolade": {
+"f": "c85396f93dece971.mp3",
+"t": "8de1d712"
+},
+"v:hassen": {
+"f": "2b429ed8e9a7dc21.mp3",
+"t": "c5becb05"
+},
+"v:das-Fahrradfahren": {
+"f": "489448c279f8d97d.mp3",
+"t": "337fcd8d"
+},
+"v:das-Lieblingsrestaurant": {
+"f": "6dc5af3d367f9a49.mp3",
+"t": "1192b715"
+},
+"vx:das-Lieblingsrestaurant": {
+"f": "227b80b76fa1f0ce.mp3",
+"t": "b4879902"
+},
+"v:die-Kneipe": {
+"f": "691136ae4c7e9fc1.mp3",
+"t": "a9e0f9e1"
+},
+"vx:die-Kneipe": {
+"f": "227b80b76fa1f0ce.mp3",
+"t": "b4879902"
+},
+"v:die-Nudel": {
+"f": "b7f8308892475889.mp3",
+"t": "ee53e56a"
+},
+"vx:die-Nudel": {
+"f": "97e942bc38052adc.mp3",
+"t": "6b082942"
+},
+"v:die-Pizza": {
+"f": "577c85a1b69f5b8b.mp3",
+"t": "b88b714f"
+},
+"vx:die-Pizza": {
+"f": "97e942bc38052adc.mp3",
+"t": "6b082942"
+},
+"v:lecker": {
+"f": "d4952e03e56faa1e.mp3",
+"t": "b5a9cf05"
+},
+"vx:lecker": {
+"f": "be12b9156198a228.mp3",
+"t": "4b2264b5"
+},
+"v:der-Milchtee": {
+"f": "44df22b328de3131.mp3",
+"t": "5f74fd97"
+},
+"v:das-Schnitzel": {
+"f": "86f3076fc8b051d1.mp3",
+"t": "5295681f"
+},
+"v:das-Schoko-Eis": {
+"f": "f1c9a303ea1f5288.mp3",
+"t": "af6333c3"
+},
+"v:der-Pudding": {
+"f": "0c252fe3bfcb17f4.mp3",
+"t": "97f00054"
+},
+"v:der-Wunsch": {
+"f": "521eef8bd707f853.mp3",
+"t": "587c8f2f"
+},
+"v:sonst": {
+"f": "72f715def6487486.mp3",
+"t": "810aff46"
+},
+"v:wünschen": {
+"f": "98bc3780f689a112.mp3",
+"t": "4ba75303"
+},
+"v:getrennt": {
+"f": "100846f41fb26dfe.mp3",
+"t": "7e3f15a5"
+},
+"v:das-Steak": {
+"f": "32dcf9cdb6f7a7f6.mp3",
+"t": "e8ac7597"
+},
+"v:die-Bratkartoffeln": {
+"f": "43d688f0064f276b.mp3",
+"t": "b52b9b78"
+},
+"v:montags": {
+"f": "5ceb143b841975fd.mp3",
+"t": "713c30ae"
+},
+"v:morgens": {
+"f": "574031b82725f5e5.mp3",
+"t": "8e1f0396"
+},
+"v:das-Abendessen": {
+"f": "bd3446791577f19f.mp3",
+"t": "447063c2"
+},
+"v:doch": {
+"f": "b42a7398a29d83c6.mp3",
+"t": "863c0cbe"
+},
+"v:hinein": {
+"f": "037c8e139f22ea92.mp3",
+"t": "e535e82e"
+},
+"v:der-Apfelsaft": {
+"f": "236c23d466b92820.mp3",
+"t": "cb828a87"
+},
+"v:Spanien": {
+"f": "1512eca727af926d.mp3",
+"t": "46a4adcf"
+},
+"v:die-Zwiebelsuppe": {
+"f": "176cb51a9ce660c2.mp3",
+"t": "ff229eb0"
+},
+"v:dreimal": {
+"f": "ce5a1034e3f6eac8.mp3",
+"t": "dbcc3afa"
+},
+"v:zweimal": {
+"f": "19569f22776345ef.mp3",
+"t": "c1bca348"
+},
+"v:das-Rindersteak": {
+"f": "c22acff30d6ed063.mp3",
+"t": "f24f954a"
+},
+"v:die-Vorspeise": {
+"f": "8007c4f82568a606.mp3",
+"t": "5cdfd44c"
+},
+"v:Gleichfalls": {
+"f": "5c66d15954a22b05.mp3",
+"t": "ce81369b"
+},
+"v:Prost": {
+"f": "f474b7369c328ffb.mp3",
+"t": "81de439e"
+},
+"vx:Prost": {
+"f": "f474b7369c328ffb.mp3",
+"t": "81de439e"
+},
+"v:Zum-Wohl": {
+"f": "1171ea33007781e0.mp3",
+"t": "d1779a55"
+},
+"vx:Zum-Wohl": {
+"f": "1171ea33007781e0.mp3",
+"t": "d1779a55"
+},
+"v:natürlich": {
+"f": "1a73106b99f80dc2.mp3",
+"t": "85617071"
+},
+"vx:natürlich": {
+"f": "4e607cafdbfd2fb0.mp3",
+"t": "8f57b59b"
 }
 }
 }
