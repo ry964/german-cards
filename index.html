@@ -55,6 +55,8 @@ button{cursor:pointer}
 .seg button{border:0;background:none;padding:8px 0 9px;font-size:15px;color:var(--ink-3);border-bottom:2px solid transparent;margin-bottom:-1px}
 .seg button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--ink)}
 .seg .n{font-size:13px;margin-left:4px;font-variant-numeric:tabular-nums}
+.seg .seglink{margin-left:auto;padding:8px 0 9px;font-size:15px;color:var(--de);text-decoration:none;white-space:nowrap}
+@media (max-width:370px){.seg{gap:14px}}
 
 /* 进度 */
 .prog{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--ink-3);margin:16px 2px 14px;min-height:28px}
@@ -188,6 +190,7 @@ a{color:var(--de)}
     <button data-mode="lesson">睡前新学<span class="n" id="nLesson"></span></button>
     <button data-mode="listen">听</button>
     <button data-mode="all">全部<span class="n" id="nAll"></span></button>
+    <a class="seglink" href="words.html" title="课程里有、A1 词表里没有的词">背生词 ›</a>
   </div>
 
   <div class="prog" id="prog"></div>

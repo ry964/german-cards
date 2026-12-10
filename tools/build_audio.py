@@ -9,7 +9,8 @@
   都没有：什么也不做，保留现有录音。
 
 文件名＝声音来源＋声音＋文字的哈希，文字一改就会重新生成；不再用到的旧文件会删掉。
-清单 audio/index.json：{"engine": ..., "files": {"<句子id>:de": {"f": 文件名, "t": 文字哈希}, "<句子id>:q": ..., "w:<词>": ...}}
+清单 audio/index.json：{"engine": ..., "files": {"<句子id>:de": {"f": 文件名, "t": 文字哈希}, "<句子id>:q": ..., "w:<词>": ...,
+  "v:<生词id>": 背单词页的词, "vx:<生词id>": 背单词页里不是句子卡的例句}}
 
 用法：python3 tools/build_audio.py [--max N]
   退出码 0＝全部完成；3＝这一轮生成了 N 个、还有没做完的（GitHub Actions 会分批提交后接着跑）；其他＝出错。
@@ -57,6 +58,20 @@ def units(cards):
                     words[w] = 1
     for w in words:
         out.append(("w:" + w, sha(w, 8), [("A", w)]))
+    return out
+
+
+def vocab_units(vocab):
+    """背单词页（words.html）：每个词念一遍（名词带冠词）；例句如果不是现成的句子卡录音，单独生成。
+    显示里带括号的（umfahren（可分）/（不可分））重音不同、TTS 分不出，不单独念词，App 改放例句。"""
+    out = []
+    for v in vocab:
+        say = re.sub(r"\s+", " ", v["de"]).strip()
+        if "（" not in say:
+            out.append(("v:" + v["id"], sha(say, 8), [("A", say)]))
+        ex = v.get("ex") or {}
+        if ex.get("de") and not ex.get("key"):
+            out.append(("vx:" + v["id"], sha(ex["de"], 8), [("A", clean(ex["de"]))]))
     return out
 
 
@@ -169,10 +184,12 @@ def main():
         print("没有 AZURE_SPEECH_KEY / PIPER_MODEL，跳过发音生成，保留现有录音。")
         return 0
     cards = json.loads((ROOT / "data" / "cards.json").read_text(encoding="utf-8"))
+    vf = ROOT / "data" / "vocab.json"
+    vocab = json.loads(vf.read_text(encoding="utf-8"))["words"] if vf.exists() else []
     AUDIO.mkdir(exist_ok=True)
     old = json.loads(MANIFEST.read_text(encoding="utf-8")).get("files", {}) if MANIFEST.exists() else {}
     files, made, pending, fell = {}, 0, 0, 0
-    for key_, th, segs in units(cards):
+    for key_, th, segs in units(cards) + vocab_units(vocab):
         name = sha(eng.id + "|" + json.dumps(segs, ensure_ascii=False)) + ".mp3"
         if (AUDIO / name).exists():
             files[key_] = {"f": name, "t": th}

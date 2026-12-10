@@ -6,7 +6,7 @@ name: 生成德语发音
 on:
   push:
     branches: [main]
-    paths: ["data/cards.json", "tools/build_audio.py", ".github/workflows/audio.yml"]
+    paths: ["data/cards.json", "data/vocab.json", "tools/build_audio.py", ".github/workflows/audio.yml"]
   workflow_dispatch:
 
 permissions:

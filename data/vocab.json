@@ -1,0 +1,2181 @@
+{
+ "about": "课程里出现、但不在歌德 A1 官方词表（Start Deutsch 1 Wortliste，约 650 词条）里的词。由 AI 维护，见 AGENTS.md §5.7。",
+ "words": [
+  {
+   "id": "China",
+   "de": "China",
+   "pl": "",
+   "pos": "国家",
+   "zh": "中国",
+   "note": "不加冠词：aus China",
+   "ex": {
+    "de": "Ihr seid aus China.",
+    "zh": "你们来自中国。",
+    "src": "#32-3",
+    "key": "63-3:de"
+   },
+   "lem": "China",
+   "n": 1
+  },
+  {
+   "id": "der-Praktikant",
+   "de": "der Praktikant",
+   "pl": "-en",
+   "pos": "名词",
+   "zh": "实习生",
+   "note": "den / dem Praktikanten",
+   "ex": {
+    "de": "der Praktikant",
+    "zh": "实习生",
+    "src": "#10-2",
+    "key": "38-2:de"
+   },
+   "lem": "Praktikant",
+   "n": 2
+  },
+  {
+   "id": "die-Freundschaft",
+   "de": "die Freundschaft",
+   "pl": "-en",
+   "pos": "名词",
+   "zh": "友谊",
+   "note": "",
+   "ex": {
+    "de": "die Freundschaft",
+    "zh": "友谊",
+    "src": "#11-3",
+    "key": "39-3:de"
+   },
+   "lem": "Freundschaft",
+   "n": 3
+  },
+  {
+   "id": "die-Möglichkeit",
+   "de": "die Möglichkeit",
+   "pl": "-en",
+   "pos": "名词",
+   "zh": "可能性；机会",
+   "note": "",
+   "ex": {
+    "de": "die Möglichkeit",
+    "zh": "可能性",
+    "src": "#11-2",
+    "key": "39-2:de"
+   },
+   "lem": "Möglichkeit",
+   "n": 4
+  },
+  {
+   "id": "die-Universität",
+   "de": "die Universität",
+   "pl": "-en",
+   "pos": "名词",
+   "zh": "大学",
+   "note": "",
+   "ex": {
+    "de": "Ich studiere jetzt in Shanghai an der Universität Deutsch.",
+    "zh": "我现在在上海的大学学德语。",
+    "src": "原文9《我是谁？》",
+    "key": null
+   },
+   "lem": "Universität",
+   "n": 5
+  },
+  {
+   "id": "das-Fenster",
+   "de": "das Fenster",
+   "pl": "-",
+   "pos": "名词",
+   "zh": "窗户",
+   "note": "",
+   "ex": {
+    "de": "Ich mache das Fenster auf.",
+    "zh": "我打开窗户。",
+    "src": "#40-1",
+    "key": "88-1:de"
+   },
+   "lem": "Fenster",
+   "n": 6
+  },
+  {
+   "id": "das-Knie",
+   "de": "das Knie",
+   "pl": "-",
+   "pos": "名词",
+   "zh": "膝盖",
+   "note": "",
+   "ex": {
+    "de": "das Knie",
+    "zh": "膝盖",
+    "src": "#13-5",
+    "key": "41-5:de"
+   },
+   "lem": "Knie",
+   "n": 7
+  },
+  {
+   "id": "die-Kenntnis",
+   "de": "die Kenntnis",
+   "pl": "-se",
+   "pos": "名词",
+   "zh": "知识（常用复数 Kenntnisse）",
+   "note": "",
+   "ex": {
+    "de": "die Kenntnis",
+    "zh": "知识",
+    "src": "#13-4",
+    "key": "41-4:de"
+   },
+   "lem": "Kenntnis",
+   "n": 8
+  },
+  {
+   "id": "die-Chinesin",
+   "de": "die Chinesin",
+   "pl": "-nen",
+   "pos": "名词",
+   "zh": "中国人（女）",
+   "note": "",
+   "ex": {
+    "de": "Sie ist Chinesin.",
+    "zh": "她是中国人。",
+    "src": "#15-2",
+    "key": "44-2:de"
+   },
+   "lem": "Chinesin",
+   "n": 9
+  },
+  {
+   "id": "der-Tunnel",
+   "de": "der Tunnel",
+   "pl": "-",
+   "pos": "名词",
+   "zh": "隧道",
+   "note": "",
+   "ex": {
+    "de": "Das Auto fährt durch den Tunnel.",
+    "zh": "汽车穿过隧道。",
+    "src": "#16-3",
+    "key": "45-3:de"
+   },
+   "lem": "Tunnel",
+   "n": 10
+  },
+  {
+   "id": "schenken",
+   "de": "schenken",
+   "pl": "",
+   "pos": "动词",
+   "zh": "送（礼物）",
+   "note": "",
+   "ex": {
+    "de": "Sie schenkt einem Mann eine Blume.",
+    "zh": "她送一位男士一朵花。",
+    "src": "#17-3",
+    "key": "46-3:de"
+   },
+   "lem": "schenken",
+   "n": 11
+  },
+  {
+   "id": "der-Chinese",
+   "de": "der Chinese",
+   "pl": "-n",
+   "pos": "名词",
+   "zh": "中国人（男）",
+   "note": "女的是 die Chinesin；den / dem Chinesen",
+   "ex": {
+    "de": "den Chinesen",
+    "zh": "那个中国人",
+    "src": "#18-2",
+    "key": "49-2:de"
+   },
+   "lem": "Chinese",
+   "n": 12
+  },
+  {
+   "id": "der-Käse",
+   "de": "der Käse",
+   "pl": "",
+   "pos": "名词",
+   "zh": "奶酪",
+   "note": "",
+   "ex": {
+    "de": "den Käse",
+    "zh": "那块奶酪",
+    "src": "#18-3",
+    "key": "49-3:de"
+   },
+   "lem": "Käse",
+   "n": 13
+  },
+  {
+   "id": "Chinesisch",
+   "de": "Chinesisch",
+   "pl": "",
+   "pos": "语言",
+   "zh": "中文，汉语",
+   "note": "",
+   "ex": {
+    "de": "Ich spreche Deutsch und Chinesisch, und du?",
+    "zh": "我说德语和中文，你呢？",
+    "src": "原文4《我讲中文》",
+    "key": null
+   },
+   "lem": "Chinesisch",
+   "n": 14
+  },
+  {
+   "id": "das-Wohnheim",
+   "de": "das Wohnheim",
+   "pl": "-e",
+   "pos": "名词",
+   "zh": "宿舍",
+   "note": "",
+   "ex": {
+    "de": "Er wohnt im Wohnheim in Berlin.",
+    "zh": "他住在柏林的宿舍里。",
+    "src": "原文7《大学生 Hannes》",
+    "key": null
+   },
+   "lem": "Wohnheim",
+   "n": 15
+  },
+  {
+   "id": "der-Basketball",
+   "de": "der Basketball",
+   "pl": "",
+   "pos": "名词",
+   "zh": "篮球",
+   "note": "",
+   "ex": {
+    "de": "Zusammen spielen wir oft Basketball oder wir essen zusammen in der Mensa.",
+    "zh": "我们常一起打篮球，或者一起在食堂吃饭。",
+    "src": "原文9《我是谁？》",
+    "key": null
+   },
+   "lem": "Basketball",
+   "n": 16
+  },
+  {
+   "id": "die-Chemie",
+   "de": "die Chemie",
+   "pl": "",
+   "pos": "名词",
+   "zh": "化学",
+   "note": "",
+   "ex": {
+    "de": "Ja, ich studiere Chemie.",
+    "zh": "对，我学化学。",
+    "src": "原文6《你学什么专业？》",
+    "key": null
+   },
+   "lem": "Chemie",
+   "n": 17
+  },
+  {
+   "id": "die-Elektrotechnik",
+   "de": "die Elektrotechnik",
+   "pl": "",
+   "pos": "名词",
+   "zh": "电气工程（专业）",
+   "note": "",
+   "ex": {
+    "de": "Er studiert Elektrotechnik.",
+    "zh": "他学电气工程。",
+    "src": "原文7《大学生 Hannes》",
+    "key": null
+   },
+   "lem": "Elektrotechnik",
+   "n": 18
+  },
+  {
+   "id": "die-Medizin",
+   "de": "die Medizin",
+   "pl": "",
+   "pos": "名词",
+   "zh": "医学；药",
+   "note": "",
+   "ex": {
+    "de": "Ich lerne zuerst Deutsch und dann studiere ich in Deutschland Medizin.",
+    "zh": "我先学德语，然后在德国学医。",
+    "src": "原文8《你在这里做什么？》",
+    "key": null
+   },
+   "lem": "Medizin",
+   "n": 19
+  },
+  {
+   "id": "die-Mensa",
+   "de": "die Mensa",
+   "pl": "",
+   "pos": "名词",
+   "zh": "（大学）食堂",
+   "note": "",
+   "ex": {
+    "de": "Zusammen spielen wir oft Basketball oder wir essen zusammen in der Mensa.",
+    "zh": "我们常一起打篮球，或者一起在食堂吃饭。",
+    "src": "原文9《我是谁？》",
+    "key": null
+   },
+   "lem": "Mensa",
+   "n": 20
+  },
+  {
+   "id": "Englisch",
+   "de": "Englisch",
+   "pl": "",
+   "pos": "语言",
+   "zh": "英语",
+   "note": "",
+   "ex": {
+    "de": "Ich spreche auch sehr gut Englisch.",
+    "zh": "我英语也说得很好。",
+    "src": "原文4《我讲中文》",
+    "key": null
+   },
+   "lem": "Englisch",
+   "n": 21
+  },
+  {
+   "id": "interessant",
+   "de": "interessant",
+   "pl": "",
+   "pos": "形容词",
+   "zh": "有意思的",
+   "note": "",
+   "ex": {
+    "de": "Wow, das ist interessant.",
+    "zh": "哇，真有意思。",
+    "src": "原文8《你在这里做什么？》",
+    "key": null
+   },
+   "lem": "interessant",
+   "n": 22
+  },
+  {
+   "id": "mal",
+   "de": "mal",
+   "pl": "",
+   "pos": "小词",
+   "zh": "（口语）……一下",
+   "note": "",
+   "ex": {
+    "de": "Schauen wir mal hinein.",
+    "zh": "我们看一看吧。",
+    "src": "#104-6",
+    "key": "133-6:de"
+   },
+   "lem": "mal",
+   "n": 23
+  },
+  {
+   "id": "manchmal",
+   "de": "manchmal",
+   "pl": "",
+   "pos": "副词",
+   "zh": "有时候",
+   "note": "",
+   "ex": {
+    "de": "Manchmal gibt es einen Taifun.",
+    "zh": "偶尔有台风。",
+    "src": "#80-4",
+    "key": "109-4:de"
+   },
+   "lem": "manchmal",
+   "n": 24
+  },
+  {
+   "id": "nochmal",
+   "de": "nochmal",
+   "pl": "",
+   "pos": "副词",
+   "zh": "再一次；（问）……来着",
+   "note": "",
+   "ex": {
+    "de": "Wie heißt nochmal „化学“ auf Deutsch?",
+    "zh": "「化学」用德语叫什么来着？",
+    "src": "原文6《你学什么专业？》",
+    "key": null
+   },
+   "lem": "nochmal",
+   "n": 25
+  },
+  {
+   "id": "zuerst",
+   "de": "zuerst",
+   "pl": "",
+   "pos": "副词",
+   "zh": "首先",
+   "note": "zuerst …, danach … 先……，然后……",
+   "ex": {
+    "de": "Ich esse zuerst Frühstück, danach gehe ich zur Schule.",
+    "zh": "我先吃早饭，之后去上学。",
+    "src": "#63-1",
+    "key": "92-1:de"
+   },
+   "lem": "zuerst",
+   "n": 26
+  },
+  {
+   "id": "ausgehen",
+   "de": "ausgehen",
+   "pl": "",
+   "pos": "动词",
+   "zh": "出去玩；（火、灯）熄灭；（东西）用完",
+   "note": "可分：Ich gehe mit ihm aus.",
+   "ex": {
+    "de": "Ich gehe mit ihm aus.",
+    "zh": "我和他约会。",
+    "src": "#34-1",
+    "key": "66-1:de"
+   },
+   "lem": "",
+   "n": 27
+  },
+  {
+   "id": "zerstören",
+   "de": "zerstören",
+   "pl": "",
+   "pos": "动词",
+   "zh": "破坏，摧毁",
+   "note": "",
+   "ex": {
+    "de": "Sie zerstören das Haus.",
+    "zh": "他们拆毁房子。",
+    "src": "#36-3",
+    "key": "68-3:de"
+   },
+   "lem": "zerstören",
+   "n": 28
+  },
+  {
+   "id": "umfahren-2",
+   "de": "umfahren（不可分）",
+   "pl": "",
+   "pos": "动词",
+   "zh": "绕过",
+   "note": "重音在 fah：Er umfährt den Baum.",
+   "ex": {
+    "de": "Er umfährt den Baum.",
+    "zh": "他绕开了那棵树。",
+    "src": "#37-2",
+    "key": "69-2:de"
+   },
+   "lem": "umfahren",
+   "n": 29
+  },
+  {
+   "id": "umfahren-1",
+   "de": "umfahren（可分）",
+   "pl": "",
+   "pos": "动词",
+   "zh": "撞倒",
+   "note": "重音在 um：Er fährt den Baum um.",
+   "ex": {
+    "de": "Er fährt den Baum um.",
+    "zh": "他把树撞倒了。",
+    "src": "#37-1",
+    "key": "69-1:de"
+   },
+   "lem": "",
+   "n": 30
+  },
+  {
+   "id": "austrinken",
+   "de": "austrinken",
+   "pl": "",
+   "pos": "动词",
+   "zh": "喝完",
+   "note": "可分：Ich trinke den Tee aus.",
+   "ex": {
+    "de": "Ich trinke den Tee aus.",
+    "zh": "我把茶喝完。",
+    "src": "#38-2",
+    "key": "70-2:de"
+   },
+   "lem": "austrinken",
+   "n": 31
+  },
+  {
+   "id": "aufmachen",
+   "de": "aufmachen",
+   "pl": "",
+   "pos": "动词",
+   "zh": "打开（门、窗）",
+   "note": "可分：Ich mache das Fenster auf.",
+   "ex": {
+    "de": "Ich mache das Fenster auf.",
+    "zh": "我打开窗户。",
+    "src": "#40-1",
+    "key": "88-1:de"
+   },
+   "lem": "aufmachen",
+   "n": 32
+  },
+  {
+   "id": "sondern",
+   "de": "sondern",
+   "pl": "",
+   "pos": "连词",
+   "zh": "而是（前面有否定）",
+   "note": "nicht …, sondern …",
+   "ex": {
+    "de": "Ich komme nicht heute, sondern morgen.",
+    "zh": "我不是今天来，而是明天来。",
+    "src": "#47-1",
+    "key": "77-1:de"
+   },
+   "lem": "sondern",
+   "n": 33
+  },
+  {
+   "id": "die-Vorlesung",
+   "de": "die Vorlesung",
+   "pl": "-en",
+   "pos": "名词",
+   "zh": "（大学的）讲课",
+   "note": "",
+   "ex": {
+    "de": "Am Wochenende habe ich keine Vorlesung.",
+    "zh": "周末我没课。",
+    "src": "#49-3",
+    "key": "79-3:de"
+   },
+   "lem": "Vorlesung",
+   "n": 34
+  },
+  {
+   "id": "das-Meeting",
+   "de": "das Meeting",
+   "pl": "-s",
+   "pos": "名词",
+   "zh": "会议",
+   "note": "",
+   "ex": {
+    "de": "nach dem Meeting",
+    "zh": "开完会以后",
+    "src": "#52-3",
+    "key": "48-3:de"
+   },
+   "lem": "Meeting",
+   "n": 35
+  },
+  {
+   "id": "der-Supermarkt",
+   "de": "der Supermarkt",
+   "pl": "-märkte",
+   "pos": "名词",
+   "zh": "超市",
+   "note": "",
+   "ex": {
+    "de": "zum Supermarkt",
+    "zh": "去超市",
+    "src": "#54-2",
+    "key": "83-2:de"
+   },
+   "lem": "Supermarkt",
+   "n": 36
+  },
+  {
+   "id": "anschauen",
+   "de": "anschauen",
+   "pl": "",
+   "pos": "动词",
+   "zh": "看（电影、东西）",
+   "note": "可分：Ich schaue einen Film an.",
+   "ex": {
+    "de": "Ich schaue einen Film an und um 11 gehe ich schlafen.",
+    "zh": "我看一部电影，11 点去睡觉。",
+    "src": "原文10《我的日常》",
+    "key": null
+   },
+   "lem": "",
+   "n": 37
+  },
+  {
+   "id": "das-Picknick",
+   "de": "das Picknick",
+   "pl": "",
+   "pos": "名词",
+   "zh": "野餐",
+   "note": "",
+   "ex": {
+    "de": "Dort essen wir Picknick.",
+    "zh": "我们在那里野餐。",
+    "src": "原文11《我的一天》",
+    "key": null
+   },
+   "lem": "Picknick",
+   "n": 38
+  },
+  {
+   "id": "das-Sandwich",
+   "de": "das Sandwich",
+   "pl": "-es",
+   "pos": "名词",
+   "zh": "三明治",
+   "note": "",
+   "ex": {
+    "de": "Eine Freundin isst einen Apfel und wir essen Sandwiches.",
+    "zh": "一个朋友吃苹果，我们吃三明治。",
+    "src": "原文11《我的一天》",
+    "key": null
+   },
+   "lem": "Sandwich",
+   "n": 39
+  },
+  {
+   "id": "das-Spiel",
+   "de": "das Spiel",
+   "pl": "-e",
+   "pos": "名词",
+   "zh": "游戏；比赛",
+   "note": "",
+   "ex": {
+    "de": "Wir spielen auch ein Spiel.",
+    "zh": "我们还玩一个游戏。",
+    "src": "原文11《我的一天》",
+    "key": null
+   },
+   "lem": "Spiel",
+   "n": 40
+  },
+  {
+   "id": "das-Video",
+   "de": "das Video",
+   "pl": "-s",
+   "pos": "名词",
+   "zh": "视频",
+   "note": "",
+   "ex": {
+    "de": "Aber ich lese noch ein Buch und sehe ein Video im Internet.",
+    "zh": "不过我还要看一本书，再在网上看一个视频。",
+    "src": "原文11《我的一天》",
+    "key": null
+   },
+   "lem": "Video",
+   "n": 41
+  },
+  {
+   "id": "der-Mitschüler",
+   "de": "der Mitschüler",
+   "pl": "-",
+   "pos": "名词",
+   "zh": "同学",
+   "note": "",
+   "ex": {
+    "de": "Am Mittag esse ich Hotpot und spreche mit den Mitschülern.",
+    "zh": "中午我吃火锅，和同学们聊天。",
+    "src": "原文10《我的日常》",
+    "key": null
+   },
+   "lem": "Mitschüler",
+   "n": 42
+  },
+  {
+   "id": "der-Park",
+   "de": "der Park",
+   "pl": "-s",
+   "pos": "名词",
+   "zh": "公园",
+   "note": "",
+   "ex": {
+    "de": "Ich möchte in den Park gehen.",
+    "zh": "我想去公园。",
+    "src": "#61-1",
+    "key": "90-1:de"
+   },
+   "lem": "Park",
+   "n": 43
+  },
+  {
+   "id": "der-Schultag",
+   "de": "der Schultag",
+   "pl": "-e",
+   "pos": "名词",
+   "zh": "上学的日子",
+   "note": "",
+   "ex": {
+    "de": "Das ist mein Schultag.",
+    "zh": "这就是我上学的一天。",
+    "src": "原文10《我的日常》",
+    "key": null
+   },
+   "lem": "Schultag",
+   "n": 44
+  },
+  {
+   "id": "die-Bibliothek",
+   "de": "die Bibliothek",
+   "pl": "-en",
+   "pos": "名词",
+   "zh": "图书馆",
+   "note": "",
+   "ex": {
+    "de": "Ich gehe in die Bibliothek lernen.",
+    "zh": "我去图书馆学习。",
+    "src": "#55-3",
+    "key": "65-3:de"
+   },
+   "lem": "Bibliothek",
+   "n": 45
+  },
+  {
+   "id": "die-Uni",
+   "de": "die Uni",
+   "pl": "-s",
+   "pos": "名词",
+   "zh": "大学（口语）",
+   "note": "＝ die Universität",
+   "ex": {
+    "de": "Morgen ist Montag und ich habe Unterricht in der Uni.",
+    "zh": "明天是星期一，我在大学有课。",
+    "src": "原文12《早上我有课》",
+    "key": null
+   },
+   "lem": "Uni",
+   "n": 46
+  },
+  {
+   "id": "eigentlich",
+   "de": "eigentlich",
+   "pl": "",
+   "pos": "副词",
+   "zh": "其实",
+   "note": "",
+   "ex": {
+    "de": "Eigentlich mag er das Essen in der Mensa nicht so gern.",
+    "zh": "其实他不太喜欢食堂的饭。",
+    "src": "原文13《Max 刚来柏林》",
+    "key": null
+   },
+   "lem": "eigentlich",
+   "n": 47
+  },
+  {
+   "id": "nett",
+   "de": "nett",
+   "pl": "",
+   "pos": "形容词",
+   "zh": "友好的，亲切的",
+   "note": "",
+   "ex": {
+    "de": "Er sieht nett aus.",
+    "zh": "他看起来很和气。",
+    "src": "#88-1",
+    "key": "117-1:de"
+   },
+   "lem": "nett",
+   "n": 48
+  },
+  {
+   "id": "schauen",
+   "de": "schauen",
+   "pl": "",
+   "pos": "动词",
+   "zh": "看",
+   "note": "",
+   "ex": {
+    "de": "Ich schaue einen Film an und um 11 gehe ich schlafen.",
+    "zh": "我看一部电影，11 点去睡觉。",
+    "src": "原文10《我的日常》",
+    "key": null
+   },
+   "lem": "schauen",
+   "n": 49
+  },
+  {
+   "id": "die-Katze",
+   "de": "die Katze",
+   "pl": "-n",
+   "pos": "名词",
+   "zh": "猫",
+   "note": "",
+   "ex": {
+    "de": "Ich habe eine Katze.",
+    "zh": "我有一只猫。",
+    "src": "#56-3",
+    "key": "84-3:de"
+   },
+   "lem": "Katze",
+   "n": 50
+  },
+  {
+   "id": "die-Sprachschule",
+   "de": "die Sprachschule",
+   "pl": "-n",
+   "pos": "名词",
+   "zh": "语言学校",
+   "note": "",
+   "ex": {
+    "de": "Wir lernen bei einer Sprachschule.",
+    "zh": "我们在一家语言学校学习。",
+    "src": "#57-3",
+    "key": "85-3:de"
+   },
+   "lem": "Sprachschule",
+   "n": 51
+  },
+  {
+   "id": "blitzen",
+   "de": "blitzen",
+   "pl": "",
+   "pos": "动词",
+   "zh": "打闪电",
+   "note": "只跟 es 用：Es blitzt.",
+   "ex": {
+    "de": "Es blitzt und donnert.",
+    "zh": "又打雷又闪电。",
+    "src": "#62-4",
+    "key": "91-4:de"
+   },
+   "lem": "blitzen",
+   "n": 52
+  },
+  {
+   "id": "donnern",
+   "de": "donnern",
+   "pl": "",
+   "pos": "动词",
+   "zh": "打雷",
+   "note": "只跟 es 用：Es donnert.",
+   "ex": {
+    "de": "Es blitzt und donnert.",
+    "zh": "又打雷又闪电。",
+    "src": "#62-4",
+    "key": "91-4:de"
+   },
+   "lem": "donnern",
+   "n": 53
+  },
+  {
+   "id": "warm",
+   "de": "warm",
+   "pl": "",
+   "pos": "形容词",
+   "zh": "暖和的",
+   "note": "",
+   "ex": {
+    "de": "Es ist warm.",
+    "zh": "天气暖和。",
+    "src": "#62-2",
+    "key": "91-2:de"
+   },
+   "lem": "warm",
+   "n": 54
+  },
+  {
+   "id": "danach",
+   "de": "danach",
+   "pl": "",
+   "pos": "副词",
+   "zh": "之后，然后",
+   "note": "",
+   "ex": {
+    "de": "Ich esse zuerst Frühstück, danach gehe ich zur Schule.",
+    "zh": "我先吃早饭，之后去上学。",
+    "src": "#63-1",
+    "key": "92-1:de"
+   },
+   "lem": "danach",
+   "n": 55
+  },
+  {
+   "id": "der-Zahn",
+   "de": "der Zahn",
+   "pl": "Zähne",
+   "pos": "名词",
+   "zh": "牙齿",
+   "note": "",
+   "ex": {
+    "de": "Zuerst putze ich die Zähne, danach gehe ich zur Schule.",
+    "zh": "首先我刷牙，之后我去上学。",
+    "src": "#63-2",
+    "key": "92-2:de"
+   },
+   "lem": "Zahn",
+   "n": 56
+  },
+  {
+   "id": "putzen",
+   "de": "putzen",
+   "pl": "",
+   "pos": "动词",
+   "zh": "打扫；刷（牙）",
+   "note": "die Zähne putzen 刷牙",
+   "ex": {
+    "de": "Zuerst putze ich die Zähne, danach gehe ich zur Schule.",
+    "zh": "首先我刷牙，之后我去上学。",
+    "src": "#63-2",
+    "key": "92-2:de"
+   },
+   "lem": "putzen",
+   "n": 57
+  },
+  {
+   "id": "erst",
+   "de": "erst",
+   "pl": "",
+   "pos": "副词",
+   "zh": "才（比想的少、晚）",
+   "note": "",
+   "ex": {
+    "de": "Mein kleiner Bruder ist erst 6 Jahre alt.",
+    "zh": "我弟弟才 6 岁。",
+    "src": "#64-1",
+    "key": "93-1:de"
+   },
+   "lem": "erst",
+   "n": 58
+  },
+  {
+   "id": "die-U-Bahn",
+   "de": "die U-Bahn",
+   "pl": "-en",
+   "pos": "名词",
+   "zh": "地铁",
+   "note": "",
+   "ex": {
+    "de": "Ich fahre mit der U-Bahn.",
+    "zh": "我坐地铁去。",
+    "src": "#67-3",
+    "key": "96-3:de"
+   },
+   "lem": "U-Bahn",
+   "n": 59
+  },
+  {
+   "id": "der-Deutschkurs",
+   "de": "der Deutschkurs",
+   "pl": "-e",
+   "pos": "名词",
+   "zh": "德语课程",
+   "note": "",
+   "ex": {
+    "de": "Ich nehme an einem Deutschkurs teil.",
+    "zh": "我参加一个德语班。",
+    "src": "#68-1",
+    "key": "97-1:de"
+   },
+   "lem": "Deutschkurs",
+   "n": 60
+  },
+  {
+   "id": "teilnehmen",
+   "de": "teilnehmen",
+   "pl": "",
+   "pos": "动词",
+   "zh": "参加",
+   "note": "可分：Ich nehme an … teil.",
+   "ex": {
+    "de": "Ich nehme an einem Deutschkurs teil.",
+    "zh": "我参加一个德语班。",
+    "src": "#68-1",
+    "key": "97-1:de"
+   },
+   "lem": "",
+   "n": 61
+  },
+  {
+   "id": "ganz",
+   "de": "ganz",
+   "pl": "",
+   "pos": "形容词/副词",
+   "zh": "整个的；很，十分",
+   "note": "den ganzen Tag 一整天",
+   "ex": {
+    "de": "Ich bleibe zu Hause, denn es regnet den ganzen Tag.",
+    "zh": "我待在家，因为雨下了一整天。",
+    "src": "#69-1",
+    "key": "98-1:de"
+   },
+   "lem": "ganz",
+   "n": 62
+  },
+  {
+   "id": "das-Instrument",
+   "de": "das Instrument",
+   "pl": "-e",
+   "pos": "名词",
+   "zh": "乐器",
+   "note": "",
+   "ex": {
+    "de": "Das Instrument ist teuer.",
+    "zh": "这件乐器很贵。",
+    "src": "#72-1",
+    "key": "101-1:de"
+   },
+   "lem": "Instrument",
+   "n": 63
+  },
+  {
+   "id": "das-Museum",
+   "de": "das Museum",
+   "pl": "Museen",
+   "pos": "名词",
+   "zh": "博物馆",
+   "note": "",
+   "ex": {
+    "de": "Ich gehe wandern und besuche ein Museum.",
+    "zh": "我去徒步，还逛博物馆。",
+    "src": "#84-5",
+    "key": null
+   },
+   "lem": "Museum",
+   "n": 64
+  },
+  {
+   "id": "die-Erlaubnis",
+   "de": "die Erlaubnis",
+   "pl": "",
+   "pos": "名词",
+   "zh": "允许，许可",
+   "note": "",
+   "ex": {
+    "de": "die Erlaubnis",
+    "zh": "许可",
+    "src": "#72-4",
+    "key": "101-4:de"
+   },
+   "lem": "Erlaubnis",
+   "n": 65
+  },
+  {
+   "id": "Grüß-dich",
+   "de": "Grüß dich!",
+   "pl": "",
+   "pos": "说法",
+   "zh": "你好！（熟人之间）",
+   "note": "grüßen ＝ 问候",
+   "ex": {
+    "de": "Grüß dich!",
+    "zh": "你好！",
+    "src": "#73-3",
+    "key": "102-3:de"
+   },
+   "lem": "grüßen",
+   "n": 66
+  },
+  {
+   "id": "fit",
+   "de": "fit",
+   "pl": "",
+   "pos": "形容词",
+   "zh": "状态好，精神好",
+   "note": "",
+   "ex": {
+    "de": "Na, alles fit?",
+    "zh": "嘿，都还好吗？",
+    "src": "#76-1",
+    "key": null
+   },
+   "lem": "fit",
+   "n": 67
+  },
+  {
+   "id": "na",
+   "de": "na",
+   "pl": "",
+   "pos": "小词",
+   "zh": "（口语）嘿、嗯（打招呼开头）",
+   "note": "",
+   "ex": {
+    "de": "Na, alles fit?",
+    "zh": "嘿，都还好吗？",
+    "src": "#76-1",
+    "key": null
+   },
+   "lem": "Na",
+   "n": 68
+  },
+  {
+   "id": "super",
+   "de": "super",
+   "pl": "",
+   "pos": "形容词",
+   "zh": "超棒",
+   "note": "",
+   "ex": {
+    "de": "Mir geht’s super.",
+    "zh": "我超好。",
+    "src": "#76-1",
+    "key": null
+   },
+   "lem": "super",
+   "n": 69
+  },
+  {
+   "id": "heiß",
+   "de": "heiß",
+   "pl": "",
+   "pos": "形容词",
+   "zh": "热",
+   "note": "",
+   "ex": {
+    "de": "Heute ist es sehr heiß.",
+    "zh": "今天很热。",
+    "src": "#77-3",
+    "key": "106-3:de"
+   },
+   "lem": "heiß",
+   "n": 70
+  },
+  {
+   "id": "kalt",
+   "de": "kalt",
+   "pl": "",
+   "pos": "形容词",
+   "zh": "冷",
+   "note": "",
+   "ex": {
+    "de": "Heute ist es sehr kalt.",
+    "zh": "今天很冷。",
+    "src": "#77-2",
+    "key": "106-2:de"
+   },
+   "lem": "kalt",
+   "n": 71
+  },
+  {
+   "id": "bewölkt",
+   "de": "bewölkt",
+   "pl": "",
+   "pos": "形容词",
+   "zh": "多云的",
+   "note": "",
+   "ex": {
+    "de": "Es ist bewölkt.",
+    "zh": "多云。",
+    "src": "#78-3",
+    "key": "107-3:de"
+   },
+   "lem": "bewölkt",
+   "n": 72
+  },
+  {
+   "id": "der-Taifun",
+   "de": "der Taifun",
+   "pl": "-e",
+   "pos": "名词",
+   "zh": "台风",
+   "note": "",
+   "ex": {
+    "de": "Es gibt einen Taifun.",
+    "zh": "有台风。",
+    "src": "#78-5",
+    "key": "107-5:de"
+   },
+   "lem": "Taifun",
+   "n": 73
+  },
+  {
+   "id": "die-Wolke",
+   "de": "die Wolke",
+   "pl": "-n",
+   "pos": "名词",
+   "zh": "云",
+   "note": "",
+   "ex": {
+    "de": "Es gibt viele Wolken.",
+    "zh": "有很多云。",
+    "src": "#78-4",
+    "key": "107-4:de"
+   },
+   "lem": "Wolke",
+   "n": 74
+  },
+  {
+   "id": "schneien",
+   "de": "schneien",
+   "pl": "",
+   "pos": "动词",
+   "zh": "下雪",
+   "note": "只跟 es 用：Es schneit.",
+   "ex": {
+    "de": "Ich wohne in Harbin. Hier schneit es oft.",
+    "zh": "我住哈尔滨，这儿常下雪。",
+    "src": "#80-2",
+    "key": "109-2:de"
+   },
+   "lem": "schneien",
+   "n": 75
+  },
+  {
+   "id": "das-Eis",
+   "de": "das Eis",
+   "pl": "",
+   "pos": "名词",
+   "zh": "冰淇淋；冰",
+   "note": "",
+   "ex": {
+    "de": "Heute ist es sehr warm. Gehen wir zusammen ein Eis essen?",
+    "zh": "今天很暖和，我们一起去吃个冰淇淋好吗？",
+    "src": "#79-4",
+    "key": "108-4:de"
+   },
+   "lem": "Eis",
+   "n": 76
+  },
+  {
+   "id": "stark",
+   "de": "stark",
+   "pl": "",
+   "pos": "形容词",
+   "zh": "强的；（雨）大",
+   "note": "",
+   "ex": {
+    "de": "Es regnet sehr stark. Ich mache heute keinen Sport.",
+    "zh": "雨下得很大，我今天不运动了。",
+    "src": "#79-2",
+    "key": "108-2:de"
+   },
+   "lem": "stark",
+   "n": 77
+  },
+  {
+   "id": "abends",
+   "de": "abends",
+   "pl": "",
+   "pos": "副词",
+   "zh": "每天晚上；在晚上",
+   "note": "",
+   "ex": {
+    "de": "Ich arbeite jeden Tag bis abends um 10.",
+    "zh": "我每天工作到晚上十点。",
+    "src": "#83-2",
+    "key": "112-2:de"
+   },
+   "lem": "abends",
+   "n": 78
+  },
+  {
+   "id": "das-Eislaufen",
+   "de": "das Eislaufen",
+   "pl": "",
+   "pos": "名词",
+   "zh": "滑冰",
+   "note": "Eislaufen gehen 去滑冰",
+   "ex": {
+    "de": "Ich gehe mit meinem Freund Eislaufen.",
+    "zh": "我和朋友去滑冰。",
+    "src": "#84-4",
+    "key": "113-4:de"
+   },
+   "lem": "Eislaufen",
+   "n": 79
+  },
+  {
+   "id": "etwas",
+   "de": "etwas",
+   "pl": "",
+   "pos": "代词",
+   "zh": "一些；某件事",
+   "note": "",
+   "ex": {
+    "de": "Am Wochenende unternehme ich etwas.",
+    "zh": "周末我会出去玩点什么。",
+    "src": "#84-1",
+    "key": "113-1:de"
+   },
+   "lem": "etwas",
+   "n": 80
+  },
+  {
+   "id": "unternehmen",
+   "de": "unternehmen",
+   "pl": "",
+   "pos": "动词",
+   "zh": "做（活动），安排点事",
+   "note": "",
+   "ex": {
+    "de": "Am Wochenende unternehme ich etwas.",
+    "zh": "周末我会出去玩点什么。",
+    "src": "#84-1",
+    "key": "113-1:de"
+   },
+   "lem": "unternehmen",
+   "n": 81
+  },
+  {
+   "id": "besonders",
+   "de": "besonders",
+   "pl": "",
+   "pos": "形容词/副词",
+   "zh": "特别（的）",
+   "note": "",
+   "ex": {
+    "de": "Ich habe eine tolle Familie, sie ist ganz besonders, denn alle kommen aus anderen Ländern.",
+    "zh": "我有一个很棒的家庭，它很特别，因为大家都来自不同的国家。",
+    "src": "原文16《我的超棒家庭》",
+    "key": null
+   },
+   "lem": "besonders",
+   "n": 82
+  },
+  {
+   "id": "das-Mal",
+   "de": "das Mal",
+   "pl": "-e",
+   "pos": "名词",
+   "zh": "次，回",
+   "note": "vier Mal 四次",
+   "ex": {
+    "de": "Der Tag ist sehr gut, denn es gibt vier Mal die Eins.",
+    "zh": "这一天很好，因为里面有四个 1。",
+    "src": "原文16《我的超棒家庭》",
+    "key": null
+   },
+   "lem": "Mal",
+   "n": 83
+  },
+  {
+   "id": "der-Onkel",
+   "de": "der Onkel",
+   "pl": "-",
+   "pos": "名词",
+   "zh": "叔叔，伯伯，舅舅",
+   "note": "",
+   "ex": {
+    "de": "Ich stelle meinen Onkel vor.",
+    "zh": "我来介绍一下我叔叔。",
+    "src": "#86-1",
+    "key": "115-1:de"
+   },
+   "lem": "Onkel",
+   "n": 84
+  },
+  {
+   "id": "der-Papa",
+   "de": "der Papa",
+   "pl": "-s",
+   "pos": "名词",
+   "zh": "爸爸（口语）",
+   "note": "",
+   "ex": {
+    "de": "Mein Papa kommt zum Beispiel aus Deutschland, aber meine Mama ist aus Italien.",
+    "zh": "比如我爸爸来自德国，但我妈妈来自意大利。",
+    "src": "原文16《我的超棒家庭》",
+    "key": null
+   },
+   "lem": "",
+   "n": 85
+  },
+  {
+   "id": "die-Informatik",
+   "de": "die Informatik",
+   "pl": "",
+   "pos": "名词",
+   "zh": "计算机科学（专业）",
+   "note": "",
+   "ex": {
+    "de": "Sie studiert dort Informatik.",
+    "zh": "她在那里学计算机。",
+    "src": "原文14《我的家庭》",
+    "key": null
+   },
+   "lem": "Informatik",
+   "n": 86
+  },
+  {
+   "id": "die-Mama",
+   "de": "die Mama",
+   "pl": "-s",
+   "pos": "名词",
+   "zh": "妈妈（口语）",
+   "note": "",
+   "ex": {
+    "de": "Mein Papa kommt zum Beispiel aus Deutschland, aber meine Mama ist aus Italien.",
+    "zh": "比如我爸爸来自德国，但我妈妈来自意大利。",
+    "src": "原文16《我的超棒家庭》",
+    "key": null
+   },
+   "lem": "",
+   "n": 87
+  },
+  {
+   "id": "die-Tante",
+   "de": "die Tante",
+   "pl": "-n",
+   "pos": "名词",
+   "zh": "阿姨，姑姑，婶婶",
+   "note": "",
+   "ex": {
+    "de": "Das ist meine Tante.",
+    "zh": "这是我姑姑。",
+    "src": "#86-3",
+    "key": "115-3:de"
+   },
+   "lem": "Tante",
+   "n": 88
+  },
+  {
+   "id": "Frankreich",
+   "de": "Frankreich",
+   "pl": "",
+   "pos": "国家",
+   "zh": "法国",
+   "note": "",
+   "ex": {
+    "de": "Meine Oma und ihr Partner kommen aus Frankreich.",
+    "zh": "我奶奶和她的伴侣来自法国。",
+    "src": "原文16《我的超棒家庭》",
+    "key": null
+   },
+   "lem": "Frankreich",
+   "n": 89
+  },
+  {
+   "id": "Französisch",
+   "de": "Französisch",
+   "pl": "",
+   "pos": "语言",
+   "zh": "法语",
+   "note": "",
+   "ex": {
+    "de": "Er lernt gern Französisch. Ich lerne lieber Deutsch.",
+    "zh": "他喜欢学法语。我更喜欢学德语。",
+    "src": "#106-3",
+    "key": "135-3:de"
+   },
+   "lem": "Französisch",
+   "n": 90
+  },
+  {
+   "id": "Italien",
+   "de": "Italien",
+   "pl": "",
+   "pos": "国家",
+   "zh": "意大利",
+   "note": "",
+   "ex": {
+    "de": "Mein Papa kommt zum Beispiel aus Deutschland, aber meine Mama ist aus Italien.",
+    "zh": "比如我爸爸来自德国，但我妈妈来自意大利。",
+    "src": "原文16《我的超棒家庭》",
+    "key": null
+   },
+   "lem": "Italien",
+   "n": 91
+  },
+  {
+   "id": "spazieren-gehen",
+   "de": "spazieren gehen",
+   "pl": "",
+   "pos": "动词",
+   "zh": "散步",
+   "note": "",
+   "ex": {
+    "de": "Zusammen gehen wir gern ins Kino und schauen einen Film an, oder wir gehen in den Park spazieren.",
+    "zh": "我们喜欢一起去电影院看电影，或者去公园散步。",
+    "src": "原文15《一位朋友》",
+    "key": null
+   },
+   "lem": "spazieren",
+   "n": 92
+  },
+  {
+   "id": "toll",
+   "de": "toll",
+   "pl": "",
+   "pos": "形容词",
+   "zh": "很棒的",
+   "note": "",
+   "ex": {
+    "de": "Ich habe eine tolle Familie, sie ist ganz besonders, denn alle kommen aus anderen Ländern.",
+    "zh": "我有一个很棒的家庭，它很特别，因为大家都来自不同的国家。",
+    "src": "原文16《我的超棒家庭》",
+    "key": null
+   },
+   "lem": "tollen",
+   "n": 93
+  },
+  {
+   "id": "übrigens",
+   "de": "übrigens",
+   "pl": "",
+   "pos": "副词",
+   "zh": "顺便说一下",
+   "note": "",
+   "ex": {
+    "de": "Übrigens habe ich am 11. November Geburtstag.",
+    "zh": "顺便说一下，我的生日是 11 月 11 日。",
+    "src": "原文16《我的超棒家庭》",
+    "key": null
+   },
+   "lem": "übrigens",
+   "n": 94
+  },
+  {
+   "id": "der-Rentner",
+   "de": "der Rentner",
+   "pl": "-",
+   "pos": "名词",
+   "zh": "退休的人",
+   "note": "",
+   "ex": {
+    "de": "Sie sind schon Rentner.",
+    "zh": "他们已经退休了。",
+    "src": "#87-4",
+    "key": "116-4:de"
+   },
+   "lem": "Rentner",
+   "n": 95
+  },
+  {
+   "id": "früh",
+   "de": "früh",
+   "pl": "",
+   "pos": "形容词/副词",
+   "zh": "早",
+   "note": "",
+   "ex": {
+    "de": "Er steht normalerweise früh auf.",
+    "zh": "他平时起得早。",
+    "src": "#88-2",
+    "key": "117-2:de"
+   },
+   "lem": "früh",
+   "n": 96
+  },
+  {
+   "id": "normalerweise",
+   "de": "normalerweise",
+   "pl": "",
+   "pos": "副词",
+   "zh": "通常，一般",
+   "note": "",
+   "ex": {
+    "de": "Er steht normalerweise früh auf.",
+    "zh": "他平时起得早。",
+    "src": "#88-2",
+    "key": "117-2:de"
+   },
+   "lem": "normalerweise",
+   "n": 97
+  },
+  {
+   "id": "der-Rotwein",
+   "de": "der Rotwein",
+   "pl": "",
+   "pos": "名词",
+   "zh": "红葡萄酒",
+   "note": "",
+   "ex": {
+    "de": "Er mag Rotwein.",
+    "zh": "他喜欢红酒。",
+    "src": "#89-3",
+    "key": "118-3:de"
+   },
+   "lem": "Rotwein",
+   "n": 98
+  },
+  {
+   "id": "die-Tasse",
+   "de": "die Tasse",
+   "pl": "-n",
+   "pos": "名词",
+   "zh": "（带把的）杯子",
+   "note": "eine Tasse Kaffee 一杯咖啡",
+   "ex": {
+    "de": "Ich möchte eine Tasse Kaffee.",
+    "zh": "我想要一杯咖啡。",
+    "src": "#89-2",
+    "key": "118-2:de"
+   },
+   "lem": "Tasse",
+   "n": 99
+  },
+  {
+   "id": "am-liebsten",
+   "de": "am liebsten",
+   "pl": "",
+   "pos": "说法",
+   "zh": "最喜欢（做）",
+   "note": "gern → lieber → am liebsten",
+   "ex": {
+    "de": "Ich mag am liebsten Fisch.",
+    "zh": "我最喜欢鱼。",
+    "src": "#93-3",
+    "key": "122-3:de"
+   },
+   "lem": "liebsten",
+   "n": 100
+  },
+  {
+   "id": "die-Durian",
+   "de": "die Durian",
+   "pl": "",
+   "pos": "名词",
+   "zh": "榴莲",
+   "note": "",
+   "ex": {
+    "de": "Ich hasse Durian.",
+    "zh": "我讨厌榴莲。",
+    "src": "#93-4",
+    "key": "122-4:de"
+   },
+   "lem": "Durian",
+   "n": 101
+  },
+  {
+   "id": "die-Orange",
+   "de": "die Orange",
+   "pl": "-n",
+   "pos": "名词",
+   "zh": "橙子",
+   "note": "",
+   "ex": {
+    "de": "Ich esse gern Orangen.",
+    "zh": "我喜欢吃橙子。",
+    "src": "#93-2",
+    "key": "122-2:de"
+   },
+   "lem": "Orange",
+   "n": 102
+  },
+  {
+   "id": "die-Schokolade",
+   "de": "die Schokolade",
+   "pl": "",
+   "pos": "名词",
+   "zh": "巧克力",
+   "note": "",
+   "ex": {
+    "de": "Schmeckt dir Schokolade?",
+    "zh": "你觉得巧克力好吃吗？",
+    "src": "#93-5",
+    "key": "122-5:de"
+   },
+   "lem": "Schokolade",
+   "n": 103
+  },
+  {
+   "id": "hassen",
+   "de": "hassen",
+   "pl": "",
+   "pos": "动词",
+   "zh": "讨厌，恨",
+   "note": "",
+   "ex": {
+    "de": "Ich hasse Durian.",
+    "zh": "我讨厌榴莲。",
+    "src": "#93-4",
+    "key": "122-4:de"
+   },
+   "lem": "hassen",
+   "n": 104
+  },
+  {
+   "id": "das-Fahrradfahren",
+   "de": "das Fahrradfahren",
+   "pl": "",
+   "pos": "名词",
+   "zh": "骑自行车",
+   "note": "",
+   "ex": {
+    "de": "Ich mag Fahrradfahren.",
+    "zh": "我喜欢骑车这件事。",
+    "src": "#94-1",
+    "key": "123-1:de"
+   },
+   "lem": "Fahrradfahren",
+   "n": 105
+  },
+  {
+   "id": "das-Lieblingsrestaurant",
+   "de": "das Lieblingsrestaurant",
+   "pl": "",
+   "pos": "名词",
+   "zh": "最喜欢的餐厅",
+   "note": "Lieblings- ＋名词 ＝ 最喜欢的……",
+   "ex": {
+    "de": "Mein Lieblingsrestaurant ist die kleine Kneipe bei mir zu Hause.",
+    "zh": "我最喜欢的餐厅是我家附近的那家小酒馆。",
+    "src": "原文17《我最爱的餐厅》",
+    "key": null
+   },
+   "lem": "Lieblingsrestaurant",
+   "n": 106
+  },
+  {
+   "id": "die-Kneipe",
+   "de": "die Kneipe",
+   "pl": "-n",
+   "pos": "名词",
+   "zh": "小酒馆",
+   "note": "",
+   "ex": {
+    "de": "Mein Lieblingsrestaurant ist die kleine Kneipe bei mir zu Hause.",
+    "zh": "我最喜欢的餐厅是我家附近的那家小酒馆。",
+    "src": "原文17《我最爱的餐厅》",
+    "key": null
+   },
+   "lem": "Kneipe",
+   "n": 107
+  },
+  {
+   "id": "die-Nudel",
+   "de": "die Nudel",
+   "pl": "-n",
+   "pos": "名词",
+   "zh": "面条（一般用复数 Nudeln）",
+   "note": "",
+   "ex": {
+    "de": "Er kommt aus Italien und kocht sehr gern Pizza und Nudeln.",
+    "zh": "他来自意大利，很喜欢做披萨和面条。",
+    "src": "原文17《我最爱的餐厅》",
+    "key": null
+   },
+   "lem": "Nudel",
+   "n": 108
+  },
+  {
+   "id": "die-Pizza",
+   "de": "die Pizza",
+   "pl": "",
+   "pos": "名词",
+   "zh": "披萨",
+   "note": "",
+   "ex": {
+    "de": "Er kommt aus Italien und kocht sehr gern Pizza und Nudeln.",
+    "zh": "他来自意大利，很喜欢做披萨和面条。",
+    "src": "原文17《我最爱的餐厅》",
+    "key": null
+   },
+   "lem": "Pizza",
+   "n": 109
+  },
+  {
+   "id": "lecker",
+   "de": "lecker",
+   "pl": "",
+   "pos": "形容词",
+   "zh": "好吃的",
+   "note": "",
+   "ex": {
+    "de": "Es ist sehr lecker.",
+    "zh": "很好吃。",
+    "src": "原文17《我最爱的餐厅》",
+    "key": null
+   },
+   "lem": "lecker",
+   "n": 110
+  },
+  {
+   "id": "der-Milchtee",
+   "de": "der Milchtee",
+   "pl": "",
+   "pos": "名词",
+   "zh": "奶茶",
+   "note": "",
+   "ex": {
+    "de": "Ich kaufe einen Kaffee und einen Milchtee.",
+    "zh": "我买一杯咖啡和一杯奶茶。",
+    "src": "#96-4",
+    "key": "125-4:de"
+   },
+   "lem": "Milchtee",
+   "n": 111
+  },
+  {
+   "id": "das-Schnitzel",
+   "de": "das Schnitzel",
+   "pl": "-",
+   "pos": "名词",
+   "zh": "炸肉排",
+   "note": "",
+   "ex": {
+    "de": "Ich hätte gern ein Schnitzel mit Pommes Frites.",
+    "zh": "我想要一份炸肉排配薯条。",
+    "src": "#98-1",
+    "key": "127-1:de"
+   },
+   "lem": "Schnitzel",
+   "n": 112
+  },
+  {
+   "id": "das-Schoko-Eis",
+   "de": "das Schoko-Eis",
+   "pl": "",
+   "pos": "名词",
+   "zh": "巧克力冰淇淋",
+   "note": "",
+   "ex": {
+    "de": "Einmal Schoko-Eis und einmal Pudding.",
+    "zh": "一个巧克力冰淇淋，还有一个布丁。",
+    "src": "#99-2",
+    "key": "128-2:de"
+   },
+   "lem": "Schokoeis",
+   "n": 113
+  },
+  {
+   "id": "der-Pudding",
+   "de": "der Pudding",
+   "pl": "",
+   "pos": "名词",
+   "zh": "布丁",
+   "note": "",
+   "ex": {
+    "de": "Einmal Schoko-Eis und einmal Pudding.",
+    "zh": "一个巧克力冰淇淋，还有一个布丁。",
+    "src": "#99-2",
+    "key": "128-2:de"
+   },
+   "lem": "Pudding",
+   "n": 114
+  },
+  {
+   "id": "der-Wunsch",
+   "de": "der Wunsch",
+   "pl": "Wünsche",
+   "pos": "名词",
+   "zh": "愿望；（店员问）需要",
+   "note": "",
+   "ex": {
+    "de": "Haben Sie sonst noch einen Wunsch?",
+    "zh": "您还有别的想要吗？",
+    "src": "#99-4",
+    "key": "128-4:de"
+   },
+   "lem": "Wunsch",
+   "n": 115
+  },
+  {
+   "id": "sonst",
+   "de": "sonst",
+   "pl": "",
+   "pos": "副词",
+   "zh": "另外；不然",
+   "note": "Sonst noch etwas? 还要别的吗？",
+   "ex": {
+    "de": "Wünschen Sie sonst noch etwas?",
+    "zh": "还需要什么吗？",
+    "src": "#99-3",
+    "key": "128-3:de"
+   },
+   "lem": "sonst",
+   "n": 116
+  },
+  {
+   "id": "wünschen",
+   "de": "wünschen",
+   "pl": "",
+   "pos": "动词",
+   "zh": "祝愿；想要",
+   "note": "",
+   "ex": {
+    "de": "Dann wünsche ich Ihnen einen guten Appetit.",
+    "zh": "我祝您用餐愉快。",
+    "src": "#99-5",
+    "key": "128-5:de"
+   },
+   "lem": "wünschen",
+   "n": 117
+  },
+  {
+   "id": "getrennt",
+   "de": "getrennt",
+   "pl": "",
+   "pos": "形容词",
+   "zh": "分开的；（结账）各付各的",
+   "note": "",
+   "ex": {
+    "de": "Getrennt oder zusammen?",
+    "zh": "分开付还是一起付？",
+    "src": "#100-5",
+    "key": "129-5:de"
+   },
+   "lem": "trennen",
+   "n": 118
+  },
+  {
+   "id": "das-Steak",
+   "de": "das Steak",
+   "pl": "-s",
+   "pos": "名词",
+   "zh": "牛排",
+   "note": "",
+   "ex": {
+    "de": "Ich kann Ihnen das Steak mit Bratkartoffeln empfehlen. Das ist sehr lecker.",
+    "zh": "我可以推荐您牛排配煎土豆，那个很好吃。",
+    "src": "#101-1",
+    "key": "130-1:de"
+   },
+   "lem": "Steak",
+   "n": 119
+  },
+  {
+   "id": "die-Bratkartoffeln",
+   "de": "die Bratkartoffeln",
+   "pl": "",
+   "pos": "名词",
+   "zh": "煎土豆（一般用复数）",
+   "note": "",
+   "ex": {
+    "de": "Ich kann Ihnen das Steak mit Bratkartoffeln empfehlen. Das ist sehr lecker.",
+    "zh": "我可以推荐您牛排配煎土豆，那个很好吃。",
+    "src": "#101-1",
+    "key": "130-1:de"
+   },
+   "lem": "Bratkartoffel",
+   "n": 120
+  },
+  {
+   "id": "montags",
+   "de": "montags",
+   "pl": "",
+   "pos": "副词",
+   "zh": "每周一",
+   "note": "",
+   "ex": {
+    "de": "Ich gehe montags zum Sport.",
+    "zh": "我每周一去运动。",
+    "src": "#102-2",
+    "key": "131-2:de"
+   },
+   "lem": "montags",
+   "n": 121
+  },
+  {
+   "id": "morgens",
+   "de": "morgens",
+   "pl": "",
+   "pos": "副词",
+   "zh": "每天早上",
+   "note": "",
+   "ex": {
+    "de": "Ich stehe morgens immer um 7 auf.",
+    "zh": "我早上通常 7 点起床。",
+    "src": "#102-4",
+    "key": "131-4:de"
+   },
+   "lem": "morgens",
+   "n": 122
+  },
+  {
+   "id": "das-Abendessen",
+   "de": "das Abendessen",
+   "pl": "",
+   "pos": "名词",
+   "zh": "晚饭",
+   "note": "",
+   "ex": {
+    "de": "Er lädt seinen Freund zum Abendessen ein.",
+    "zh": "他邀请他的朋友去吃晚饭。",
+    "src": "#103-1",
+    "key": "132-1:de"
+   },
+   "lem": "Abendessen",
+   "n": 123
+  },
+  {
+   "id": "doch",
+   "de": "doch",
+   "pl": "",
+   "pos": "小词",
+   "zh": "（劝人）就……吧",
+   "note": "Trink doch …! 喝一杯吧！",
+   "ex": {
+    "de": "Trink doch ein Bier mit mir!",
+    "zh": "跟我喝杯啤酒吧！",
+    "src": "#104-1",
+    "key": "133-1:de"
+   },
+   "lem": "doch",
+   "n": 124
+  },
+  {
+   "id": "hinein",
+   "de": "hinein",
+   "pl": "",
+   "pos": "副词",
+   "zh": "进去，到里面",
+   "note": "",
+   "ex": {
+    "de": "Schauen wir mal hinein.",
+    "zh": "我们看一看吧。",
+    "src": "#104-6",
+    "key": "133-6:de"
+   },
+   "lem": "hinein",
+   "n": 125
+  },
+  {
+   "id": "der-Apfelsaft",
+   "de": "der Apfelsaft",
+   "pl": "",
+   "pos": "名词",
+   "zh": "苹果汁",
+   "note": "Apfel 苹果 + Saft 果汁",
+   "ex": {
+    "de": "Ich trinke lieber Apfelsaft.",
+    "zh": "我更喜欢喝苹果汁。",
+    "src": "#106-2",
+    "key": "135-2:de"
+   },
+   "lem": "Apfelsaft",
+   "n": 126
+  },
+  {
+   "id": "Spanien",
+   "de": "Spanien",
+   "pl": "",
+   "pos": "国家",
+   "zh": "西班牙",
+   "note": "",
+   "ex": {
+    "de": "Wir gehen lieber nach Spanien.",
+    "zh": "我们更想去西班牙。",
+    "src": "#106-4",
+    "key": "135-4:de"
+   },
+   "lem": "Spanien",
+   "n": 127
+  },
+  {
+   "id": "die-Zwiebelsuppe",
+   "de": "die Zwiebelsuppe",
+   "pl": "-n",
+   "pos": "名词",
+   "zh": "洋葱汤",
+   "note": "",
+   "ex": {
+    "de": "Wir hätten gern zweimal Salat und zwei Zwiebelsuppen.",
+    "zh": "我们要两份沙拉和两份洋葱汤。",
+    "src": "#107-3",
+    "key": "136-3:de"
+   },
+   "lem": "Zwiebelsuppe",
+   "n": 128
+  },
+  {
+   "id": "dreimal",
+   "de": "dreimal",
+   "pl": "",
+   "pos": "副词",
+   "zh": "三次；（点菜）三份",
+   "note": "",
+   "ex": {
+    "de": "Wir hätten gern dreimal Schnitzel.",
+    "zh": "我们要三份炸肉排。",
+    "src": "#107-4",
+    "key": "136-4:de"
+   },
+   "lem": "dreimal",
+   "n": 129
+  },
+  {
+   "id": "zweimal",
+   "de": "zweimal",
+   "pl": "",
+   "pos": "副词",
+   "zh": "两次；（点菜）两份",
+   "note": "",
+   "ex": {
+    "de": "Ich möchte zweimal Salat.",
+    "zh": "我要两份沙拉。",
+    "src": "#107-1",
+    "key": "136-1:de"
+   },
+   "lem": "zweimal",
+   "n": 130
+  },
+  {
+   "id": "das-Rindersteak",
+   "de": "das Rindersteak",
+   "pl": "",
+   "pos": "名词",
+   "zh": "牛排",
+   "note": "",
+   "ex": {
+    "de": "Wir hätten gerne Schnitzel mit Pommes Frites und Rindersteak mit Bratkartoffeln.",
+    "zh": "我们要炸肉排配薯条和牛排配煎土豆。",
+    "src": "#109-1",
+    "key": "138-1:de"
+   },
+   "lem": "Rindersteak",
+   "n": 131
+  },
+  {
+   "id": "die-Vorspeise",
+   "de": "die Vorspeise",
+   "pl": "-n",
+   "pos": "名词",
+   "zh": "前菜",
+   "note": "",
+   "ex": {
+    "de": "Ich möchte noch eine Zwiebelsuppe als Vorspeise.",
+    "zh": "我还想要一份洋葱汤当前菜。",
+    "src": "#109-3",
+    "key": "138-3:de"
+   },
+   "lem": "Vorspeise",
+   "n": 132
+  },
+  {
+   "id": "Gleichfalls",
+   "de": "Gleichfalls!",
+   "pl": "",
+   "pos": "说法",
+   "zh": "你也一样！（回祝别人）",
+   "note": "",
+   "ex": {
+    "de": "Gleichfalls!",
+    "zh": "您也一样！",
+    "src": "#110-3",
+    "key": "139-3:de"
+   },
+   "lem": "gleichfalls",
+   "n": 133
+  },
+  {
+   "id": "Prost",
+   "de": "Prost!",
+   "pl": "",
+   "pos": "说法",
+   "zh": "干杯！",
+   "note": "",
+   "ex": {
+    "de": "Prost!",
+    "zh": "干杯！",
+    "src": "#110-1",
+    "key": null
+   },
+   "lem": "Prost",
+   "n": 134
+  },
+  {
+   "id": "Zum-Wohl",
+   "de": "Zum Wohl!",
+   "pl": "",
+   "pos": "说法",
+   "zh": "干杯！（祝健康）",
+   "note": "",
+   "ex": {
+    "de": "Zum Wohl!",
+    "zh": "干杯！（正式一点）",
+    "src": "#110-1",
+    "key": null
+   },
+   "lem": "Wohl",
+   "n": 135
+  },
+  {
+   "id": "natürlich",
+   "de": "natürlich",
+   "pl": "",
+   "pos": "副词",
+   "zh": "当然",
+   "note": "",
+   "ex": {
+    "de": "Ja, natürlich.",
+    "zh": "好的，当然。",
+    "src": "#111-4",
+    "key": null
+   },
+   "lem": "natürlich",
+   "n": 136
+  }
+ ]
+}
