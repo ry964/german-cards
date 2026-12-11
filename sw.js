@@ -1,5 +1,5 @@
 // 外壳缓存优先、数据网络优先。改了 index.html 等外壳文件要把版本号 +1。
-const CACHE = 'gc-shell-v6';
+const CACHE = 'gc-shell-v7';
 const SHELL = ['./', 'index.html', 'words.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))); self.clients.claim(); });
