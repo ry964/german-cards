@@ -8,6 +8,8 @@ REQUIRED = ["id", "sort_order", "card_type", "topic", "level", "tags", "source",
             "lesson_date", "needs_review", "rule", "example", "front", "back"]
 CARD_TYPES = {"规则触发", "例外清单", "最小对立", "例句填空", "场景决策", "错误更正", "场景表达"}
 BANNED = ["名D", "名A", "先三后四", "间三直四"]  # 黑话缩写
+# 逐词英文里的语法标注：「Fahrrad=bike[n. Akk]」「Ich=I[Sg. Nom]」「mit=with[+Dat]」
+GRAM = re.compile(r"^((m\.|f\.|n\.|Pl\.|Sg\.) )?(Nom|Gen|Dat|Akk)$|^\+(Akk|Dat|Gen)$")
 
 
 def main():
@@ -73,6 +75,10 @@ def main():
             g = it.get("gloss", "")
             if g and any("=" not in t for t in g.split(" · ")):
                 errs.append(f"{itag} gloss 格式应为「德语=英文 · 德语=英文」")
+            for t in g.split(" · ") if g else []:
+                m = re.search(r"\[([^\]]*)\]$", t)
+                if m and not GRAM.match(m.group(1)):
+                    errs.append(f"{itag} 语法标注「{m.group(1)}」格式不对，应为 m./f./n./Pl./Sg. ＋ Nom/Gen/Dat/Akk，或介词 +Dat / +Akk")
             key = (it.get("q", "") + " → " + it.get("de", "")).strip()
             if key in seen_de:
                 warns.append(f"{itag} 德语和 {seen_de[key]} 重复")

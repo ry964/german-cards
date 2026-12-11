@@ -138,6 +138,14 @@ Ich stehe morgens immer um 7 auf.
 ```
 「逐词英文」照德语语序一词一译（`德语=英文`，用 ` · ` 分隔）；「中文意思」是自然中文。德语句子单独一行放在「逐词英文」正上方（陪练工具靠这个格式自动抽取）。
 
+**语法标注（2026-12-10 起，用户要求「所有的框里都加上」）**：逐词英文里，有性、数、格的词在英文后面加方括号，App 把它显示成词框的第三行。卡正面的「逐词英文」行和句子卡的 `gloss` 都要加：
+- 名词、冠词、物主词、带词尾的形容词：`词性 格`，词性写 `m.` `f.` `n.`，复数写 `Pl.`（复数不写词性）：`Fahrrad=bike[n. Akk]`、`meinem=my[m. Dat]`、`Freunden=friends[Pl. Dat]`
+- 人称代词：第一、二人称写 `Sg.` / `Pl.`，第三人称写词性：`Ich=I[Sg. Nom]`、`uns=us[Pl. Dat]`、`ihm=him[m. Dat]`、`es=it[n. Nom]`；尊称 Sie / Ihnen 只写格：`Sie=you(formal)[Nom]`
+- 介词写它在这句里要的格：`mit=with[+Dat]`、`für=for[+Akk]`；缩合的 am / im / zum / zur / ins 按冠词写：`im=in-the[n. Dat]`
+- 疑问词 wer / wen / wem / was 只写格；als 后面的名词跟着它指的那个词同格（als 本身不标）
+- 动词、副词、连词、谓语形容词、数字、价格、问候语（Danke、Prost、Auf Wiedersehen）不加。
+- 格式错了 `tools/validate.py` 会报错（只认 `m./f./n./Pl./Sg.` ＋ `Nom/Gen/Dat/Akk`，或 `+Dat/+Akk/+Gen`）。
+
 ### 4.4 五条硬标准
 1. 规则写成「跟 X 走」，必须同时交代「不跟什么走」。
 2. front 不得泄漏 back。
@@ -153,7 +161,7 @@ Ich stehe morgens immer um 7 auf.
 
 ### 4.6 写卡校验清单（`tools/validate.py` 自动查前五项）
 - [ ] `back` 以「自测」开头，`front` 不含「自测：」
-- [ ] 「逐词英文」+「中文意思」成对（新卡强制）
+- [ ] 「逐词英文」+「中文意思」成对（新卡强制），名词 / 冠词 / 代词 / 介词带 `[词性 格]` 标注
 - [ ] 无黑话、无 `**` / `#` 等 Markdown 残留、无字面量 `\n`
 - [ ] `sort_order` 连续、`id` 不重复
 - [ ] 题型在清单内
@@ -175,7 +183,7 @@ P28 `von Mittag bis Freitag`→Montag；P46 `nicht verheirate`→verheiratet；P
 ```json
 "items": [
  {"n": 1, "zh": "我八点左右起床。", "de": "Ich stehe gegen 8 Uhr auf.",
-  "gloss": "Ich=I · stehe=stand · gegen=around · 8=8 · Uhr=o'clock · auf=up",
+  "gloss": "Ich=I[Sg. Nom] · stehe=stand · gegen=around[+Akk] · 8=8 · Uhr=o'clock[f. Akk] · auf=up",
   "focus": "大约几点用 gegen，前面不加 um"},
  {"n": 2, "kind": "qa", "zh": "Tag 和 Takt：哪个元音拖长念？", "de": "Tag 长，Takt 短", "focus": "元音后 1 个辅音读长，2 个以上读短"}
 ]
@@ -188,7 +196,7 @@ P28 `von Mittag bis Freitag`→Montag；P46 `nicht verheirate`→verheiratet；P
 - **只用卡上已有的句子**（正面例句、背面自测的答案），不编新例子；拿不准标卡的 `needs_review`。
 - **不重复**：同一句德语只放在一张卡里（放在它最能说明问题的那张），`validate.py` 会提醒重复。
 - `n` 从 1 连续、只往后加，**不改已有句子的 `n`**（进度按 `卡id-n` 存）。纠错只改文字。
-- `gloss` 照 §4.3 的格式，德语有几个词就写几个。
+- `gloss` 照 §4.3 的格式，德语有几个词就写几个，有性数格的词带语法标注（§4.3）。
 - 每张卡 2–6 句为宜；太长的讲解（几百字以上）说明该拆得更细。
 
 ---
