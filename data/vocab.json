@@ -2288,6 +2288,54 @@
    },
    "lem": "Alkohol",
    "n": 143
+  },
+  {
+   "id": "der-Berg",
+   "de": "der Berg",
+   "pl": "-e",
+   "pos": "名词",
+   "zh": "山",
+   "note": "in den Bergen 在山里；in die Berge 往山里去",
+   "ex": {
+    "de": "Max wandert in die Berge.",
+    "zh": "Max 往山里去徒步。",
+    "src": "#122-2",
+    "key": "151-2:de"
+   },
+   "lem": "Berg",
+   "n": 144
+  },
+  {
+   "id": "das-Dach",
+   "de": "das Dach",
+   "pl": "Dächer",
+   "pos": "名词",
+   "zh": "屋顶",
+   "note": "auf dem Dach 在屋顶上；auf das Dach 上到屋顶",
+   "ex": {
+    "de": "Ich gehe auf dem Dach.",
+    "zh": "我在屋顶上走。",
+    "src": "#123-1",
+    "key": "152-1:de"
+   },
+   "lem": "Dach",
+   "n": 145
+  },
+  {
+   "id": "hinter",
+   "de": "hinter",
+   "pl": "",
+   "pos": "介词",
+   "zh": "在……后面",
+   "note": "双向介词：在哪儿用第三格，去哪儿用第四格",
+   "ex": {
+    "de": "an / auf / hinter / in / neben / über / unter / vor / zwischen",
+    "zh": "两种格都行的 9 个介词",
+    "src": "#124-1",
+    "key": "153-1:de"
+   },
+   "lem": "hinter",
+   "n": 146
   }
  ]
 }

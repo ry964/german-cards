@@ -6091,5 +6091,153 @@
     "focus": "出生用 bin，不用 habe"
    }
   ]
+ },
+ {
+  "id": 151,
+  "sort_order": 122,
+  "card_type": "规则触发",
+  "topic": "介词",
+  "level": "A1",
+  "tags": [
+   "双向介词",
+   "第三格",
+   "第四格",
+   "wo",
+   "wohin",
+   "静三动四"
+  ],
+  "source": "第5课（Woche 7）双向介词「静三动四」· 课件截图 2026-12-13",
+  "lesson_date": "2026-12-13",
+  "needs_review": false,
+  "rule": "in / an / auf / über / unter / vor / hinter / neben / zwischen 这 9 个介词能跟两种格：说「在哪儿」（位置没变，能用 wo 问）用第三格；说「去哪儿」（换到了那个地方，能用 wohin 问）用第四格。老师的口诀叫「静三动四」。",
+  "example": "Max wandert in den Bergen. / Max wandert in die Berge. / Lara fährt in der Stadt. / Lara fährt in die Stadt.",
+  "front": "前面学过两组介词：aus / bei / mit … 只跟第三格，für / ohne / durch … 只跟第四格。这次是第三组：in、an、auf、über、unter、vor、hinter、neben、zwischen，两种格都能跟，看意思选。\n\n老师的口诀「静三动四」：\n· 静：一直在那个地方里活动，位置没变 → 第三格（能用 wo 问：在哪儿？）\n· 动：从外面换到了那个地方 → 第四格（能用 wohin 问：去哪儿？）\nwo / wohin 见前面问句那张。\n\nMax wandert in den Bergen.\n逐词英文  Max=Max[m. Nom] · wandert=hikes · in=in[+Dat] · den=the[Pl. Dat] · Bergen=mountains[Pl. Dat]\n中文意思  Max 在山里徒步。\n　人本来就在山里，只是在里面走 → 第三格：die Berge → den Bergen（复数第三格，名词后面加 -n）。\n\nMax wandert in die Berge.\n逐词英文  Max=Max[m. Nom] · wandert=hikes · in=into[+Akk] · die=the[Pl. Akk] · Berge=mountains[Pl. Akk]\n中文意思  Max 往山里去徒步。\n　从山外走进山里，地方变了 → 第四格：die Berge。\n\nLara fährt in der Stadt.\n逐词英文  Lara=Lara[f. Nom] · fährt=drives · in=in[+Dat] · der=the[f. Dat] · Stadt=city[f. Dat]\n中文意思  Lara 在市里开车。\n\nLara fährt in die Stadt.\n逐词英文  Lara=Lara[f. Nom] · fährt=drives · in=into[+Akk] · die=the[f. Akk] · Stadt=city[f. Akk]\n中文意思  Lara 开车进城。\n\n同一个动词（wandern、fahren）两种都能用，所以不能看动词选格，要看人和那个地方的关系有没有变。\n\n规则的边界：只有这 9 个介词这样看意思选格；aus、bei、mit、nach、seit、von、zu 永远第三格，für、durch、um、bis、ohne、gegen 永远第四格，跟动不动没关系。",
+  "back": "自测：\n① 「Max 在山里徒步」→ Max wandert in den Bergen.\n② 「Max 往山里去徒步」→ Max wandert in die Berge.\n③ 「Lara 开车进城」用第几格？→ 第四格：in die Stadt（从城外进到城里）。\n再想：能不能看动词 fahren 来决定格？→ 不能，要看位置有没有变。",
+  "items": [
+   {
+    "n": 1,
+    "zh": "Max 在山里徒步。",
+    "de": "Max wandert in den Bergen.",
+    "gloss": "Max=Max[m. Nom] · wandert=hikes · in=in[+Dat] · den=the[Pl. Dat] · Bergen=mountains[Pl. Dat]",
+    "focus": "一直在山里 → 第三格：in den Bergen"
+   },
+   {
+    "n": 2,
+    "zh": "Max 往山里去徒步。",
+    "de": "Max wandert in die Berge.",
+    "gloss": "Max=Max[m. Nom] · wandert=hikes · in=into[+Akk] · die=the[Pl. Akk] · Berge=mountains[Pl. Akk]",
+    "focus": "走进山里，地方变了 → 第四格：in die Berge"
+   },
+   {
+    "n": 3,
+    "zh": "Lara 在市里开车。",
+    "de": "Lara fährt in der Stadt.",
+    "gloss": "Lara=Lara[f. Nom] · fährt=drives · in=in[+Dat] · der=the[f. Dat] · Stadt=city[f. Dat]",
+    "focus": "在城里开 → 第三格：in der Stadt"
+   },
+   {
+    "n": 4,
+    "zh": "Lara 开车进城。",
+    "de": "Lara fährt in die Stadt.",
+    "gloss": "Lara=Lara[f. Nom] · fährt=drives · in=into[+Akk] · die=the[f. Akk] · Stadt=city[f. Akk]",
+    "focus": "开进城里 → 第四格：in die Stadt"
+   }
+  ]
+ },
+ {
+  "id": 152,
+  "sort_order": 123,
+  "card_type": "最小对立",
+  "topic": "介词",
+  "level": "A1",
+  "tags": [
+   "双向介词",
+   "auf",
+   "neben",
+   "第三格",
+   "第四格",
+   "移动动词"
+  ],
+  "source": "第5课（Woche 7）双向介词「静三动四」右栏 · 课件截图 2026-12-13",
+  "lesson_date": "2026-12-13",
+  "needs_review": false,
+  "rule": "同一句话只换一个冠词，意思就变：auf dem Dach / neben dem LKW＝一直在那儿（第三格）；auf das Dach / neben den LKW＝到那儿去（第四格）。这样用的多是表示移动的动词：fahren、laufen、fliegen、schwimmen、gehen、wandern、spazieren。",
+  "example": "Ich gehe auf dem Dach. / Ich gehe auf das Dach. / Ich fahre neben dem LKW. / Ich fahre neben den LKW.",
+  "front": "表示移动的动词后面，同一个介词跟第三格还是第四格，意思不一样。这类动词课上列了：fahren（开车、坐车）、laufen（跑、走）、fliegen（飞）、schwimmen（游泳）、gehen（走）、wandern（徒步）、spazieren（散步）。\n\nIch gehe auf dem Dach.\n逐词英文  Ich=I[Sg. Nom] · gehe=walk · auf=on[+Dat] · dem=the[n. Dat] · Dach=roof[n. Dat]\n中文意思  我在屋顶上走。\n　人已经在屋顶上，在上面走来走去 → 第三格：das Dach → dem Dach。\n\nIch gehe auf das Dach.\n逐词英文  Ich=I[Sg. Nom] · gehe=go · auf=onto[+Akk] · das=the[n. Akk] · Dach=roof[n. Akk]\n中文意思  我走到屋顶上去。\n　从下面上到屋顶 → 第四格：das Dach。\n\nder LKW＝卡车、货车（Lastkraftwagen 的缩写，按字母读 El-Ka-We）。课件上写成「火车」是笔误，火车是 der Zug。\n\nIch fahre neben dem LKW.\n逐词英文  Ich=I[Sg. Nom] · fahre=drive · neben=next-to[+Dat] · dem=the[m. Dat] · LKW=truck[m. Dat]\n中文意思  我在卡车旁边开（和它并排开）。\n　一直待在卡车旁边 → 第三格：der LKW → dem LKW。\n\nIch fahre neben den LKW.\n逐词英文  Ich=I[Sg. Nom] · fahre=drive · neben=next-to[+Akk] · den=the[m. Akk] · LKW=truck[m. Akk]\n中文意思  我把车开到卡车旁边。\n　原来不在旁边，开过去 → 第四格：der LKW → den LKW。\n\n听的时候只差一个音：dem 结尾嘴唇闭上，den 结尾嘴唇不闭；das 和 dem 也要分清。",
+  "back": "自测：\n① 「我在屋顶上走」→ Ich gehe auf dem Dach.\n② 「我走到屋顶上去」→ Ich gehe auf das Dach.\n③ 「我把车开到卡车旁边」→ Ich fahre neben den LKW.\n再想：dem 和 den 哪个是「到那儿去」？→ den（阳性第四格）。",
+  "items": [
+   {
+    "n": 1,
+    "zh": "我在屋顶上走。",
+    "de": "Ich gehe auf dem Dach.",
+    "gloss": "Ich=I[Sg. Nom] · gehe=walk · auf=on[+Dat] · dem=the[n. Dat] · Dach=roof[n. Dat]",
+    "focus": "已经在屋顶上 → 第三格：auf dem Dach"
+   },
+   {
+    "n": 2,
+    "zh": "我走到屋顶上去。",
+    "de": "Ich gehe auf das Dach.",
+    "gloss": "Ich=I[Sg. Nom] · gehe=go · auf=onto[+Akk] · das=the[n. Akk] · Dach=roof[n. Akk]",
+    "focus": "上到屋顶 → 第四格：auf das Dach"
+   },
+   {
+    "n": 3,
+    "zh": "我在卡车旁边开（和它并排）。",
+    "de": "Ich fahre neben dem LKW.",
+    "gloss": "Ich=I[Sg. Nom] · fahre=drive · neben=next-to[+Dat] · dem=the[m. Dat] · LKW=truck[m. Dat]",
+    "focus": "一直在旁边 → 第三格：neben dem LKW"
+   },
+   {
+    "n": 4,
+    "zh": "我把车开到卡车旁边。",
+    "de": "Ich fahre neben den LKW.",
+    "gloss": "Ich=I[Sg. Nom] · fahre=drive · neben=next-to[+Akk] · den=the[m. Akk] · LKW=truck[m. Akk]",
+    "focus": "开过去 → 第四格：neben den LKW"
+   }
+  ]
+ },
+ {
+  "id": 153,
+  "sort_order": 124,
+  "card_type": "例外清单",
+  "topic": "介词",
+  "level": "A1",
+  "tags": [
+   "介词分组",
+   "第三格",
+   "第四格",
+   "双向介词",
+   "bis"
+  ],
+  "source": "第5课（Woche 7）双向介词 三圈图 · 课件截图 2026-12-13",
+  "lesson_date": "2026-12-13",
+  "needs_review": false,
+  "rule": "介词按跟的格分三组：只跟第三格 aus / bei / mit / nach / seit / von / zu；只跟第四格 für / durch / um / bis / ohne / gegen；两种都行 an / auf / hinter / in / neben / über / unter / vor / zwischen（在哪儿用第三格，去哪儿用第四格）。",
+  "example": "aus / bei / mit / nach / seit / von / zu / für / durch / um / bis / ohne / gegen / an / auf / hinter / in / neben / über / unter / vor / zwischen",
+  "front": "课上用一张三个圈的图把常用介词分成三组，成组背最省事：\n\n【只跟第三格】aus、bei、mit、nach、seit、von、zu（前面那张）\n【只跟第四格】für、durch、um、bis，还有图上没画的 ohne、gegen（前面那张）\n【两种都行，看意思】an、auf、hinter、in、neben、über、unter、vor、zwischen\n　在哪儿 → 第三格；去哪儿 → 第四格（前面「在山里 / 往山里去」那张）。\n\nbis 是这次新补进第四格那组的：bis＝到……为止。\nVon Mittwoch bis Freitag habe ich Unterricht.\n逐词英文  Von=from[+Dat] · Mittwoch=Wednesday[m. Dat] · bis=until[+Akk] · Freitag=Friday[m. Akk] · habe=have · ich=I[Sg. Nom] · Unterricht=class[m. Akk]\n中文意思  我周三到周五有课。（前面钟点那张的句子）\n\n两种都行的 9 个，意思：\nan 在……边上、挨着（如墙上、窗边）　auf 在……上面（贴着）　hinter 在……后面\nin 在……里面　neben 在……旁边　über 在……上方（不挨着）\nunter 在……下面　vor 在……前面　zwischen 在……中间",
+  "back": "自测：\n① 两种格都行的 9 个 → an, auf, hinter, in, neben, über, unter, vor, zwischen\n② 只跟第三格的 7 个 → aus, bei, mit, nach, seit, von, zu\n③ 只跟第四格的 6 个 → für, durch, um, bis, ohne, gegen\n再想：mit 后面会不会因为「去哪儿」变成第四格？→ 不会，mit 永远第三格。",
+  "items": [
+   {
+    "n": 1,
+    "zh": "两种格都行的 9 个介词",
+    "de": "an / auf / hinter / in / neben / über / unter / vor / zwischen",
+    "gloss": "an=at · auf=on · hinter=behind · in=in · neben=next-to · über=above · unter=under · vor=in-front-of · zwischen=between",
+    "focus": "在哪儿用第三格，去哪儿用第四格"
+   },
+   {
+    "n": 2,
+    "zh": "只跟第三格的 7 个介词",
+    "de": "aus / bei / mit / nach / seit / von / zu",
+    "gloss": "aus=out-of[+Dat] · bei=at[+Dat] · mit=with[+Dat] · nach=after[+Dat] · seit=since[+Dat] · von=from[+Dat] · zu=to[+Dat]",
+    "focus": "永远第三格，不管动不动"
+   },
+   {
+    "n": 3,
+    "zh": "只跟第四格的 6 个介词",
+    "de": "für / durch / um / bis / ohne / gegen",
+    "gloss": "für=for[+Akk] · durch=through[+Akk] · um=around[+Akk] · bis=until[+Akk] · ohne=without[+Akk] · gegen=against[+Akk]",
+    "focus": "永远第四格；bis＝到……为止"
+   }
+  ]
  }
 ]
