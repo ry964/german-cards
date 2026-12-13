@@ -1569,6 +1569,18 @@
 "f": "bb9742555d79fffb.mp3",
 "t": "f7422d8b"
 },
+"134-6:de": {
+"f": "8159c6cf493291e4.mp3",
+"t": "cb1953c5"
+},
+"134-7:de": {
+"f": "d5cc2bee75147964.mp3",
+"t": "7fa21bad"
+},
+"134-8:de": {
+"f": "64ce3ed8e6734ec9.mp3",
+"t": "6cb6ccc1"
+},
 "135-1:de": {
 "f": "73e3ba5b8e302a3a.mp3",
 "t": "86ece0c2"
@@ -1944,6 +1956,122 @@
 "153-3:de": {
 "f": "eb166837608b0c06.mp3",
 "t": "5f72b21f"
+},
+"154-1:de": {
+"f": "b594f8e05a87af18.mp3",
+"t": "cad9cb3d"
+},
+"154-2:de": {
+"f": "049d147b3bbafb58.mp3",
+"t": "e5fd5c7c"
+},
+"154-3:de": {
+"f": "da5b96c9d8bbd66a.mp3",
+"t": "2ad79790"
+},
+"154-4:de": {
+"f": "738f36c8b33f2ad9.mp3",
+"t": "345a9b95"
+},
+"154-5:de": {
+"f": "a55ca58583fb03f3.mp3",
+"t": "2ee299e2"
+},
+"155-1:de": {
+"f": "7d1b82e47f0a3719.mp3",
+"t": "3abd7601"
+},
+"155-2:de": {
+"f": "317a3fb5cab01ed2.mp3",
+"t": "f5db69b8"
+},
+"155-3:de": {
+"f": "01787f10d3150c5e.mp3",
+"t": "ae94e66f"
+},
+"155-4:de": {
+"f": "bd62b89fb2f96e32.mp3",
+"t": "86fe2d87"
+},
+"156-1:de": {
+"f": "0187a5c1675b845c.mp3",
+"t": "d4e41e6a"
+},
+"156-2:de": {
+"f": "f35b92a395492fa3.mp3",
+"t": "98f6777a"
+},
+"156-3:de": {
+"f": "3d05e0fed34e1eee.mp3",
+"t": "7a36e504"
+},
+"156-4:de": {
+"f": "8324c3170028fc06.mp3",
+"t": "6b0b4b86"
+},
+"156-5:de": {
+"f": "edd1a79b7bc65fa3.mp3",
+"t": "3b28ae66"
+},
+"156-6:de": {
+"f": "edfacb837dee4ccb.mp3",
+"t": "cf031ed4"
+},
+"157-1:de": {
+"f": "8810bff57362470f.mp3",
+"t": "0a294c9d"
+},
+"157-2:de": {
+"f": "dd092d16bc6efe3b.mp3",
+"t": "b4e98963"
+},
+"157-3:de": {
+"f": "d6c7311ff98c1067.mp3",
+"t": "8e88419c"
+},
+"157-4:de": {
+"f": "031d2f66f2cf81f8.mp3",
+"t": "f3c5b1f5"
+},
+"157-5:de": {
+"f": "e1ac4884d7ab5635.mp3",
+"t": "4b2851d1"
+},
+"157-6:de": {
+"f": "84d9760db3b52aa9.mp3",
+"t": "54436be1"
+},
+"158-1:de": {
+"f": "d14472aa6b519d49.mp3",
+"t": "040314f4"
+},
+"158-2:de": {
+"f": "1efd6e2fa53f1472.mp3",
+"t": "8987f878"
+},
+"158-3:de": {
+"f": "b15cca14db600447.mp3",
+"t": "25ea55a4"
+},
+"158-4:de": {
+"f": "0c7f3fec371bddd7.mp3",
+"t": "6e10bce3"
+},
+"158-5:de": {
+"f": "9184ef8de8adead4.mp3",
+"t": "bd3c176c"
+},
+"158-6:de": {
+"f": "410031f11bfcb841.mp3",
+"t": "0140cdf8"
+},
+"158-7:de": {
+"f": "a2de269c9454145b.mp3",
+"t": "5c6e59c2"
+},
+"158-8:de": {
+"f": "7dcbaf4ab8e5fed7.mp3",
+"t": "dd2c25c3"
 },
 "w:Du": {
 "f": "239d6e7cd829a4c6.mp3",
@@ -4089,6 +4217,14 @@
 "f": "f30ac01f453de45a.mp3",
 "t": "f3be74a0"
 },
+"w:Peter": {
+"f": "168371258417b808.mp3",
+"t": "64ca93f8"
+},
+"w:krank": {
+"f": "37d20aeeeea5e655.mp3",
+"t": "253d4b16"
+},
 "w:lieber": {
 "f": "0ad4a9af8eda02c5.mp3",
 "t": "391ef4b5"
@@ -4460,6 +4596,174 @@
 "w:seit": {
 "f": "3354b80bf7e794da.mp3",
 "t": "af1b4714"
+},
+"w:darf": {
+"f": "91acc206b67a05c5.mp3",
+"t": "87517926"
+},
+"w:Darf": {
+"f": "babf6b7a5005de94.mp3",
+"t": "b68da434"
+},
+"w:Frage": {
+"f": "22245c170334a688.mp3",
+"t": "2e4bccb0"
+},
+"w:stellen": {
+"f": "ed4ae56f98ce0a30.mp3",
+"t": "a85c7c1f"
+},
+"w:Dürfen": {
+"f": "5856c831182fad3a.mp3",
+"t": "d6c37c0f"
+},
+"w:dürfen": {
+"f": "0294b5cf61ea1ff1.mp3",
+"t": "e0ad5396"
+},
+"w:Schüler": {
+"f": "db00cd8a8ddad3af.mp3",
+"t": "2f211abd"
+},
+"w:sollen": {
+"f": "5ae17f90e877bb04.mp3",
+"t": "0d38b786"
+},
+"w:fleißig": {
+"f": "6242455e8cde6e90.mp3",
+"t": "83446764"
+},
+"w:Sag": {
+"f": "652ec6ccc1067095.mp3",
+"t": "75580094"
+},
+"w:sofort": {
+"f": "9718b08c3ac75c3e.mp3",
+"t": "c3db5669"
+},
+"w:ans": {
+"f": "adf511c2a02af71a.mp3",
+"t": "84f99a54"
+},
+"w:Felix": {
+"f": "87872fa75da91e38.mp3",
+"t": "cc03f13c"
+},
+"w:Tim": {
+"f": "d55092cfb1fa6c3a.mp3",
+"t": "14e4f66c"
+},
+"w:Eltern": {
+"f": "eb75c3305559ee87.mp3",
+"t": "b261420e"
+},
+"w:Siemens": {
+"f": "4345a819b8f7d8da.mp3",
+"t": "c5796e26"
+},
+"w:Beim": {
+"f": "20bb53c3b6bc65ac.mp3",
+"t": "2435d33d"
+},
+"w:Lesen": {
+"f": "95ac9da3facb6edd.mp3",
+"t": "f2ab41ad"
+},
+"w:brauche": {
+"f": "89a68254f4432a4e.mp3",
+"t": "fb00158b"
+},
+"w:Brille": {
+"f": "7937dbae11d6d3cc.mp3",
+"t": "fb033cdb"
+},
+"w:Zug": {
+"f": "3dfc40641ef91308.mp3",
+"t": "795d5b1c"
+},
+"w:schreibt": {
+"f": "c60e60a47e43f54f.mp3",
+"t": "97e26037"
+},
+"w:Monat": {
+"f": "104947a26c2a9651.mp3",
+"t": "da13625e"
+},
+"w:Seit": {
+"f": "b7f2067a273b1e18.mp3",
+"t": "54b50342"
+},
+"w:Monaten": {
+"f": "97518ca5b9a56300.mp3",
+"t": "3e846ba6"
+},
+"w:sucht": {
+"f": "fa777ec7c817d442.mp3",
+"t": "7849f216"
+},
+"w:spazieren": {
+"f": "97f2895f6cc9c183.mp3",
+"t": "a8efaeb0"
+},
+"w:Dieter": {
+"f": "99f2f8662da55d94.mp3",
+"t": "902ea9f4"
+},
+"w:kommt": {
+"f": "2c1c736ea629e075.mp3",
+"t": "cae7e731"
+},
+"w:gerade": {
+"f": "538e8291dc38cd29.mp3",
+"t": "64109a0c"
+},
+"w:vom": {
+"f": "861f29a23970b70e.mp3",
+"t": "0b4ef64b"
+},
+"w:Fritz": {
+"f": "f46acea7867c1f15.mp3",
+"t": "59fab993"
+},
+"w:Zur": {
+"f": "1ab92c7007a56404.mp3",
+"t": "0b5f1652"
+},
+"w:Übersetzung": {
+"f": "5c60e3c55579bf51.mp3",
+"t": "f4725184"
+},
+"w:Wörterbuch": {
+"f": "b007a6c6e8fb5a63.mp3",
+"t": "d9f5b980"
+},
+"w:Ball": {
+"f": "76fcba436c4f4e8b.mp3",
+"t": "3d373949"
+},
+"w:Schrank": {
+"f": "d901c1d5acb45cce.mp3",
+"t": "92b8cc7c"
+},
+"w:legt": {
+"f": "8f622f2ae6df9e42.mp3",
+"t": "91693cf1"
+},
+"w:Straße": {
+"f": "223bea74c09da442.mp3",
+"t": "880c6886"
+},
+"w:studiert": {
+"f": "852dd0f4e0853f9e.mp3",
+"t": "492e17e6"
+},
+"w:Qinghua": {
+"f": "a9291a11243a4bd6.mp3",
+"t": "d38ceb91"
+},
+"w:Uni": {
+"f": "a11c53047de4e304.mp3",
+"t": "f8fc2ac2"
 },
 "v:China": {
 "f": "850f01dbbc7750a9.mp3",
@@ -5208,6 +5512,22 @@
 "v:hinter": {
 "f": "ec65a8f643a18513.mp3",
 "t": "2a14addc"
+},
+"v:der-Ball": {
+"f": "ae4e2f5c4640b8f1.mp3",
+"t": "70cb4e8f"
+},
+"v:die-Brille": {
+"f": "4b10bdb918c486ee.mp3",
+"t": "c6ba723d"
+},
+"v:das-Wörterbuch": {
+"f": "4553942fac37365b.mp3",
+"t": "b8b32664"
+},
+"v:die-Übersetzung": {
+"f": "0bf078fbfc8d8a55.mp3",
+"t": "724378c1"
 }
 }
 }
