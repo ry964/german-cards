@@ -2336,6 +2336,70 @@
    },
    "lem": "hinter",
    "n": 146
+  },
+  {
+   "id": "der-Ball",
+   "de": "der Ball",
+   "pl": "Bälle",
+   "pos": "名词",
+   "zh": "球",
+   "note": "auf dem Schrank 在柜子上；auf den Schrank 放到柜子上",
+   "ex": {
+    "de": "Er legt den Ball auf den Schrank.",
+    "zh": "他把球放到衣柜上。",
+    "src": "#129-4",
+    "key": "158-4:de"
+   },
+   "lem": "Ball",
+   "n": 147
+  },
+  {
+   "id": "die-Brille",
+   "de": "die Brille",
+   "pl": "-n",
+   "pos": "名词",
+   "zh": "眼镜",
+   "note": "德语用单数：eine Brille＝一副眼镜",
+   "ex": {
+    "de": "Beim Lesen brauche ich eine Brille.",
+    "zh": "我看书的时候需要戴眼镜。",
+    "src": "#127-4",
+    "key": "156-4:de"
+   },
+   "lem": "Brille",
+   "n": 148
+  },
+  {
+   "id": "das-Wörterbuch",
+   "de": "das Wörterbuch",
+   "pl": "Wörterbücher",
+   "pos": "名词",
+   "zh": "词典、字典",
+   "note": "das Wort（词）＋ das Buch（书）",
+   "ex": {
+    "de": "Zur Übersetzung brauche ich ein Wörterbuch.",
+    "zh": "我需要一本字典来翻译。",
+    "src": "#128-6",
+    "key": "157-6:de"
+   },
+   "lem": "Wörterbuch",
+   "n": 149
+  },
+  {
+   "id": "die-Übersetzung",
+   "de": "die Übersetzung",
+   "pl": "-en",
+   "pos": "名词",
+   "zh": "翻译",
+   "note": "zur Übersetzung＝为了翻译；-ung 结尾的名词都是阴性",
+   "ex": {
+    "de": "Zur Übersetzung brauche ich ein Wörterbuch.",
+    "zh": "我需要一本字典来翻译。",
+    "src": "#128-6",
+    "key": "157-6:de"
+   },
+   "lem": "Übersetzung",
+   "n": 150
   }
  ]
 }
