@@ -3384,7 +3384,7 @@
     "n": 2,
     "zh": "回答完问候，反问对方（熟人／正式各说一句）",
     "de": "Und dir? / Und Ihnen?",
-    "gloss": "Und=and · dir=to-you[Sg. Dat] · Ihnen=to-you(formal)[Dat]",
+    "gloss": "Und=and · dir=to-you[Sg. Dat] · Und=and · Ihnen=to-you(formal)[Dat]",
     "focus": "反问回去，话不会断；还是「对你」那套",
     "cn": "你呢？／您呢？"
    },
@@ -3440,7 +3440,7 @@
     "n": 2,
     "zh": "正式版对话（4 句）：您好！→ 您好！您最近怎么样？→ 谢谢，我很好。您呢？→ 我也挺好，谢谢。再见！",
     "de": "Guten Tag! – Guten Tag! Wie geht es Ihnen? – Danke, mir geht es gut. Und Ihnen? – Auch gut, danke. Auf Wiedersehen!",
-    "gloss": "Guten=good[m. Akk] · Tag=day[m. Akk] · Wie=how · geht=goes · es=it[n. Nom] · Ihnen=to-you[Dat] · Danke=thanks · mir=to-me[Sg. Dat] · gut=well · Und=and · Auch=also · Auf=on · Wiedersehen=seeing-again",
+    "gloss": "Guten=good[m. Akk] · Tag=day[m. Akk] · Guten=good[m. Akk] · Tag=day[m. Akk] · Wie=how · geht=goes · es=it[n. Nom] · Ihnen=to-you[Dat] · Danke=thanks · mir=to-me[Sg. Dat] · geht=goes · es=it[n. Nom] · gut=well · Und=and · Ihnen=to-you[Dat] · Auch=also · gut=well · danke=thanks · Auf=on · Wiedersehen=seeing-again",
     "focus": "骨架和随便版一样，只换称呼：dir → Ihnen"
    },
    {
@@ -3778,7 +3778,7 @@
     "n": 2,
     "zh": "整段：早上我先刷牙。之后吃早饭、去上学。最后坐公交回家。",
     "de": "Morgens putze ich zuerst meine Zähne. Danach esse ich Frühstück und gehe zur Schule. Am Ende fahre ich mit dem Bus nach Hause.",
-    "gloss": "Morgens=mornings · putze=brush · ich=I[Sg. Nom] · zuerst=first · meine=my[Pl. Akk] · Zähne=teeth[Pl. Akk] · Danach=after-that · esse=eat · Frühstück=breakfast[n. Akk] · und=and · gehe=go · zur=to-the[f. Dat] · Schule=school[f. Dat] · Am=at-the[n. Dat] · Ende=end[n. Dat] · fahre=drive · mit=with[+Dat] · dem=the[m. Dat] · Bus=bus[m. Dat] · nach=to[+Dat] · Hause=home[n. Dat]",
+    "gloss": "Morgens=mornings · putze=brush · ich=I[Sg. Nom] · zuerst=first · meine=my[Pl. Akk] · Zähne=teeth[Pl. Akk] · Danach=after-that · esse=eat · ich=I[Sg. Nom] · Frühstück=breakfast[n. Akk] · und=and · gehe=go · zur=to-the[f. Dat] · Schule=school[f. Dat] · Am=at-the[n. Dat] · Ende=end[n. Dat] · fahre=drive · ich=I[Sg. Nom] · mit=with[+Dat] · dem=the[m. Dat] · Bus=bus[m. Dat] · nach=to[+Dat] · Hause=home[n. Dat]",
     "focus": "顺序词放句首，后面都是「动词＋主语」"
    }
   ]
@@ -3889,7 +3889,7 @@
     "n": 5,
     "zh": "整段：周末我出去玩。我去徒步，还逛博物馆。晚上我参加一个聚会。",
     "de": "Am Wochenende unternehme ich etwas. Ich gehe wandern und besuche ein Museum. Am Abend nehme ich an einer Party teil.",
-    "gloss": "Am=at-the[n. Dat] · Wochenende=weekend[n. Dat] · unternehme=undertake · ich=I[Sg. Nom] · etwas=something · gehe=go · wandern=to-hike · und=and · besuche=visit · ein=a[n. Akk] · Museum=museum[n. Akk] · Abend=evening[m. Dat] · nehme=take · an=at[+Dat] · einer=a[f. Dat] · Party=party[f. Dat] · teil=part",
+    "gloss": "Am=at-the[n. Dat] · Wochenende=weekend[n. Dat] · unternehme=undertake · ich=I[Sg. Nom] · etwas=something · Ich=I[Sg. Nom] · gehe=go · wandern=to-hike · und=and · besuche=visit · ein=a[n. Akk] · Museum=museum[n. Akk] · Am=on-the[m. Dat] · Abend=evening[m. Dat] · nehme=take · ich=I[Sg. Nom] · an=at[+Dat] · einer=a[f. Dat] · Party=party[f. Dat] · teil=part",
     "focus": "teil 照例在句尾"
    }
   ]
@@ -4115,7 +4115,7 @@
     "n": 5,
     "zh": "整段：我家有四口人。我介绍一下我弟弟。他才 6 岁，还没上学。他看起来很和气，喜欢踢足球。",
     "de": "In meiner Familie gibt es vier Personen. Ich stelle meinen Bruder vor. Er ist erst 6 Jahre alt und geht noch nicht in die Schule. Er sieht sehr nett aus und spielt gern Fußball.",
-    "gloss": "In=in[+Dat] · meiner=my[f. Dat] · Familie=family[f. Dat] · gibt=gives · es=it[n. Nom] · vier=four · Personen=persons[Pl. Akk] · Ich=I[Sg. Nom] · stelle=place · meinen=my[m. Akk] · Bruder=brother[m. Akk] · vor=before · Er=he[m. Nom] · ist=is · erst=only · 6=6 · Jahre=years[Pl. Akk] · alt=old · und=and · geht=goes · noch=still · nicht=not · in=into[+Akk] · die=the[f. Akk] · Schule=school[f. Akk] · sieht=looks · sehr=very · nett=nice · aus=out · spielt=plays · gern=gladly · Fußball=football[m. Akk]",
+    "gloss": "In=in[+Dat] · meiner=my[f. Dat] · Familie=family[f. Dat] · gibt=gives · es=it[n. Nom] · vier=four · Personen=persons[Pl. Akk] · Ich=I[Sg. Nom] · stelle=place · meinen=my[m. Akk] · Bruder=brother[m. Akk] · vor=before · Er=he[m. Nom] · ist=is · erst=only · 6=6 · Jahre=years[Pl. Akk] · alt=old · und=and · geht=goes · noch=still · nicht=not · in=into[+Akk] · die=the[f. Akk] · Schule=school[f. Akk] · Er=he[m. Nom] · sieht=looks · sehr=very · nett=nice · aus=out · und=and · spielt=plays · gern=gladly · Fußball=football[m. Akk]",
     "focus": "人数 → 挑人 → 基本信息 → 性格爱好，换词就能介绍自己家"
    }
   ]
@@ -4476,7 +4476,7 @@
     "n": 3,
     "zh": "她喜欢跳舞。（两种说法）",
     "de": "Sie mag Tanzen. / Sie tanzt gern.",
-    "gloss": "Sie=she[f. Nom] · mag=likes · Tanzen=dancing[n. Akk] · tanzt=dances · gern=gladly",
+    "gloss": "Sie=she[f. Nom] · mag=likes · Tanzen=dancing[n. Akk] · Sie=she[f. Nom] · tanzt=dances · gern=gladly",
     "focus": "A：mag ＋ 动作名；B：动词 ＋ gern"
    },
    {
@@ -5037,7 +5037,7 @@
     "n": 5,
     "zh": "einladen：你邀请，你们邀请",
     "de": "du lädst … ein, ihr ladet … ein",
-    "gloss": "du=you[Sg. Nom] · lädst=invite · ihr=you(pl)[Pl. Nom] · ladet=invite",
+    "gloss": "du=you[Sg. Nom] · lädst=invite · ein=(in) · ihr=you(pl)[Pl. Nom] · ladet=invite · ein=(in)",
     "focus": "du 变 ä；ihr 词干 lad- 以 d 结尾，补 e：ladet"
    }
   ]
@@ -5490,7 +5490,7 @@
     "n": 4,
     "zh": "朋友／服务员祝你用餐愉快，你回「你也是」",
     "de": "Dir auch. / Ihnen auch.",
-    "gloss": "Dir=to-you[Sg. Dat] · auch=too · Ihnen=to-you(formal)[Dat]",
+    "gloss": "Dir=to-you[Sg. Dat] · auch=too · Ihnen=to-you(formal)[Dat] · auch=too",
     "focus": "回 dir / Ihnen，不是 du / Sie",
     "cn": "你也是。／您也是。"
    }
@@ -5940,7 +5940,7 @@
     "n": 1,
     "zh": "派对……开始。（两种说法）",
     "de": "Die Party beginnt … / Die Party fängt … an.",
-    "gloss": "Die=the[f. Nom] · Party=party[f. Nom] · beginnt=begins · fängt=starts · an=(on)",
+    "gloss": "Die=the[f. Nom] · Party=party[f. Nom] · beginnt=begins · Die=the[f. Nom] · Party=party[f. Nom] · fängt=starts · an=(on)",
     "focus": "anfangen 可分：fängt … an"
    },
    {
@@ -6073,7 +6073,7 @@
     "n": 2,
     "zh": "第一、第二、第三、第四（序数词）",
     "de": "der erste / der zweite / der dritte / der vierte",
-    "gloss": "der=the[m. Nom] · erste=first[m. Nom] · zweite=second[m. Nom] · dritte=third[m. Nom] · vierte=fourth[m. Nom]",
+    "gloss": "der=the[m. Nom] · erste=first[m. Nom] · der=the[m. Nom] · zweite=second[m. Nom] · der=the[m. Nom] · dritte=third[m. Nom] · der=the[m. Nom] · vierte=fourth[m. Nom]",
     "focus": "1、3 特殊，其余 1–19 是数字 ＋ t"
    },
    {
