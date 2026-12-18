@@ -119,7 +119,7 @@ A Soll ich die Schuhe ausziehen? ｜ B Ich muss gehen, sonst komme ich zu spät.
 
 ### GÜ 6 Symbole Schreiben Sie zu den Bildern Sätze.
 Beispiel: nicht rauchen → Hier darf man nicht rauchen.
-1)–7)（标志图：禁止吸烟、大人带小孩、禁止停车、禁止喝酒、空格、禁止带药/医药？、禁止吃冰淇淋、注意危险、禁止饮食）
+1)–7)（9 格标志图：能认出的有禁止吸烟、大人带小孩、禁止停车、禁止喝酒、禁止吃冰淇淋、注意危险、禁止饮食；扫描太小，其余图意以纸书为准）
 
 ### GÜ 7 Präpositionen mit Dativ Was passt zusammen?
 1 Ich lerne ｜ 2 Herr Schmidt kommt ｜ 3 Wann möchtest du ｜ 4 Die Frau arbeitet ｜ 5 Maria fährt gern ｜ 6 Komm gleich ｜ 7 Um acht Uhr geht er ｜ 8 Wo kommst du her?
@@ -140,7 +140,7 @@ A Wo sind die Schuhe jetzt? B Sie sind unter dem Bett.
 （两张图：乱的房间 / 整理好的房间；4 条横线自己编对话）
 
 ## Intentionen: erlauben und verbieten 允许和禁止（p.135–136，音频 089）
-Redemittel：Sie dürfen das (nicht) machen/tun. · Du darfst (kein[e/en]) … · Man darf hier (nicht/kein-) … · Bitte machen Sie das (nicht). · Mach das bitte (nicht). ｜ Es ist (un)möglich. · Kein Problem. · Ja, warum denn nicht? · Nein, es geht leider nicht. · Es ist erlaubt.（被允许的，可以的）· Es ist verboten.（不被允许的，可以的〔原文如此〕）
+Redemittel：Sie dürfen das (nicht) machen/tun. · Du darfst (kein[e/en]) … · Man darf hier (nicht/kein-) … · Bitte machen Sie das (nicht). · Mach das bitte (nicht). ｜ Es ist (un)möglich. · Kein Problem. · Ja, warum denn nicht? · Nein, es geht leider nicht. · Es ist erlaubt.（被允许的，可以的）· Es ist verboten.（书上印作「不被允许的，可以的」，后半应为「不可以的」）
 
 ### IÜ 1 Erlauben Sie. Vervollständigen Sie den Dialog.
 Beispiel: A Herr Professor, darf ich einen Vorschlag machen? B Ja. Sie dürfen immer Vorschläge machen.
