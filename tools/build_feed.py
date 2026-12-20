@@ -9,7 +9,7 @@ OUT = ROOT / "_site"
 INTERVALS = [0, 2, 4, 8, 16, 30, 60]
 REVIEW_LIMIT, NEW_LIMIT, DAY_START_BJT = 50, 10, 4  # 单位：句子卡（每张原卡的 items）
 LEVEL = ["刚学", "初步", "熟悉中", "较熟", "熟练", "牢固", "牢固"]
-SHELL = ["index.html", "words.html", "sw.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"]
+SHELL = ["index.html", "sw.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"]
 BASE = "https://ry964.github.io/german-cards"  # 仓库名或用户名变了就改这里（AGENTS.md 里同步改）
 
 
@@ -132,7 +132,7 @@ def main():
     OUT.mkdir()
     for f in SHELL:
         shutil.copy(ROOT / f, OUT / f)
-    shutil.copytree(ROOT / "data", OUT / "data")
+    shutil.copytree(ROOT / "data", OUT / "data", ignore=shutil.ignore_patterns("vocab*.json", "a1_wordlist.json"))
     if (ROOT / "audio").exists():
         shutil.copytree(ROOT / "audio", OUT / "audio")   # 发音录音（tools/build_audio.py 生成）
     (OUT / ".nojekyll").write_text("")

@@ -25,8 +25,8 @@
 | 费用 | 免费：GitHub 公开仓库 + GitHub Pages + GitHub Actions，不订阅任何服务 |
 | 设备 | 手机 + 电脑，PWA 可「添加到主屏幕」；进度靠 GitHub 令牌同步 |
 | 用户投入 | 零编辑。用户不写卡、不改卡 |
-| 明确拒绝 | Anki、Quizlet 等第三方背单词软件 |
-| 内容定位 | 语法规则 / 规则怎么用 + 场景成套说法；句子卡里**不做词汇卡**。单词另有「背生词」页，只收课程里有、A1 官方词表里没有的词（§5.7） |
+| 明确拒绝 | 把语法卡移到 Anki、Quizlet 等第三方软件 |
+| 内容定位 | 语法规则 / 规则怎么用 + 场景成套说法；句子卡里**不做词汇卡**。课本生词由 Rui 在德语助手复习，不在这里维护独立词表。保留句子里的逐词英文和点读。 |
 | 用户自制、不做 | 「定冠词 / 不定冠词变格表」「人称代词 1–4 格变格表」 |
 | 难度 | A1；**不加 A2 主干** |
 | 不臆造 | 拿不准标 `needs_review: true`，不编规则、不编课次 |
@@ -73,12 +73,7 @@
 index.html sw.js manifest.webmanifest icon*   复习 App（PWA，外壳）
 data/cards.json        全部卡片 —— 唯一数据源
 data/progress.json     复习进度（App 通过 GitHub API 写入，别手动改）
-data/texts.json        听写 / 课文原文（和 claude.ai 项目文档《听说原文》同一批文字），背生词页取例句用
-data/vocab.json        课程生词（不在 A1 官方词表里的词），背生词页 words.html 的数据（§5.7）
-data/vocab-progress.json  背生词进度（words.html 用同一个令牌写入，别手动改）
-data/a1_wordlist.json  歌德 A1 官方词表（Start Deutsch 1 Wortliste）的词条，判断「是不是 A1 词」用
-words.html             背生词页（从主页「背生词 ›」进入）
-tools/vocab_check.py   找课程里新出现、还没收进 vocab.json 的词
+data/texts.json        听写 / 课文原文，供听说与备课使用
 tools/validate.py      写卡校验（§4.6），Actions 也会跑，有错不部署
 tools/build_feed.py    生成 App + 给 AI 看的纯文本到 _site/
 extract/               逐日忠实转录（Week06-2026-12-04.md …）
@@ -236,14 +231,6 @@ P28 `von Mittag bis Freitag`→Montag；P46 `nicht verheirate`→verheiratet；P
 - 不填令牌也能复习，进度只留本机；可在 ⚙︎ 导出 / 导入。
 - App 每次打开从 Pages 读 `data/cards.json`，所以**加卡 = 改 `data/cards.json` 并推送**，1–2 分钟后两端刷新即生效。
 
-### 5.7 背生词页（2026-12-10 起）
-用户原话：「如果我上的课程里你看到所有的单词，有这个 A1 欧标单词没有的……加个功能，就是背这些课程里有但是 A1 单词里没有的单词。不要动目前的内容学习页面，就加个键能到背单词的页面。」
-- 用户在**德语助手**手机版背「欧标 A1」（671 词）。网页版 my.godic.net 只有「生词本」（他查过的词自动进去），没有这本书。书以**歌德 A1 官方词表**为准（字母表部分 676 条，和 671 基本吻合），存在 `data/a1_wordlist.json`。
-- `data/vocab.json` 只收「课程里出现 + 官方词表的词条里没有」的词。官方词表只在例句里用到、但没单列成词条的词（kalt、etwas、manchmal…）也算生词。人名地名、发音练习片段、数字、品牌名不收；可分动词按原形收（nimmt … teil → teilnehmen）。
-- 每个词：`de`（名词带冠词）、`pl`（复数）、`pos`、`zh`、`note`（一句提示，可空）、`ex`（例句：优先用句子卡原句，`key` 指向那句的录音；整段对话里截出一句或原文里的句子，`key` 为空，录音 `vx:<id>` 自动生成）、`n`（按课上先后排的顺序，只往后加，**`id` 不改**——进度按 id 存）。
-- **加新卡、新听写原文以后**：`pip install simplemma && python3 tools/vocab_check.py`，把列出的真正新词按上面格式补进 `data/vocab.json`（`n` 接着往后编），直接提交（数据文件，不用「发布」）。录音由 audio.yml 自动生成：词 `v:<id>`（名词连冠词念），例句 `vx:<id>`。显示里带括号的词（umfahren（可分）/（不可分））重音不同、TTS 分不出，不单独念，App 改放例句。
-- 页面规则：和句子卡同一套间隔和 4 点换日；每天新词 10 个（按 `n`），到期复习上限 50，每 10 个停一下；默认「看德语想意思」，右上角可切成「看中文说德语」；「全部」是可搜索的词表，点一下听发音。进度存 `data/vocab-progress.json`，用主页 ⚙︎ 里填的同一个令牌，和句子卡进度互不影响。
-
 ### 5.6 发布 consent
 - 改 `data/cards.json`、`extract/`、`course-notes.md`：直接提交，不用问。
 - 改 `index.html` / `sw.js` / `manifest` / `tools/` / `.github/`：必须用户当轮说「发布」。授权不跨轮、不跨改动。改外壳时把 `sw.js` 的 `CACHE` 版本号 +1。
@@ -288,7 +275,7 @@ git add data/cards.json extract/ && git commit -m "卡片：YYYY-MM-DD 批次 N 
 - **2026-12-10 背生词页**：对照歌德 A1 官方词表，从全部句子卡和 17 篇听写原文里找出 136 个不在词表里的词，做成 `words.html`（主页「全部」右边的「背生词 ›」进入，主页其余不动）。听写原文第 17 篇《我最爱的餐厅》同日加入 `data/texts.json`。
 - **2026-12-10 批次已建卡**：10 张，#112–#121（id 141–150），`lesson_date = 2026-12-10`，来自第 5 课听写精讲（Woche 7 Diktat 2 / 3）和课本 P6 生日邀请导图；#106 补 2 句。详见 `extract/Week07-2026-12-10.md` 状态头。生词页加到 143 个。
 - **2026-12-13 批次已建卡**：8 张，#122–#129（id 151–158）。#122–#124 双向介词「静三动四」和介词三组；#125–#129 课本第六课：dürfen、sollen、只跟第三格介词的意思（两张）、静三动四课本例句；另给 #105 加 3 句、#124 词义按课本改。详见 `extract/Week07-2026-12-13.md`。生词页加到 150 个。
-- 下一步：等用户发后续课（第 6 课情态动词 dürfen / müssen / sollen）的照片；新卡一律带 `items`；加卡后跑 `tools/vocab_check.py` 补生词（人名 Tim、序数词 elften 会被列出来，不用收）。
+- **2026-12-20** 取消独立生词功能。历史批次中的词表数量仅供追溯。后续做卡不再提取生词或生成独立生词录音，保留句子、问句和逐词发音。
 
 ---
 
