@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-cyJRucR1UzVhvj8RNAc9XCl2H0r+vqRI6MKNFyR5ixI=' 'sha256-rP7XWr1U77X0DVUIpydct9u2f4ofYk66HPK0/6sIrpQ='; style-src 'unsafe-inline'; img-src 'self' data:; media-src data:; connect-src 'self' https://a1-sync.ry964.workers.dev; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>德语卡片盒 · 第一册</title><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-cyJRucR1UzVhvj8RNAc9XCl2H0r+vqRI6MKNFyR5ixI=' 'sha256-TNGWsbJvUxBWTtSeYxrQl3dOKPvRCEZhMBjdY9yo/a8='; style-src 'unsafe-inline'; img-src 'self' data:; media-src data:; connect-src 'self' https://a1-sync.ry964.workers.dev; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>德语卡片盒 · 第一册</title><style>
 :root{color-scheme:light;--bg:#e8ece9;--card:#fbfcfa;--chip:#eef2ef;--ink:#232a30;--muted:#56616a;--line:#d4ddd8;--blue:#1f4a72;--green:#24644f;--red:#a3443c;--yellow:#8a671c;--scoreink:#fff;--accent:#bb6860}
 :root[data-theme=dark]{color-scheme:dark;--bg:#14171a;--card:#1c2024;--chip:#242a2f;--ink:#edf0f2;--muted:#aab4bd;--line:#383f46;--blue:#afd0ed;--green:#74c1a4;--red:#b45e54;--yellow:#bd973d;--scoreink:#15181b;--accent:#d78075}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.58 -apple-system,BlinkMacSystemFont,"PingFang SC",system-ui,sans-serif}main{max-width:620px;margin:auto;padding:22px 16px 126px}.top,.tabs,.row,.cardtop{display:flex;align-items:center;gap:10px}.top,.cardtop{justify-content:space-between}header b{font-size:20px}button,select{font:inherit;color:inherit;background:var(--chip);border:1px solid transparent;border-radius:10px;padding:7px 12px;min-height:42px;cursor:pointer}button:focus-visible,select:focus-visible{outline:2px solid var(--blue);outline-offset:3px}small,.muted{color:var(--muted)}.tabs{border-bottom:1px solid var(--line);margin:17px 0 12px}.tabs button{background:none;border-radius:0;color:var(--muted);border-bottom:2px solid transparent}.tabs button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--ink);font-weight:650}.progress{display:flex;gap:12px;align-items:center;margin:15px 0;font-size:13px;color:var(--muted)}progress{width:100%;accent-color:var(--green);height:6px}article{background:var(--card);padding:clamp(18px,5vw,30px);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:18px}.cardtop{font-size:13px}.cardtop strong{color:var(--blue)}h2{font-size:clamp(22px,6vw,28px);margin:5px 0 19px}#answer{padding-top:16px;border-top:1px solid var(--line)}.sentence{flex:1;font:500 clamp(28px,7vw,36px)/1.25 Georgia,serif;color:var(--blue);user-select:text}.row{flex-wrap:wrap}.chips{display:flex;flex-wrap:wrap;gap:6px;margin:15px 0}.chips button{display:grid;text-align:left;padding:6px 9px;gap:1px}.chips b{font:19px Georgia,serif;color:var(--blue)}.chips em{font-size:12px;font-style:normal;color:var(--green)}.focus{margin:19px 0 11px;padding:2px 0 2px 12px;border-left:3px solid var(--green);color:var(--muted)}details{margin-top:12px}summary{cursor:pointer;color:var(--blue)}.scores{position:fixed;bottom:0;left:50%;width:min(100%,620px);transform:translateX(-50%);background:var(--bg);padding:12px 16px max(12px,env(safe-area-inset-bottom));display:flex;gap:8px;border-top:1px solid var(--line)}.scores button{flex:1;background:var(--red);color:white;font-weight:650;line-height:1.35}.scores button:nth-child(2){background:var(--yellow);color:var(--scoreink)}.scores button:nth-child(3){background:var(--green);color:var(--scoreink)}.scores small{display:block;color:inherit;font-weight:400}.scores button:disabled{opacity:.48;cursor:default}[hidden]{display:none!important}button[data-play]{touch-action:manipulation}#feedback{min-height:1.6em;margin:10px 0}
@@ -37,9 +37,16 @@ if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{scop
 <div class="top"><h2 id="bt">跨设备同步</h2><button id="bclose">关闭</button></div>
 <p id="bs" role="status"></p>
 <section id="bpair">
-<p>手机和电脑各连接一次。请在保存原进度的浏览器里输入同一配对码。先核对数量，确认后才上传。请勿分享配对码。</p>
+<p id="btips">正在检查服务状态…</p>
+<button class="primary" hidden id="bcreate">在本机开启同步</button>
+<button id="bpass">用已有通行密钥连接</button>
+<section hidden id="bwaiting"><p>仅向原聊天确认下方申请编号。编号不能登录。确认前不上传进度。</p><strong id="bid" style="letter-spacing:2px;font-family:monospace;font-size:20px"></strong>
+<p><button id="bretry">检查确认结果</button></p></section>
+<details id="blegacy"><summary>已有私人配对码</summary>
+<p>可沿用此前保存的配对码。首次申请请仅在有进度的设备进行。请勿把配对码发给任何人。</p>
 <label>私人配对码<input id="bcode" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="从密码管理器粘贴"></label>
-<button id="bcheck" class="primary">检查两端进度</button></section>
+<button id="bcheck">检查两端进度</button></details></section>
+
 <section id="bconfirm" hidden><p id="bcounts"></p>
 <label id="bwhich">同章书签、同日评分冲突时<select id="bprefer"><option value="remote">优先保留云端</option><option value="local">优先保留本机</option></select></label>
 <p>其余记录合并。评分按较新日期保留。同项答错记录优先，不拼接两次作答。先留本机备份。</p>
@@ -734,9 +741,35 @@ function schedule(){
  $('rated').textContent=q?.grade!=null?`已评「${labels[q.grade]}」· 下次 ${dateStr(q.due)}${q.date===today()?' · 今天可重评':''}`:'想不起来选忘了，要拼一拼选模糊，能顺口说出选记得。'
  $('scores').hidden=!shown||preview
 }
-function mark(g){
+let ratingPointer=null,ratingTap=null
+root.addEventListener('pointerdown',e=>{
+ const button=e.target.closest('[data-grade]')
+ ratingPointer=button?{button,id:e.pointerId,x:e.clientX,y:e.clientY,drag:!e.isPrimary}:null
+},true)
+function ratingMotion(e){
+ const r=ratingPointer
+ if(r&&r.id===e.pointerId&&(e.type==='pointercancel'||Math.hypot(r.x-e.clientX,r.y-e.clientY)>12))r.drag=true
+}
+for(const type of ['pointerup','pointermove','pointercancel'])window.addEventListener(type,ratingMotion,true)
+root.addEventListener('click',e=>{
+ const recent=ratingTap,point=e.detail>0||e.pointerType
+ const button=e.target.closest('[data-grade]')
+ if(point&&((button&&ratingPointer&&(ratingPointer.drag||button!==ratingPointer.button))||
+  (recent&&performance.now()-recent.at<420&&Math.hypot(e.clientX-recent.x,e.clientY-recent.y)<34))){
+  e.preventDefault();e.stopImmediatePropagation()
+ }
+ ratingPointer=null
+},true)
+function mark(g,event){
  if(!shown||preview||!core(cur))return
  const q=st.rhythm[laneId(cur)]=calc(cur,g);(st.routeGrades??={})[qid(cur)]={...q};save()
+ if(storageFailed)return
+ ratingTap={at:performance.now(),x:event.clientX,y:event.clientY}
+ if(pos+1<queue.length){
+  show(pos+1)
+  if(/^#(?:card=)?L/.test(location.hash))history.replaceState(null,'',location.pathname+location.search+(mode==='study'?'#card='+qid(cur):''))
+  return
+ }
  schedule();update();if(!$("jumpbox").hidden){$("jumpbox").hidden=true;toggleJump()}$('rated').setAttribute('role','status')
 }
 
@@ -892,7 +925,7 @@ root.onclick=e=>{
  else if('task'in a)goToQuestion(a.task,'test'in a)
  else if('go'in a){const x=chapter(unit)[+a.go-1];if(x){if(x.archived){const gg=targetFor(x);goToQuestion(gg.parts[0].pair[0])}else goToQuestion(x.cardId)}}
  else if('at'in a)show(+a.at)
- else if('grade'in a)mark(+a.grade)
+ else if('grade'in a)mark(+a.grade,e)
  else if('reset'in a){teaching=round.learn=false;show(0)}
 }
 function onLink(){
@@ -917,7 +950,7 @@ async function parseCode(code){
  const aes=await crypto.subtle.importKey('raw',bytes(raw.replace(/-/g,'+').replace(/_/g,'/')),'AES-GCM',false,['encrypt','decrypt'])
  return {auth,aes}
 }
-async function vault(write,value){
+async function vault(write,value,slot='pair'){
  return new Promise((resolve,reject)=>{
   const req=indexedDB.open('gc-a1-device',1)
   const bad=()=>reject(new Error('storage'))
@@ -927,7 +960,7 @@ async function vault(write,value){
    const db=req.result,tx=db.transaction('device',write?'readwrite':'readonly'),o=tx.objectStore('device')
    tx.onabort=tx.onerror=bad
    try{
-    const r=write?(value?o.put(value,'pair'):o.delete('pair')):o.get('pair')
+    const r=write?(value?o.put(value,slot):o.delete(slot)):o.get(slot)
     tx.oncomplete=()=>{db.close();resolve(r.result)}
    }catch{db.close();bad()}
   }
@@ -1114,8 +1147,9 @@ function wake(delay=0){
  clearTimeout(timer);timer=setTimeout(()=>run(false),delay)
 }
 function error(e){
+ if(e.name==='NotAllowedError'||e.name==='AbortError'&& !pair){status('未完成设备验证，进度保存在本机');return}
  const reason=String(e.message)
- const msg={'401':'配对码失效，请断开后重新连接','403':'访问被拒，请检查同步服务','413':'进度过大，已暂停同步','426':'请更新卡片网页后重试',format:'版本或格式不兼容，已停止同步',badbox:'解密或校验失败，未覆盖进度',code:'配对码格式有误',storage:'无法安全保存，请检查本机存储',stale:'本机记录在别处变化，请重新打开',size:'记录超过容量，已保留在本机',rollback:'云端记录缺失或回退，已暂停写入',changed:'核对后记录有变，请重新检查',backup:'本机备份不可用',empty:'本机进度异常为空，请重新检查',future:'本机版本不兼容，请先升级'}[reason]
+ const msg={'401':'未匹配已授权设备，请使用最初获准的通行密钥或配对码','428':'同步尚未启用，请先在手机申请','409':'已确认其他申请，请重新打开核对','423':'检测到原有云端记录，已保护，请联系维护者','429':'申请暂时不可用，本机记录已保留','503':'服务配置暂不可用，本机进度已保留',already:'本机已有申请，请检查确认结果',unsupported:'此设备或密码管理器不支持加密通行密钥，请使用已保存的私人配对码','403':'访问被拒，请检查同步服务','413':'进度过大，已暂停同步','426':'请更新卡片网页后重试',format:'版本或格式不兼容，已停止同步',badbox:'解密或校验失败，未覆盖进度',code:'配对码格式有误',storage:'无法安全保存，请检查本机存储',stale:'本机记录在别处变化，请重新打开',size:'记录超过容量，已保留在本机',rollback:'云端记录缺失或回退，已暂停写入',changed:'核对后记录有变，请重新检查',backup:'本机备份不可用',empty:'本机进度异常为空，请重新检查',future:'本机版本不兼容，请先升级'}[reason]
  if(msg){
   paused=true;status(msg)
  }else{
@@ -1130,13 +1164,94 @@ function report(rows){
  const keys=Object.keys(rows),n=p=>keys.filter(k=>k.startsWith(p+':')).length
  return n('tried')+' 道初练、'+n('routeGrades')+' 个评分、'+n('stop')+' 处书签、'+keys.filter(k=>k.startsWith('proof:')&&rows[k].pass).length+' 项复测通过'
 }
-async function inspect(){
+const enrollment=endpoint.replace('/progress','/enable')
+const pendingKey=key+'.application'
+let ready=null,watch=0
+const r32=()=>crypto.getRandomValues(new Uint8Array(32))
+const url64=a=>b64(new Uint8Array(a)).replaceAll('+','-').replaceAll('/','_').replaceAll('=','')
+async function device(make){
+ if(!window.PublicKeyCredential||!navigator.credentials)fail('unsupported')
+ const resultInput={first:enc.encode('a1-device.auth.v1'),second:enc.encode('a1-device.data.v1')}
+ let credential
+ if(make){
+  const uid=r32()
+  credential=await navigator.credentials.create({publicKey:{rp:{name:'德语卡片'},user:{id:uid,name:'A1 · '+url64(uid).slice(0,6),displayName:'德语卡片 · 个人同步'},challenge:r32(),pubKeyCredParams:[{type:'public-key',alg:-7},{type:'public-key',alg:-257}],authenticatorSelection:{residentKey:'required',userVerification:'required'},attestation:'none',extensions:{prf:{eval:resultInput}},timeout:90000}})
+  if(!credential?.getClientExtensionResults().prf?.enabled&&!credential?.getClientExtensionResults().prf?.results)fail('unsupported')
+ }
+ let r=credential?.getClientExtensionResults().prf?.results
+ if(!r){
+  const params={challenge:r32(),userVerification:'required',extensions:{prf:{eval:resultInput}},timeout:90000}
+  if(credential)params.allowCredentials=[{type:'public-key',id:credential.rawId}]
+  const selected=await navigator.credentials.get({publicKey:params})
+  r=selected?.getClientExtensionResults().prf?.results
+ }
+ if(r?.first?.byteLength!==32||r?.second?.byteLength!==32)fail('unsupported')
+ return parseCode(url64(r.first)+'.'+url64(r.second))
+}
+async function registry(p){
+ const c=new AbortController(),t=setTimeout(()=>c.abort(),15000)
+ try{
+  const r=await fetch(enrollment,{method:p?'POST':'GET',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',signal:c.signal,headers:p?{Authorization:'Bearer '+p.auth,'X-Format':fmt}:{}})
+  if(!r.ok)fail(r.status)
+  return await r.json()
+ }finally{clearTimeout(t)}
+}
+function waitForOwner(id){
+ $('bwaiting').hidden=false;$('bid').textContent=id.toUpperCase().match(/.{4}/g).join(' ')
+ $('btips').textContent='等待本人确认。关闭页面也会保留申请。'
+ $('bcreate').hidden=$('bpass').hidden=true
+ $('blegacy').open=false
+ status('等待确认 · 进度保存在本机')
+ clearTimeout(watch)
+ if($('bridge').open)watch=setTimeout(()=>checkService(true),15000)
+}
+async function checkService(auto=false){
+ if(pair||proposal||busy)return
+ const token=epoch
+ try{
+  const data=await registry()
+  if(token!==epoch||busy||pair||proposal||!$('bridge').open)return
+  ready=data.ready
+  if(typeof ready!=='boolean')fail('format')
+  const id=localStorage.getItem(pendingKey),pending=id&&await vault(false,null,'pending')
+  if(token!==epoch||busy||pair||proposal||!$('bridge').open)return
+  if(pending&&id===pending.id&&!ready){waitForOwner(id);return}
+  clearTimeout(watch)
+  $('bwaiting').hidden=true
+  $('bpass').hidden=false
+  $('bcreate').hidden=ready||!!st.bridge1||!!localStorage.getItem(revoked)
+  $('bpass').classList.toggle('primary',ready)
+  $('bcheck').textContent=ready?'检查两端进度':'用已保存的配对码申请'
+  $('btips').textContent=ready?'用手机上同一枚通行密钥，在本机确认一次。之后自动同步。':'先在有进度的手机用系统通行密钥申请。只提交设备校验信息，确认前不上传进度。已有私人配对码也可直接申请。'
+  if(ready&&pending&&id===pending.id)await inspect('pending',pending)
+ }catch(e){
+  if(token!==epoch||busy||pair||proposal)return
+  if(!auto){$('btips').textContent='无法检查服务，稍后重新打开即可。本机进度保留。';error(e)}
+  if(auto&&$('bridge').open)watch=setTimeout(()=>checkService(true),30000)
+ }
+}
+
+
+async function inspect(kind,requested){
  if(busy||pair)return
  busy=true;const token=epoch
  try{
   guard();verifyVersion()
   const secret=$('bcode').value.trim();$('bcode').value=''
-  const p=await parseCode(secret)
+  const p=requested||(kind==='old'?await parseCode(secret):await device(kind==='new'))
+  if(token!==epoch||!$('bridge').open)return
+  if(ready===false&&kind!=='pending'){
+   if(localStorage.getItem(pendingKey))fail('already')
+   if(st.bridge1||localStorage.getItem(revoked))fail(423)
+   const result=await registry(p)
+   if(!/^[0-9a-f]{12}$/.test(result.id))fail('format')
+   if(token!==epoch)return
+   guard()
+   await vault(true,{...p,id:result.id},'pending')
+   localStorage.setItem(pendingKey,result.id)
+   waitForOwner(result.id)
+   return
+  }
   status('正在核对两端记录…')
   const remote=await read(p)
   if(token!==epoch||!$('bridge').open)return
@@ -1195,7 +1310,7 @@ async function run(first){
    next.bridge1={fmt,rev,rows:out}
    commit(next)
    if(first){
-    localStorage.removeItem(revoked);pair=p;proposal=null;paused=false;panels()
+    localStorage.removeItem(revoked);localStorage.removeItem(pendingKey);vault(true,null,'pending').catch(()=>{});pair=p;proposal=null;paused=false;panels()
    }
    if(pull)refresh()
    retry=2000
@@ -1234,10 +1349,13 @@ async function restore(from,to){
   location.replace(location.pathname)
  }catch(e){error(e)}
 }
-$('bopen').onclick=()=>{panels();$('bridge').showModal()}
+$('bopen').onclick=()=>{panels();$('bridge').showModal();if(!pair&&!proposal){$('bwaiting').hidden=true;$('btips').textContent='正在检查服务状态…';ready=null;$('bcreate').hidden=true;checkService()}}
 $('bclose').onclick=()=>$('bridge').close()
-$('bridge').onclose=()=>{$('bcode').value='';if(!pair&&!busy)cancel()}
-$('bcheck').onclick=inspect
+$('bridge').onclose=()=>{clearTimeout(watch);$('bcode').value='';if(!pair&&!busy)cancel()}
+$('bcheck').onclick=()=>inspect('old')
+$('bcreate').onclick=()=>inspect('new')
+$('bpass').onclick=()=>inspect('existing')
+$('bretry').onclick=()=>checkService()
 $('bno').onclick=cancel
 $('byes').onclick=()=>run(true)
 $('bnow').onclick=()=>{paused=false;wake()}
@@ -1268,7 +1386,7 @@ bridgeSave=()=>{changed++;if(pair&&!paused){status('本机已保存 · 待同步
 async function start(){
  try{
   guard();verifyVersion()
-  if(!st.bridge1||localStorage.getItem(revoked))return
+  if(!st.bridge1||localStorage.getItem(revoked)){if(localStorage.getItem(pendingKey))status('已有申请 · 打开同步查看');return}
   const token=epoch,p=await vault(false)
   if(token!==epoch||localStorage.getItem(revoked))return
   if(!p){status('本机保留进度 · 未连接');return}
