@@ -1,5 +1,5 @@
 // Keep the existing /german-cards/ scope. Only manage our own app shell.
-const EXPECT='4d209986c9f891aeb805b7246962623a62fe10d8ae9fce45fd9776d59aa7d635', NAME='gc-shell-v14-'+EXPECT.slice(0,12);
+const EXPECT='116fb76df7bda2005a98df94ef9e3bf1f8ef5697b909c0152380cd0e7ebbde36', NAME='gc-shell-v14sync-'+EXPECT.slice(0,12);
 const root=self.registration.scope, home=new URL('index.html',root).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const r=await fetch(home,{cache:'reload'});
