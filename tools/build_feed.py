@@ -132,6 +132,22 @@ def main():
     OUT.mkdir()
     for f in SHELL:
         shutil.copy(ROOT / f, OUT / f)
+    # 源文件分开存放，Pages 仍发布含所有录音的单文件首页。
+    import hashlib
+    page = OUT / "index.html"
+    src = page.read_bytes()
+    extra = (ROOT / "book-audio.js").read_bytes()
+    tag = b'<script src="./book-audio.js"></script>\n'
+    slot = b'...globalThis.bookAudio'
+    prefix = b'globalThis.bookAudio={'
+    if (src.count(tag) != 1 or src.count(slot) != 1
+            or not extra.startswith(prefix) or not extra.endswith(b'};\n')):
+        raise ValueError("Invalid book audio bundle")
+    merged = src.replace(tag, b"").replace(slot, extra[len(prefix):-3])
+    digest = hashlib.sha256(merged).hexdigest()
+    if f"const EXPECT='{digest}'" not in (OUT / "sw.js").read_text(encoding="utf-8"):
+        raise ValueError("Page does not match the offline release")
+    page.write_bytes(merged)
     shutil.copytree(ROOT / "data", OUT / "data", ignore=shutil.ignore_patterns("vocab*.json", "a1_wordlist.json"))
     if (ROOT / "audio").exists():
         shutil.copytree(ROOT / "audio", OUT / "audio")   # 发音录音（tools/build_audio.py 生成）

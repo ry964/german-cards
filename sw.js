@@ -1,16 +1,22 @@
-// 外壳缓存优先、数据网络优先。改了 index.html 等外壳文件要把版本号 +1。
-const CACHE = 'gc-shell-v8';
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
-self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
-self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))); self.clients.claim(); });
-self.addEventListener('fetch', e => {
-  const u = new URL(e.request.url);
-  if (e.request.method !== 'GET' || u.origin !== location.origin) return;   // GitHub API 不经过缓存
-  const isShell = SHELL.some(p => u.pathname.endsWith('/' + p.replace('./', ''))) && !u.pathname.includes('/data/');
-  if (isShell) {
-    // 外壳：先网络（拿到新版），断网再用缓存
-    e.respondWith(fetch(e.request).then(r => { const c = r.clone(); caches.open(CACHE).then(x => x.put(e.request, c)); return r; }).catch(() => caches.match(e.request)));
-  } else {
-    e.respondWith(fetch(e.request).then(r => { const c = r.clone(); caches.open(CACHE).then(x => x.put(e.request, c)); return r; }).catch(() => caches.match(e.request)));
-  }
+// Keep the existing /german-cards/ scope. Only manage our own app shell.
+const EXPECT='4b073a9bb1ac816b61f364df846e6a445985fcd4e91870c5a90dc290deff3fc1', NAME='gc-shell-v9-'+EXPECT.slice(0,12);
+const root=self.registration.scope, home=new URL('index.html',root).href;
+self.addEventListener('install',event=>event.waitUntil((async()=>{
+ const r=await fetch(home,{cache:'reload'});
+ if(!r.ok)throw Error('index unavailable');
+ const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await r.clone().arrayBuffer())),x=>x.toString(16).padStart(2,'0')).join('');
+ if(hash!==EXPECT)throw Error('release incomplete');
+ const cache=await caches.open(NAME);
+ await cache.put(home,r);
+ await self.skipWaiting();
+})()));
+self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
+self.addEventListener('fetch',event=>{
+ const req=event.request, url=new URL(req.url);url.search='';url.hash='';
+ if(req.method!=='GET'||req.mode!=='navigate'||(url.href!==root&&url.href!==home))return;
+ event.respondWith((async()=>{
+  try { const r=await fetch(req,{cache:'no-cache'});if(r.ok)return r }catch{}
+  const local=await (await caches.open(NAME)).match(home);
+  return local||new Response('Offline',{status:503});
+ })());
 });
